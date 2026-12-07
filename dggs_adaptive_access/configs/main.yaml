@@ -1,0 +1,53 @@
+seed: 20261201
+
+data:
+  cog_dir: data/cog
+  inventory_dir: data/inventory
+  grid_dir: data/grid
+  queries_dir: data/queries
+  tile_dir: data/grid/tiles
+  aoi_file: data/inventory/aoi.geojson
+  aoi_inset: 0.12
+  nodata_patch: true
+  scenes:
+    cols: 2
+    rows: 2
+    width: 4096
+    height: 4096
+    pixel: 30
+    overlap: 512
+    crs: EPSG:32652
+    origin: [500000, 5000000]
+    textures: [gradient, noise, constant, gradient]
+  years: [2000, 2010, 2020]
+  variables: [NDVI, TGSI, Albedo]
+
+cog:
+  blocksize: 512
+  compression: DEFLATE
+
+grid:
+  system: h3
+  resolution: 8
+
+query:
+  scenarios: [continuous, clustered, scattered, repeated]
+  sizes: [10, 50, 100, 500]
+  independent_batches: 10
+  calibration_fraction: 0.2
+  pixel_rule: center
+
+execution:
+  methods: [B3, B10, B4, B11, B5, B6, Ours]
+  threads: 1
+  memory_budget_mib: 256
+  gdal_cache_mib: 32
+  cache_mode: process_cold_fadvise
+  drop_page_cache: true
+  repeats: 3
+  calibration_repeats: 3
+  b11_k: 8
+  b5_ratio: 1.25
+
+output:
+  root: results

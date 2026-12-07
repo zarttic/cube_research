@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_mock_incremental_cube_build.py", line 242, in <module>
+    main()
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_mock_incremental_cube_build.py", line 225, in main
+    freeze(args, catalogs, hashes)
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_mock_incremental_cube_build.py", line 160, in freeze
+    spec = choose_cases(assets, args.repeats, args.freeze_dir / f"{dataset}.freeze.worker.log")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_mock_incremental_cube_build.py", line 126, in choose_cases
+    frozen = worker_call("freeze", sample_candidates, freeze_log)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_incremental_cube_build.py", line 81, in worker_call
+    raise RuntimeError(f"{WORKER_HOST} {task} exited {process.returncode}; see {logs}")
+RuntimeError: 10.136.1.13 freeze exited 1; see results/v15/raw/mock_incremental_cube_build_20261207T074752Z/frozen/D0_M.freeze.worker.log

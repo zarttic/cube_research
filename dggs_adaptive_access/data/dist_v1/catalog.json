@@ -1,0 +1,518 @@
+{
+  "nodes": [
+    "slave01",
+    "slave02"
+  ],
+  "ownership": {
+    "slave01": [
+      "s00_2000_Albedo",
+      "s00_2000_NDVI",
+      "s00_2000_TGSI",
+      "s00_2010_Albedo",
+      "s00_2010_NDVI",
+      "s00_2010_TGSI",
+      "s00_2020_Albedo",
+      "s00_2020_NDVI",
+      "s00_2020_TGSI",
+      "s10_2000_Albedo",
+      "s10_2000_NDVI",
+      "s10_2000_TGSI",
+      "s10_2010_Albedo",
+      "s10_2010_NDVI",
+      "s10_2010_TGSI",
+      "s10_2020_Albedo",
+      "s10_2020_NDVI",
+      "s10_2020_TGSI"
+    ],
+    "slave02": [
+      "s01_2000_Albedo",
+      "s01_2000_NDVI",
+      "s01_2000_TGSI",
+      "s01_2010_Albedo",
+      "s01_2010_NDVI",
+      "s01_2010_TGSI",
+      "s01_2020_Albedo",
+      "s01_2020_NDVI",
+      "s01_2020_TGSI",
+      "s11_2000_Albedo",
+      "s11_2000_NDVI",
+      "s11_2000_TGSI",
+      "s11_2010_Albedo",
+      "s11_2010_NDVI",
+      "s11_2010_TGSI",
+      "s11_2020_Albedo",
+      "s11_2020_NDVI",
+      "s11_2020_TGSI"
+    ]
+  },
+  "assets": {
+    "s00_2000_Albedo": {
+      "owner": "slave01",
+      "rel": "s00_2000_Albedo.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2000_NDVI": {
+      "owner": "slave01",
+      "rel": "s00_2000_NDVI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2000_TGSI": {
+      "owner": "slave01",
+      "rel": "s00_2000_TGSI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2010_Albedo": {
+      "owner": "slave01",
+      "rel": "s00_2010_Albedo.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2010_NDVI": {
+      "owner": "slave01",
+      "rel": "s00_2010_NDVI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2010_TGSI": {
+      "owner": "slave01",
+      "rel": "s00_2010_TGSI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2020_Albedo": {
+      "owner": "slave01",
+      "rel": "s00_2020_Albedo.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2020_NDVI": {
+      "owner": "slave01",
+      "rel": "s00_2020_NDVI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s00_2020_TGSI": {
+      "owner": "slave01",
+      "rel": "s00_2020_TGSI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2000_Albedo": {
+      "owner": "slave02",
+      "rel": "s01_2000_Albedo.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2000_NDVI": {
+      "owner": "slave02",
+      "rel": "s01_2000_NDVI.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2000_TGSI": {
+      "owner": "slave02",
+      "rel": "s01_2000_TGSI.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2010_Albedo": {
+      "owner": "slave02",
+      "rel": "s01_2010_Albedo.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2010_NDVI": {
+      "owner": "slave02",
+      "rel": "s01_2010_NDVI.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2010_TGSI": {
+      "owner": "slave02",
+      "rel": "s01_2010_TGSI.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2020_Albedo": {
+      "owner": "slave02",
+      "rel": "s01_2020_Albedo.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2020_NDVI": {
+      "owner": "slave02",
+      "rel": "s01_2020_NDVI.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s01_2020_TGSI": {
+      "owner": "slave02",
+      "rel": "s01_2020_TGSI.tif",
+      "size": 66856461,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2000_Albedo": {
+      "owner": "slave01",
+      "rel": "s10_2000_Albedo.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2000_NDVI": {
+      "owner": "slave01",
+      "rel": "s10_2000_NDVI.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2000_TGSI": {
+      "owner": "slave01",
+      "rel": "s10_2000_TGSI.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2010_Albedo": {
+      "owner": "slave01",
+      "rel": "s10_2010_Albedo.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2010_NDVI": {
+      "owner": "slave01",
+      "rel": "s10_2010_NDVI.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2010_TGSI": {
+      "owner": "slave01",
+      "rel": "s10_2010_TGSI.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2020_Albedo": {
+      "owner": "slave01",
+      "rel": "s10_2020_Albedo.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2020_NDVI": {
+      "owner": "slave01",
+      "rel": "s10_2020_NDVI.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s10_2020_TGSI": {
+      "owner": "slave01",
+      "rel": "s10_2020_TGSI.tif",
+      "size": 70904,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2000_Albedo": {
+      "owner": "slave02",
+      "rel": "s11_2000_Albedo.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2000_NDVI": {
+      "owner": "slave02",
+      "rel": "s11_2000_NDVI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2000_TGSI": {
+      "owner": "slave02",
+      "rel": "s11_2000_TGSI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2010_Albedo": {
+      "owner": "slave02",
+      "rel": "s11_2010_Albedo.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2010_NDVI": {
+      "owner": "slave02",
+      "rel": "s11_2010_NDVI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2010_TGSI": {
+      "owner": "slave02",
+      "rel": "s11_2010_TGSI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2020_Albedo": {
+      "owner": "slave02",
+      "rel": "s11_2020_Albedo.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2020_NDVI": {
+      "owner": "slave02",
+      "rel": "s11_2020_NDVI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    },
+    "s11_2020_TGSI": {
+      "owner": "slave02",
+      "rel": "s11_2020_TGSI.tif",
+      "size": 23163973,
+      "dtype": "int32",
+      "width": 4096,
+      "height": 4096,
+      "block": [
+        512,
+        512
+      ],
+      "crs": "EPSG:32652"
+    }
+  }
+}

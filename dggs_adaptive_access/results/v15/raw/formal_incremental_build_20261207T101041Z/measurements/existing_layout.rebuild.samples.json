@@ -1,0 +1,142 @@
+[
+  {
+    "asset": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+    "cell": "88311b102dfffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+          "cellId": "88311b102dfffff",
+          "period": "2019",
+          "state": "ok",
+          "mean": 0.7662558015768735,
+          "pixelCount": 605,
+          "validAreaM2": 492777.7651280509,
+          "totalAreaM2": 492777.76512804383,
+          "weightSum": 547.5308501422787,
+          "sumValueWeight": 419.54869046383874,
+          "classAreaM2": null,
+          "minValue": 0.4201907813549042,
+          "maxValue": 0.8608543872833252
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.13",
+    "client_ms": 147.85745553672314,
+    "request_id": "req_d82657db71e142d9",
+    "worker_rpc_ms": 93.36552210152149
+  },
+  {
+    "asset": "LC08_L2SP_119032_20210810_02_T1_NDVI",
+    "cell": "8830231893fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119032_20210810_02_T1_NDVI",
+          "cellId": "8830231893fffff",
+          "period": "2021",
+          "state": "ok",
+          "mean": 0.870085597038269,
+          "pixelCount": 4,
+          "validAreaM2": 3600.0,
+          "totalAreaM2": 469555.8760259567,
+          "weightSum": 4.0,
+          "sumValueWeight": 3.480342388153076,
+          "classAreaM2": null,
+          "minValue": 0.6671144366264343,
+          "maxValue": 0.9882634282112122
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.13",
+    "client_ms": 140.9626081585884,
+    "request_id": "req_60cad850e52d4591",
+    "worker_rpc_ms": 87.44748681783676
+  },
+  {
+    "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+    "cell": "8830201041fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+          "cellId": "8830201041fffff",
+          "period": "2020",
+          "state": "ok",
+          "mean": 0.7441679757030107,
+          "pixelCount": 599,
+          "validAreaM2": 485158.401824165,
+          "totalAreaM2": 485158.4018241562,
+          "weightSum": 539.0648909157389,
+          "sumValueWeight": 401.15482864532976,
+          "classAreaM2": null,
+          "minValue": 0.4808332026004791,
+          "maxValue": 0.9017696380615234
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 143.86209659278393,
+    "request_id": "req_f8dc66981cad4c0d",
+    "worker_rpc_ms": 90.21854773163795
+  },
+  {
+    "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+    "cell": "8830208759fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+          "cellId": "8830208759fffff",
+          "period": "2020",
+          "state": "ok",
+          "mean": 0.7618919272908824,
+          "pixelCount": 603,
+          "validAreaM2": 488668.1222884649,
+          "totalAreaM2": 488668.12228845764,
+          "weightSum": 542.9645803205166,
+          "sumValueWeight": 413.6803305510835,
+          "classAreaM2": null,
+          "minValue": 0.5504776239395142,
+          "maxValue": 0.8898798227310181
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 142.98903197050095,
+    "request_id": "req_955a504fe5e6407f",
+    "worker_rpc_ms": 81.66482299566269
+  },
+  {
+    "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+    "cell": "883022b591fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+          "cellId": "883022b591fffff",
+          "period": "2020",
+          "state": "empty",
+          "mean": null,
+          "pixelCount": 0,
+          "validAreaM2": 0.0,
+          "totalAreaM2": 475689.86209407524,
+          "weightSum": 0.0,
+          "sumValueWeight": 0.0,
+          "classAreaM2": null,
+          "minValue": null,
+          "maxValue": null
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 160.879448056221,
+    "request_id": "req_39a0e59e353e43e0",
+    "worker_rpc_ms": 102.54468396306038
+  }
+]

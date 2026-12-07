@@ -1,0 +1,2423 @@
+{
+  "stamp": "20261204T055212Z",
+  "start_health": {
+    "http://127.0.0.1:8101": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sand_platform/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 10,
+        "slices": 145,
+        "layouts": 8,
+        "scopes": 2,
+        "windows": 1036,
+        "facts": 64061,
+        "workerSlices": 4
+      }
+    },
+    "http://127.0.0.1:18201": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 1,
+        "slices": 2,
+        "layouts": 2,
+        "scopes": 0,
+        "windows": 24,
+        "facts": 24,
+        "workerSlices": 0
+      },
+      "node": "w13",
+      "host": "slave01"
+    },
+    "http://127.0.0.1:18202": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 1,
+        "slices": 2,
+        "layouts": 2,
+        "scopes": 0,
+        "windows": 25,
+        "facts": 25,
+        "workerSlices": 0
+      },
+      "node": "w14",
+      "host": "slave02"
+    }
+  },
+  "final_health": {
+    "http://127.0.0.1:8101": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sand_platform/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 14,
+        "slices": 177,
+        "layouts": 16,
+        "scopes": 2,
+        "windows": 1144,
+        "facts": 64445,
+        "workerSlices": 36
+      }
+    },
+    "http://127.0.0.1:18201": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 5,
+        "slices": 26,
+        "layouts": 11,
+        "scopes": 0,
+        "windows": 132,
+        "facts": 312,
+        "workerSlices": 0
+      },
+      "node": "w13",
+      "host": "slave01"
+    },
+    "http://127.0.0.1:18202": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 3,
+        "slices": 10,
+        "layouts": 7,
+        "scopes": 0,
+        "windows": 85,
+        "facts": 121,
+        "workerSlices": 0
+      },
+      "node": "w14",
+      "host": "slave02"
+    }
+  },
+  "results": [
+    {
+      "manifest": {
+        "dataset": "D0_M",
+        "assets": [
+          {
+            "id": "r03_s10_2000_NDVI",
+            "year": "2000",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s10_2000_NDVI.tif",
+            "bytes": 5799676,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "r03_s11_2000_NDVI",
+            "year": "2000",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s11_2000_NDVI.tif",
+            "bytes": 16519447,
+            "sha256": "ee095e27f16c11e4703308ab9f2cd57c63b054ebf997d91e81ec230e4491e620",
+            "copy": "D0_M-1.tif"
+          },
+          {
+            "id": "r03_s10_2008_NDVI",
+            "year": "2008",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s10_2008_NDVI.tif",
+            "bytes": 5799692,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "r03_s11_2008_NDVI",
+            "year": "2008",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s11_2008_NDVI.tif",
+            "bytes": 16519440,
+            "sha256": "9e27ee41f5ca3cf4beedeea49cfc320b7917a5f20cbad9815762605c6c71c874",
+            "copy": "D0_M-3.tif"
+          },
+          {
+            "id": "r03_s10_2016_NDVI",
+            "year": "2016",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s10_2016_NDVI.tif",
+            "bytes": 5799879,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "r03_s11_2016_NDVI",
+            "year": "2016",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s11_2016_NDVI.tif",
+            "bytes": 16519448,
+            "sha256": "0aebd74e33214a07a81b6b3b1b3b62d2b2df09fc0106d6bf89e88d71e52048c5",
+            "copy": "D0_M-5.tif"
+          },
+          {
+            "id": "r03_s10_2025_NDVI",
+            "year": "2025",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s10_2025_NDVI.tif",
+            "bytes": 5799634,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "r03_s11_2025_NDVI",
+            "year": "2025",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/cog_v14/D0_M/r03/s11_2025_NDVI.tif",
+            "bytes": 16519442,
+            "sha256": "b37ebb05f70c41c5b787db2994e60d87918099a9f7975c239e9062161add033f",
+            "copy": "D0_M-7.tif"
+          }
+        ],
+        "cells": [
+          "8830049449fffff",
+          "8830222299fffff",
+          "88302225adfffff",
+          "8830222ca7fffff",
+          "8830222ee9fffff",
+          "883022358dfffff",
+          "883022371dfffff",
+          "883022a0c1fffff",
+          "883022a295fffff",
+          "883022ac57fffff",
+          "883022adebfffff",
+          "883022b509fffff"
+        ]
+      },
+      "registrations": {
+        "w13": {
+          "product": "exp-storage-20261204T055212Z-D0_M-w13",
+          "duration_ms": 5489.586543291807,
+          "workers": {
+            "http://127.0.0.1:18201": 96
+          }
+        },
+        "w13_w14": {
+          "product": "exp-storage-20261204T055212Z-D0_M-w13_w14",
+          "duration_ms": 2544.570641592145,
+          "workers": {
+            "http://127.0.0.1:18201": 48,
+            "http://127.0.0.1:18202": 48
+          }
+        }
+      },
+      "rows": [
+        {
+          "mode": "w13",
+          "repeat": 0,
+          "wall_ms": 1441.443283110857,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 32,
+                "windowBlockTouches": 96,
+                "requestedPixels": 86816,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 32,
+                    "windowBlockTouches": 96,
+                    "requestedPixels": 86816
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 117.55184107460082,
+            "planMs": 2.5427249493077397,
+            "readMs": 84.22023837920278,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_8ef044340da249f9807cbf5ef319a772",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 117.55184107460082,
+                    "planMs": 2.5427249493077397,
+                    "readMs": 84.22023837920278,
+                    "openCalls": 8.0,
+                    "readCalls": 32.0,
+                    "pixelsRead": 8388608.0,
+                    "requiredBlocks": 32.0,
+                    "plannedBlocks": 32.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_cdf4b324045b47ddbc500d147f43cea8"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 0,
+          "wall_ms": 1006.8036299198866,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43296,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43296
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43520,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43520
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 130.995302926749,
+            "planMs": 2.5847882498055696,
+            "readMs": 82.25518197286874,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_aff2ca24764643c18d4d58ee99014568",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 87.93657505884767,
+                    "planMs": 1.249212073162198,
+                    "readMs": 63.90093092340976,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_ad3df4a872ec458d837d437d11404a0b",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 43.058727867901325,
+                    "planMs": 1.3355761766433716,
+                    "readMs": 18.35425104945898,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_2c591aad4fb3470fb8b3527a0671ecf6"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 1,
+          "wall_ms": 544.3125106394291,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43296,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43296
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43520,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43520
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 135.12383215129375,
+            "planMs": 2.473285305313766,
+            "readMs": 88.167434791103,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_4a19b02baf414505b0c78d17db42466d",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 87.30536699295044,
+                    "planMs": 1.2332609621807933,
+                    "readMs": 63.797488110139966,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_43f2691a69894a188aaca6634f3dc7c6",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 47.818465158343315,
+                    "planMs": 1.2400243431329727,
+                    "readMs": 24.36994668096304,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_ce6459a9371c48ecb31ba5c54615391f"
+        },
+        {
+          "mode": "w13",
+          "repeat": 1,
+          "wall_ms": 513.1230782717466,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 32,
+                "windowBlockTouches": 96,
+                "requestedPixels": 86816,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 32,
+                    "windowBlockTouches": 96,
+                    "requestedPixels": 86816
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 123.49389598239213,
+            "planMs": 2.6400189381092787,
+            "readMs": 87.51597988884896,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_0ea009b95c7140e5a8caee62762ee9eb",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 123.49389598239213,
+                    "planMs": 2.6400189381092787,
+                    "readMs": 87.51597988884896,
+                    "openCalls": 8.0,
+                    "readCalls": 32.0,
+                    "pixelsRead": 8388608.0,
+                    "requiredBlocks": 32.0,
+                    "plannedBlocks": 32.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_44c80a63c6a04a628d01729c205986cd"
+        },
+        {
+          "mode": "w13",
+          "repeat": 2,
+          "wall_ms": 504.9155745655298,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 32,
+                "windowBlockTouches": 96,
+                "requestedPixels": 86816,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 32,
+                    "windowBlockTouches": 96,
+                    "requestedPixels": 86816
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 125.68169296719134,
+            "planMs": 2.606597961857915,
+            "readMs": 87.09618169814348,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_bd5c6926b0574c5b944833a8bbcc7cef",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 125.68169296719134,
+                    "planMs": 2.606597961857915,
+                    "readMs": 87.09618169814348,
+                    "openCalls": 8.0,
+                    "readCalls": 32.0,
+                    "pixelsRead": 8388608.0,
+                    "requiredBlocks": 32.0,
+                    "plannedBlocks": 32.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_64e90266d2ee43a9ad073adcf4f6bba3"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 2,
+          "wall_ms": 576.0515201836824,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43296,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43296
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43520,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43520
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 130.62867475673556,
+            "planMs": 2.5247271405532956,
+            "readMs": 82.28749432601035,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_1f21cef3716548888d25aafa497aada3",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 87.28157402947545,
+                    "planMs": 1.2687520356848836,
+                    "readMs": 63.28625627793372,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_25cac926dc574174972e85dc01d0d673",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 43.34710072726011,
+                    "planMs": 1.255975104868412,
+                    "readMs": 19.00123804807663,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_fbb3824157f240079fc649e0c6f94494"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 3,
+          "wall_ms": 575.643889605999,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43296,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43296
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43520,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43520
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 135.69018396083266,
+            "planMs": 2.547785290516913,
+            "readMs": 88.27658696100116,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_4ec83979c7f84c378cf998fd97940964",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 86.47126297000796,
+                    "planMs": 1.231399946846068,
+                    "readMs": 62.99377279356122,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_967586d404cd494f9cd06715eadd0e33",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 49.2189209908247,
+                    "planMs": 1.316385343670845,
+                    "readMs": 25.282814167439938,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_7ff2548f1bed471dbc5430c646699cfd"
+        },
+        {
+          "mode": "w13",
+          "repeat": 3,
+          "wall_ms": 478.0147410929203,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 32,
+                "windowBlockTouches": 96,
+                "requestedPixels": 86816,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 32,
+                    "windowBlockTouches": 96,
+                    "requestedPixels": 86816
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 113.17479400895536,
+            "planMs": 2.5194130139425397,
+            "readMs": 78.85681593324989,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_d18fd3956f1c42fd97b0c3cd3fe24067",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 113.17479400895536,
+                    "planMs": 2.5194130139425397,
+                    "readMs": 78.85681593324989,
+                    "openCalls": 8.0,
+                    "readCalls": 32.0,
+                    "pixelsRead": 8388608.0,
+                    "requiredBlocks": 32.0,
+                    "plannedBlocks": 32.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_9b76581f4a7d4dfdbe46a86c0a4c2243"
+        },
+        {
+          "mode": "w13",
+          "repeat": 4,
+          "wall_ms": 473.71427342295647,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 32,
+                "windowBlockTouches": 96,
+                "requestedPixels": 86816,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 32,
+                    "windowBlockTouches": 96,
+                    "requestedPixels": 86816
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 116.00524303503335,
+            "planMs": 2.5021920446306467,
+            "readMs": 81.70306729152799,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_4aab7d49f3974fde8ccd3e69dedd6fa8",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 116.00524303503335,
+                    "planMs": 2.5021920446306467,
+                    "readMs": 81.70306729152799,
+                    "openCalls": 8.0,
+                    "readCalls": 32.0,
+                    "pixelsRead": 8388608.0,
+                    "requiredBlocks": 32.0,
+                    "plannedBlocks": 32.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_c86421aa80d34856b65233d370270671"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 4,
+          "wall_ms": 571.3573526591063,
+          "facts": 96,
+          "hash": "931541407c4dbf4ae1454e84e380d544ffdf42a47d8f4d3b8e4998ea2bec08f5",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 32,
+            "windowBlockTouches": 96,
+            "requestedPixels": 86816,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43296,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43296
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 16,
+                "windowBlockTouches": 48,
+                "requestedPixels": 43520,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 16,
+                    "windowBlockTouches": 48,
+                    "requestedPixels": 43520
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 135.01240697223693,
+            "planMs": 2.4968358920887113,
+            "readMs": 87.26302557624876,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_82e63bd9df0840998f25cd3ff0749125",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 92.52967697102576,
+                    "planMs": 1.2679119827225804,
+                    "readMs": 68.12627729959786,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_ca5edcb38f5049b5a7419253da3549bb",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 42.482730001211166,
+                    "planMs": 1.2289239093661308,
+                    "readMs": 19.136748276650906,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_6a86dd6c602e46bf8832ca1dd4cb5a1f"
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "dataset": "D2",
+        "assets": [
+          {
+            "id": "LC08_L2SP_119031_20180818_02_T2_NDVI",
+            "year": "2018",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20180818_02_T2_NDVI.tif",
+            "bytes": 314770,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "LC08_L2SP_119032_20180701_02_T1_NDVI",
+            "year": "2018",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180701_02_T1_NDVI.tif",
+            "bytes": 314305,
+            "sha256": "d4609e719fcdcff4d15690a9fc3e1a8e7428f85c400681abe2a664ef8b17a725",
+            "copy": "D2-1.tif"
+          },
+          {
+            "id": "LC08_L2SP_119031_20190805_02_T1_NDVI",
+            "year": "2019",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20190805_02_T1_NDVI.tif",
+            "bytes": 9125937,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "LC08_L2SP_119032_20190805_02_T1_NDVI",
+            "year": "2019",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20190805_02_T1_NDVI.tif",
+            "bytes": 8115268,
+            "sha256": "709cd0c0c76147c5de07040d371f6ac1d649d52c665907c598ea3f798eed370a",
+            "copy": "D2-3.tif"
+          },
+          {
+            "id": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+            "year": "2020",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+            "bytes": 136450877,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "LC08_L2SP_119031_20200807_02_T1_NDVI",
+            "year": "2020",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200807_02_T1_NDVI.tif",
+            "bytes": 108087251,
+            "sha256": "60f96b41568d6fa577e7cc1e8b5985c408a044579461a0c2f1e22ff53ee17abd",
+            "copy": "D2-5.tif"
+          },
+          {
+            "id": "LC08_L2SP_119031_20210709_02_T2_NDVI",
+            "year": "2021",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20210709_02_T2_NDVI.tif",
+            "bytes": 314770,
+            "sha256": null,
+            "copy": null
+          },
+          {
+            "id": "LC08_L2SP_119032_20210709_02_T2_NDVI",
+            "year": "2021",
+            "uri": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20210709_02_T2_NDVI.tif",
+            "bytes": 22256257,
+            "sha256": "6093170d18970e08f49575cda6bb5cdd385078f0c2e6e34d4988ef69f08629cf",
+            "copy": "D2-7.tif"
+          }
+        ],
+        "cells": [
+          "8830201041fffff",
+          "8830202d51fffff",
+          "88302065a7fffff",
+          "8830207535fffff",
+          "8830208759fffff",
+          "883020b199fffff",
+          "8830214239fffff",
+          "8830215a97fffff",
+          "883022b591fffff",
+          "8830252917fffff",
+          "8830256029fffff",
+          "8830257109fffff"
+        ]
+      },
+      "registrations": {
+        "w13": {
+          "product": "exp-storage-20261204T055212Z-D2-w13",
+          "duration_ms": 12867.02231504023,
+          "workers": {
+            "http://127.0.0.1:18201": 96
+          }
+        },
+        "w13_w14": {
+          "product": "exp-storage-20261204T055212Z-D2-w13_w14",
+          "duration_ms": 2237.038768827915,
+          "workers": {
+            "http://127.0.0.1:18201": 48,
+            "http://127.0.0.1:18202": 48
+          }
+        }
+      },
+      "rows": [
+        {
+          "mode": "w13",
+          "repeat": 0,
+          "wall_ms": 3897.06989005208,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 104,
+                "windowBlockTouches": 110,
+                "requestedPixels": 91180,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 104,
+                    "windowBlockTouches": 110,
+                    "requestedPixels": 91180
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 174.49300503358245,
+            "planMs": 3.8215420208871365,
+            "readMs": 137.94360647443682,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_0c4dcfeab9b84fa39ebc002e8e0c8263",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 174.49300503358245,
+                    "planMs": 3.8215420208871365,
+                    "readMs": 137.94360647443682,
+                    "openCalls": 8.0,
+                    "readCalls": 92.0,
+                    "pixelsRead": 5311860.0,
+                    "requiredBlocks": 104.0,
+                    "plannedBlocks": 104.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_7e976346ce4244589c616aac5d03b1f4"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 0,
+          "wall_ms": 2474.0225840359926,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 58,
+                "windowBlockTouches": 58,
+                "requestedPixels": 46032,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 58,
+                    "windowBlockTouches": 58,
+                    "requestedPixels": 46032
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 46,
+                "windowBlockTouches": 52,
+                "requestedPixels": 45148,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 46,
+                    "windowBlockTouches": 52,
+                    "requestedPixels": 45148
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 193.330493173562,
+            "planMs": 6.044912035576999,
+            "readMs": 138.98736878763884,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_24b1e3f1c7ef4840a435d8e3c3ee89e3",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 100.27882398571819,
+                    "planMs": 2.25376698654145,
+                    "readMs": 72.91766058187932,
+                    "openCalls": 4.0,
+                    "readCalls": 48.0,
+                    "pixelsRead": 46032.0,
+                    "requiredBlocks": 58.0,
+                    "plannedBlocks": 58.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_5c1fc1aa8d9d4c92a766547bca8e9f18",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 93.0516691878438,
+                    "planMs": 3.791145049035549,
+                    "readMs": 66.06970820575953,
+                    "openCalls": 4.0,
+                    "readCalls": 44.0,
+                    "pixelsRead": 5265828.0,
+                    "requiredBlocks": 46.0,
+                    "plannedBlocks": 46.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_0a175ffa9c174755b8c66e04f994b551"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 1,
+          "wall_ms": 603.7915181368589,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 58,
+                "windowBlockTouches": 58,
+                "requestedPixels": 46032,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 58,
+                    "windowBlockTouches": 58,
+                    "requestedPixels": 46032
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 46,
+                "windowBlockTouches": 52,
+                "requestedPixels": 45148,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 46,
+                    "windowBlockTouches": 52,
+                    "requestedPixels": 45148
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 190.76980103272945,
+            "planMs": 4.017112427391112,
+            "readMs": 141.34723029565066,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_54fc1ef71e5942fcab0eb14f8eb1095e",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 94.72735703457147,
+                    "planMs": 2.0611180225387216,
+                    "readMs": 70.61705819796771,
+                    "openCalls": 4.0,
+                    "readCalls": 48.0,
+                    "pixelsRead": 46032.0,
+                    "requiredBlocks": 58.0,
+                    "plannedBlocks": 58.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_6bea9586015544eb90871b107adb7c93",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 96.04244399815798,
+                    "planMs": 1.9559944048523903,
+                    "readMs": 70.73017209768295,
+                    "openCalls": 4.0,
+                    "readCalls": 44.0,
+                    "pixelsRead": 5265828.0,
+                    "requiredBlocks": 46.0,
+                    "plannedBlocks": 46.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_515eba0928404c83891170aacc37f3f1"
+        },
+        {
+          "mode": "w13",
+          "repeat": 1,
+          "wall_ms": 513.4244784712791,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 104,
+                "windowBlockTouches": 110,
+                "requestedPixels": 91180,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 104,
+                    "windowBlockTouches": 110,
+                    "requestedPixels": 91180
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 178.77079895697534,
+            "planMs": 3.8317209109663963,
+            "readMs": 143.44403892755508,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_b8b0fc929e1e4787ab972888d4bbb432",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 178.77079895697534,
+                    "planMs": 3.8317209109663963,
+                    "readMs": 143.44403892755508,
+                    "openCalls": 8.0,
+                    "readCalls": 92.0,
+                    "pixelsRead": 5311860.0,
+                    "requiredBlocks": 104.0,
+                    "plannedBlocks": 104.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_c11dbbd569fd4690ad4a8c6dbd6ccad9"
+        },
+        {
+          "mode": "w13",
+          "repeat": 2,
+          "wall_ms": 505.3351912647486,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 104,
+                "windowBlockTouches": 110,
+                "requestedPixels": 91180,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 104,
+                    "windowBlockTouches": 110,
+                    "requestedPixels": 91180
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 170.1793980319053,
+            "planMs": 3.931135986931622,
+            "readMs": 135.3745071683079,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_8e40e4b9d5be484db169c39ad7b3c164",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 170.1793980319053,
+                    "planMs": 3.931135986931622,
+                    "readMs": 135.3745071683079,
+                    "openCalls": 8.0,
+                    "readCalls": 92.0,
+                    "pixelsRead": 5311860.0,
+                    "requiredBlocks": 104.0,
+                    "plannedBlocks": 104.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_44b9789497154b1297369aef9310c638"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 2,
+          "wall_ms": 597.4913816899061,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 58,
+                "windowBlockTouches": 58,
+                "requestedPixels": 46032,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 58,
+                    "windowBlockTouches": 58,
+                    "requestedPixels": 46032
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 46,
+                "windowBlockTouches": 52,
+                "requestedPixels": 45148,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 46,
+                    "windowBlockTouches": 52,
+                    "requestedPixels": 45148
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 179.14278293028474,
+            "planMs": 4.035200108774006,
+            "readMs": 131.14945509005338,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_9f80220bd3f9407b9df264069ca6f008",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 94.82636908069253,
+                    "planMs": 2.0098249660804868,
+                    "readMs": 71.07760955113918,
+                    "openCalls": 4.0,
+                    "readCalls": 48.0,
+                    "pixelsRead": 46032.0,
+                    "requiredBlocks": 58.0,
+                    "plannedBlocks": 58.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_4ac92a653df543aea04a0cc51def0318",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 84.31641384959221,
+                    "planMs": 2.0253751426935196,
+                    "readMs": 60.071845538914204,
+                    "openCalls": 4.0,
+                    "readCalls": 44.0,
+                    "pixelsRead": 5265828.0,
+                    "requiredBlocks": 46.0,
+                    "plannedBlocks": 46.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_8b470349ea9c4b62b8407bd2c5491f6e"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 3,
+          "wall_ms": 581.4009625464678,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 58,
+                "windowBlockTouches": 58,
+                "requestedPixels": 46032,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 58,
+                    "windowBlockTouches": 58,
+                    "requestedPixels": 46032
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 46,
+                "windowBlockTouches": 52,
+                "requestedPixels": 45148,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 46,
+                    "windowBlockTouches": 52,
+                    "requestedPixels": 45148
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 181.786845671013,
+            "planMs": 4.043991211801767,
+            "readMs": 132.774481899105,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_6c5767d1bdc944e59e143fa191482bfa",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 95.55707802064717,
+                    "planMs": 2.06168694421649,
+                    "readMs": 71.0904881125316,
+                    "openCalls": 4.0,
+                    "readCalls": 48.0,
+                    "pixelsRead": 46032.0,
+                    "requiredBlocks": 58.0,
+                    "plannedBlocks": 58.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_f7a8e3f1907c4d759ab446c69d236544",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 86.22976765036583,
+                    "planMs": 1.9823042675852776,
+                    "readMs": 61.68399378657341,
+                    "openCalls": 4.0,
+                    "readCalls": 44.0,
+                    "pixelsRead": 5265828.0,
+                    "requiredBlocks": 46.0,
+                    "plannedBlocks": 46.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_9def038dd1a54d5b8eab5268bc84ba55"
+        },
+        {
+          "mode": "w13",
+          "repeat": 3,
+          "wall_ms": 496.67919985949993,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 104,
+                "windowBlockTouches": 110,
+                "requestedPixels": 91180,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 104,
+                    "windowBlockTouches": 110,
+                    "requestedPixels": 91180
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 175.69559009280056,
+            "planMs": 3.8617108948528767,
+            "readMs": 140.75435977429152,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_8a896640e1d64f2c9ae2409ebaf02dc7",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 175.69559009280056,
+                    "planMs": 3.8617108948528767,
+                    "readMs": 140.75435977429152,
+                    "openCalls": 8.0,
+                    "readCalls": 92.0,
+                    "pixelsRead": 5311860.0,
+                    "requiredBlocks": 104.0,
+                    "plannedBlocks": 104.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_87fdbeb44fed4d3f80e9707ace728002"
+        },
+        {
+          "mode": "w13",
+          "repeat": 4,
+          "wall_ms": 530.6392293423414,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 96,
+                "uniqueBlocks": 104,
+                "windowBlockTouches": 110,
+                "requestedPixels": 91180,
+                "parts": [
+                  {
+                    "requests": 96,
+                    "uniqueBlocks": 104,
+                    "windowBlockTouches": 110,
+                    "requestedPixels": 91180
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 168.02993707824498,
+            "planMs": 3.8947430439293385,
+            "readMs": 132.51594512257725,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_3324883598c04bf9a05a5de6c49fdca4",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 168.02993707824498,
+                    "planMs": 3.8947430439293385,
+                    "readMs": 132.51594512257725,
+                    "openCalls": 8.0,
+                    "readCalls": 92.0,
+                    "pixelsRead": 5311860.0,
+                    "requiredBlocks": 104.0,
+                    "plannedBlocks": 104.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_cb0340daadc94bc0bacdcae69b340277"
+        },
+        {
+          "mode": "w13_w14",
+          "repeat": 4,
+          "wall_ms": 605.7345364242792,
+          "facts": 96,
+          "hash": "5831e4757ac0eb535679743001a022e989b8a2d60b791153d34b02bc2f8aa3da",
+          "plan": {
+            "requests": 96,
+            "uniqueBlocks": 104,
+            "windowBlockTouches": 110,
+            "requestedPixels": 91180,
+            "parts": [
+              {
+                "requests": 48,
+                "uniqueBlocks": 58,
+                "windowBlockTouches": 58,
+                "requestedPixels": 46032,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 58,
+                    "windowBlockTouches": 58,
+                    "requestedPixels": 46032
+                  }
+                ]
+              },
+              {
+                "requests": 48,
+                "uniqueBlocks": 46,
+                "windowBlockTouches": 52,
+                "requestedPixels": 45148,
+                "parts": [
+                  {
+                    "requests": 48,
+                    "uniqueBlocks": 46,
+                    "windowBlockTouches": 52,
+                    "requestedPixels": 45148
+                  }
+                ]
+              }
+            ]
+          },
+          "stats": {
+            "totalMs": 181.45550356712192,
+            "planMs": 3.9602976758033037,
+            "readMs": 133.58068536035717,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_a518b7a4f5bd40b7927eb6df66402c02",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 94.74245307501405,
+                    "planMs": 2.021895023062825,
+                    "readMs": 71.00409711711109,
+                    "openCalls": 4.0,
+                    "readCalls": 48.0,
+                    "pixelsRead": 46032.0,
+                    "requiredBlocks": 58.0,
+                    "plannedBlocks": 58.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_a0e0961ddae842cea8982d5ed72b10c2",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 86.71305049210787,
+                    "planMs": 1.9384026527404785,
+                    "readMs": 62.57658824324608,
+                    "openCalls": 4.0,
+                    "readCalls": 44.0,
+                    "pixelsRead": 5265828.0,
+                    "requiredBlocks": 46.0,
+                    "plannedBlocks": 46.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "run_id": "run_c4975bdd3a0444bd9a5155bbe49443f4"
+        }
+      ]
+    }
+  ]
+}

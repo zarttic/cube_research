@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<string>", line 124, in <module>
+  File "<string>", line 49, in choose_sample
+  File "<string>", line 30, in choose_valid_cell
+  File "<string>", line 25, in has_valid_pixels
+  File "<string>", line 72, in read_sample
+ValueError: r00_s00_2000_Albedo: source layout differs from the frozen catalog

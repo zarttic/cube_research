@@ -1,0 +1,9 @@
+2026-12-07 18:28:46.482 CST [1353016] LOG:  starting PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit
+2026-12-07 18:28:46.509 CST [1353016] LOG:  listening on Unix socket "/tmp/cube-lab-wp13r629/.s.PGSQL.5432"
+2026-12-07 18:28:46.595 CST [1353017] LOG:  database system was shut down at 2026-12-07 18:28:45 CST
+2026-12-07 18:28:46.628 CST [1353016] LOG:  database system is ready to accept connections
+2026-12-07 18:28:58.267 CST [1353016] LOG:  received fast shutdown request
+2026-12-07 18:28:58.296 CST [1353016] LOG:  aborting any active transactions
+2026-12-07 18:28:58.302 CST [1353016] LOG:  background worker "logical replication launcher" (PID 1353023) exited with exit code 1
+2026-12-07 18:28:58.302 CST [1353018] LOG:  shutting down
+2026-12-07 18:28:58.787 CST [1353016] LOG:  database system is shut down

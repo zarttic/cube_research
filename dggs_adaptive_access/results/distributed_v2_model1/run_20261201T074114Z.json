@@ -1,0 +1,26 @@
+{
+  "run_id": "20261201T074114Z",
+  "node": "inspur-PR2510R",
+  "catalog_sha256": "5cb283e94d6c2d7200152e564e1d5de8a27bdf5f73186919319424d102d121b4",
+  "config_hash": "eac973d93e28fe7c156fc67660137687e58ed33a908379d308da52df146ab9a7",
+  "methods": [
+    "B3",
+    "B5",
+    "B6",
+    "Ours"
+  ],
+  "repeats": 3,
+  "queries": 19,
+  "net_rtt_ms": 0.3,
+  "net_mb_per_s": 100.0,
+  "deps": {
+    "python": "3.10.12",
+    "rasterio": "1.4.4",
+    "gdal": "3.10.3",
+    "h3": "4.5.1",
+    "shapely": "2.1.2",
+    "pyproj": "3.7.1",
+    "numpy": "2.2.6"
+  },
+  "timestamp_utc": "2026-12-01T07:43:35Z"
+}

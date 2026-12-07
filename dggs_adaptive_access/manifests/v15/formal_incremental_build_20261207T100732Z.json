@@ -1,0 +1,4995 @@
+{
+  "input_sha256": {
+    "manifests/v15/incremental_cube_build_20261207T073421Z.json": "f77f54b89830b5c32c78242796d90a5f66ad65efd8df9468407c93e6a359e75a",
+    "manifests/v15/cube_execution_d2_initial.json": "cda137053454cb1dd2b3f7768b0da7ae2bac5272a86a16749b358ed6d6ecfcc4"
+  },
+  "source_sha256": {
+    "api.py": "f23fc2400e953b191888516994ff754da7a84f714211bb8ee921b8175b9c4cf9",
+    "catalog.py": "17c7093a351527aa0c00378e1d181b59efd6e35431205456f72900a305464cf6",
+    "distributed.py": "763106de7d64eb2db5e9205b14f8dbc5f689e5976fe456a210ba06412e120471",
+    "engine.py": "b7594b375b09cceadcc1bf152b6b2d8156042078f500e0ee02f42d323541d1ee",
+    "geo.py": "6b89c4c78cb7ab06c16a82391aff8c361febb5500557b5a1b943db1fd796430b",
+    "storage.py": "cdc40490c822b0504c2a1af4b9605dea79fc67e4f90749354ae66421b79f5027",
+    "worker.py": "d6f973b7083428d74902452a51d41da5f772b553952b0023fe5872860554cccb",
+    "worker_client.py": "1c67ad1841ff07f2b1053a83ec141357c12c330f224d7cd223764045001e74f5"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "gdal": "3.12.2",
+    "h3": "4.5.1",
+    "shapely": "2.2.0"
+  },
+  "worker_versions": {
+    "10.136.1.13": {
+      "source": {
+        "api.py": "eb4d2510c19b38d534b62b33c8b32d30d4b00e9cd353943cb6025ed000ef5c65",
+        "catalog.py": "17c7093a351527aa0c00378e1d181b59efd6e35431205456f72900a305464cf6",
+        "distributed.py": "358a0f1bd1e978135dcaf6e6aee2f19909bd34ff91e233a7d17594d8de977564",
+        "engine.py": "b7594b375b09cceadcc1bf152b6b2d8156042078f500e0ee02f42d323541d1ee",
+        "geo.py": "6b89c4c78cb7ab06c16a82391aff8c361febb5500557b5a1b943db1fd796430b",
+        "storage.py": "cdc40490c822b0504c2a1af4b9605dea79fc67e4f90749354ae66421b79f5027",
+        "worker.py": "d6f973b7083428d74902452a51d41da5f772b553952b0023fe5872860554cccb",
+        "worker_client.py": "1c67ad1841ff07f2b1053a83ec141357c12c330f224d7cd223764045001e74f5"
+      },
+      "runtime": {
+        "python": "3.12.14",
+        "gdal": "3.12.2",
+        "h3": "4.5.1",
+        "shapely": "2.2.0"
+      }
+    },
+    "10.136.1.14": {
+      "source": {
+        "api.py": "eb4d2510c19b38d534b62b33c8b32d30d4b00e9cd353943cb6025ed000ef5c65",
+        "catalog.py": "17c7093a351527aa0c00378e1d181b59efd6e35431205456f72900a305464cf6",
+        "distributed.py": "358a0f1bd1e978135dcaf6e6aee2f19909bd34ff91e233a7d17594d8de977564",
+        "engine.py": "b7594b375b09cceadcc1bf152b6b2d8156042078f500e0ee02f42d323541d1ee",
+        "geo.py": "6b89c4c78cb7ab06c16a82391aff8c361febb5500557b5a1b943db1fd796430b",
+        "storage.py": "cdc40490c822b0504c2a1af4b9605dea79fc67e4f90749354ae66421b79f5027",
+        "worker.py": "d6f973b7083428d74902452a51d41da5f772b553952b0023fe5872860554cccb",
+        "worker_client.py": "1c67ad1841ff07f2b1053a83ec141357c12c330f224d7cd223764045001e74f5"
+      },
+      "runtime": {
+        "python": "3.12.14",
+        "gdal": "3.12.2",
+        "h3": "4.5.1",
+        "shapely": "2.2.0"
+      }
+    }
+  },
+  "digest_mode": "fast at registration; full SHA-256 for selected worker samples outside timing",
+  "cache": "file page cache not evicted; each arm starts with empty DB tables, pools warmed outside timing",
+  "topology": "coordinator .16; .13/.14 worker HTTP over SSH; private PostgreSQL .16 with distinct databases",
+  "cases": {
+    "existing_layout": {
+      "prior": [
+        "LC08_L2SP_119030_20180701_02_T1_Albedo",
+        "LC08_L2SP_119030_20180701_02_T1_NDVI",
+        "LC08_L2SP_119030_20180701_02_T1_TGSI",
+        "LC08_L2SP_119030_20180717_02_T1_Albedo",
+        "LC08_L2SP_119030_20180717_02_T1_NDVI",
+        "LC08_L2SP_119030_20180717_02_T1_TGSI",
+        "LC08_L2SP_119031_20180818_02_T2_Albedo",
+        "LC08_L2SP_119031_20180818_02_T2_NDVI",
+        "LC08_L2SP_119031_20180818_02_T2_TGSI",
+        "LC08_L2SP_119031_20190805_02_T1_Albedo",
+        "LC08_L2SP_119031_20190805_02_T1_NDVI",
+        "LC08_L2SP_119031_20190805_02_T1_TGSI",
+        "LC08_L2SP_119031_20200722_02_T1_Albedo",
+        "LC08_L2SP_119031_20200722_02_T1_NDVI",
+        "LC08_L2SP_119031_20200722_02_T1_TGSI",
+        "LC08_L2SP_119031_20200807_02_T1_Albedo",
+        "LC08_L2SP_119031_20200807_02_T1_NDVI",
+        "LC08_L2SP_119031_20200807_02_T1_TGSI",
+        "LC08_L2SP_119032_20180701_02_T1_Albedo",
+        "LC08_L2SP_119032_20180701_02_T1_NDVI",
+        "LC08_L2SP_119032_20180701_02_T1_TGSI",
+        "LC08_L2SP_119032_20180717_02_T1_Albedo",
+        "LC08_L2SP_119032_20180717_02_T1_NDVI",
+        "LC08_L2SP_119032_20180717_02_T1_TGSI",
+        "LC08_L2SP_119032_20180802_02_T1_Albedo",
+        "LC08_L2SP_119032_20180802_02_T1_NDVI",
+        "LC08_L2SP_119032_20180802_02_T1_TGSI",
+        "LC08_L2SP_119032_20190805_02_T1_Albedo",
+        "LC08_L2SP_119032_20190805_02_T1_NDVI",
+        "LC08_L2SP_119032_20190805_02_T1_TGSI",
+        "LC08_L2SP_119032_20200722_02_T1_Albedo",
+        "LC08_L2SP_119032_20200722_02_T1_NDVI",
+        "LC08_L2SP_119032_20200722_02_T1_TGSI",
+        "LC08_L2SP_119032_20200807_02_T1_Albedo",
+        "LC08_L2SP_119032_20200807_02_T1_NDVI",
+        "LC08_L2SP_119032_20200807_02_T1_TGSI",
+        "LC08_L2SP_120029_20180708_02_T2_Albedo",
+        "LC08_L2SP_120029_20180708_02_T2_NDVI",
+        "LC08_L2SP_120029_20180708_02_T2_TGSI",
+        "LC08_L2SP_120029_20180724_02_T1_Albedo",
+        "LC08_L2SP_120029_20180724_02_T1_NDVI",
+        "LC08_L2SP_120029_20180724_02_T1_TGSI",
+        "LC08_L2SP_120029_20190828_02_T1_Albedo",
+        "LC08_L2SP_120029_20190828_02_T1_NDVI",
+        "LC08_L2SP_120029_20190828_02_T1_TGSI",
+        "LC08_L2SP_120030_20200814_02_T1_Albedo",
+        "LC08_L2SP_120030_20200814_02_T1_NDVI",
+        "LC08_L2SP_120030_20200814_02_T1_TGSI",
+        "LC08_L2SP_120032_20180809_02_T1_Albedo",
+        "LC08_L2SP_120032_20180809_02_T1_NDVI",
+        "LC08_L2SP_120032_20180809_02_T1_TGSI",
+        "LC08_L2SP_120032_20180825_02_T1_Albedo",
+        "LC08_L2SP_120032_20180825_02_T1_NDVI",
+        "LC08_L2SP_120032_20180825_02_T1_TGSI",
+        "LC08_L2SP_120032_20190812_02_T2_Albedo",
+        "LC08_L2SP_120032_20190812_02_T2_NDVI",
+        "LC08_L2SP_120032_20190812_02_T2_TGSI",
+        "LC08_L2SP_121029_20190718_02_T1_Albedo",
+        "LC08_L2SP_121029_20190718_02_T1_NDVI",
+        "LC08_L2SP_121029_20190718_02_T1_TGSI",
+        "LC08_L2SP_121029_20190819_02_T1_Albedo",
+        "LC08_L2SP_121029_20190819_02_T1_NDVI",
+        "LC08_L2SP_121029_20190819_02_T1_TGSI",
+        "LC08_L2SP_121029_20200720_02_T1_Albedo",
+        "LC08_L2SP_121029_20200720_02_T1_NDVI",
+        "LC08_L2SP_121029_20200720_02_T1_TGSI",
+        "LC08_L2SP_121031_20180816_02_T1_Albedo",
+        "LC08_L2SP_121031_20180816_02_T1_NDVI",
+        "LC08_L2SP_121031_20180816_02_T1_TGSI",
+        "LC08_L2SP_121031_20190702_02_T1_Albedo",
+        "LC08_L2SP_121031_20190702_02_T1_NDVI",
+        "LC08_L2SP_121031_20190702_02_T1_TGSI",
+        "LC08_L2SP_121031_20190819_02_T1_Albedo",
+        "LC08_L2SP_121031_20190819_02_T1_NDVI",
+        "LC08_L2SP_121031_20190819_02_T1_TGSI",
+        "LC08_L2SP_121032_20180816_02_T1_Albedo",
+        "LC08_L2SP_121032_20180816_02_T1_NDVI",
+        "LC08_L2SP_121032_20180816_02_T1_TGSI",
+        "LC08_L2SP_122029_20180722_02_T1_Albedo",
+        "LC08_L2SP_122029_20180722_02_T1_NDVI",
+        "LC08_L2SP_122029_20180722_02_T1_TGSI",
+        "LC08_L2SP_122029_20190725_02_T1_Albedo",
+        "LC08_L2SP_122029_20190725_02_T1_NDVI",
+        "LC08_L2SP_122029_20190725_02_T1_TGSI",
+        "LC08_L2SP_122029_20190810_02_T2_Albedo",
+        "LC08_L2SP_122029_20190810_02_T2_NDVI",
+        "LC08_L2SP_122029_20190810_02_T2_TGSI",
+        "LC08_L2SP_122029_20200711_02_T1_Albedo",
+        "LC08_L2SP_122029_20200711_02_T1_NDVI",
+        "LC08_L2SP_122029_20200711_02_T1_TGSI",
+        "LC08_L2SP_122030_20180807_02_T1_Albedo",
+        "LC08_L2SP_122030_20180807_02_T1_NDVI",
+        "LC08_L2SP_122030_20180807_02_T1_TGSI",
+        "LC08_L2SP_122030_20190709_02_T1_Albedo",
+        "LC08_L2SP_122030_20190709_02_T1_NDVI",
+        "LC08_L2SP_122030_20190709_02_T1_TGSI",
+        "LC08_L2SP_122030_20200812_02_T1_Albedo",
+        "LC08_L2SP_122030_20200812_02_T1_NDVI",
+        "LC08_L2SP_122030_20200812_02_T1_TGSI",
+        "LC08_L2SP_122031_20190826_02_T1_Albedo",
+        "LC08_L2SP_122031_20190826_02_T1_NDVI",
+        "LC08_L2SP_122031_20190826_02_T1_TGSI",
+        "LC08_L2SP_122032_20180706_02_T1_Albedo",
+        "LC08_L2SP_122032_20180706_02_T1_NDVI",
+        "LC08_L2SP_122032_20180706_02_T1_TGSI",
+        "LC08_L2SP_122032_20180722_02_T1_Albedo",
+        "LC08_L2SP_122032_20180722_02_T1_NDVI",
+        "LC08_L2SP_122032_20180722_02_T1_TGSI",
+        "LC08_L2SP_122032_20190810_02_T2_Albedo",
+        "LC08_L2SP_122032_20190810_02_T2_NDVI",
+        "LC08_L2SP_122032_20190810_02_T2_TGSI",
+        "LE07_L2SP_119030_20180826_02_T1_Albedo",
+        "LE07_L2SP_119030_20180826_02_T1_NDVI",
+        "LE07_L2SP_119030_20180826_02_T1_TGSI",
+        "LE07_L2SP_119031_20180810_02_T1_Albedo",
+        "LE07_L2SP_119031_20180810_02_T1_NDVI",
+        "LE07_L2SP_119031_20180810_02_T1_TGSI",
+        "LE07_L2SP_119031_20190829_02_T1_Albedo",
+        "LE07_L2SP_119031_20190829_02_T1_NDVI",
+        "LE07_L2SP_119031_20190829_02_T1_TGSI",
+        "LE07_L2SP_119031_20200815_02_T1_Albedo",
+        "LE07_L2SP_119031_20200815_02_T1_NDVI",
+        "LE07_L2SP_119031_20200815_02_T1_TGSI",
+        "LE07_L2SP_119032_20180810_02_T1_Albedo",
+        "LE07_L2SP_119032_20180810_02_T1_NDVI",
+        "LE07_L2SP_119032_20180810_02_T1_TGSI",
+        "LE07_L2SP_119032_20180826_02_T1_Albedo",
+        "LE07_L2SP_119032_20180826_02_T1_NDVI",
+        "LE07_L2SP_119032_20180826_02_T1_TGSI",
+        "LE07_L2SP_119032_20190712_02_T1_Albedo",
+        "LE07_L2SP_119032_20190712_02_T1_NDVI",
+        "LE07_L2SP_119032_20190712_02_T1_TGSI",
+        "LE07_L2SP_119032_20200815_02_T1_Albedo",
+        "LE07_L2SP_119032_20200815_02_T1_NDVI",
+        "LE07_L2SP_119032_20200815_02_T1_TGSI",
+        "LE07_L2SP_120029_20180716_02_T2_Albedo",
+        "LE07_L2SP_120029_20180716_02_T2_NDVI",
+        "LE07_L2SP_120029_20180716_02_T2_TGSI",
+        "LE07_L2SP_120029_20180817_02_T1_Albedo",
+        "LE07_L2SP_120029_20180817_02_T1_NDVI",
+        "LE07_L2SP_120029_20180817_02_T1_TGSI",
+        "LE07_L2SP_120029_20190703_02_T1_Albedo",
+        "LE07_L2SP_120029_20190703_02_T1_NDVI",
+        "LE07_L2SP_120029_20190703_02_T1_TGSI",
+        "LE07_L2SP_120029_20190804_02_T1_Albedo",
+        "LE07_L2SP_120029_20190804_02_T1_NDVI",
+        "LE07_L2SP_120029_20190804_02_T1_TGSI",
+        "LE07_L2SP_120029_20190820_02_T2_Albedo",
+        "LE07_L2SP_120029_20190820_02_T2_NDVI",
+        "LE07_L2SP_120029_20190820_02_T2_TGSI",
+        "LE07_L2SP_120029_20200705_02_T1_Albedo",
+        "LE07_L2SP_120029_20200705_02_T1_NDVI",
+        "LE07_L2SP_120029_20200705_02_T1_TGSI"
+      ],
+      "incoming": [
+        "LC08_L2SP_119032_20210810_02_T1_Albedo",
+        "LC08_L2SP_119032_20210810_02_T1_NDVI",
+        "LC08_L2SP_119032_20210810_02_T1_TGSI",
+        "LC08_L2SP_121031_20210723_02_T1_Albedo",
+        "LC08_L2SP_121031_20210723_02_T1_NDVI",
+        "LC08_L2SP_121031_20210723_02_T1_TGSI",
+        "LC08_L2SP_122030_20210730_02_T2_Albedo",
+        "LC08_L2SP_122030_20210730_02_T2_NDVI",
+        "LC08_L2SP_122030_20210730_02_T2_TGSI"
+      ],
+      "cells": [
+        "8830201041fffff",
+        "8830208759fffff",
+        "883022b591fffff",
+        "8830230141fffff",
+        "8830230145fffff",
+        "8830230169fffff",
+        "8830231893fffff",
+        "88302318e7fffff",
+        "8830231903fffff",
+        "883023190dfffff",
+        "88302319c1fffff",
+        "88302319dbfffff",
+        "883025c0a9fffff",
+        "883025c0adfffff",
+        "883025c105fffff",
+        "883025c11bfffff",
+        "883025ca5dfffff",
+        "883025d991fffff",
+        "8830309987fffff",
+        "8830309995fffff",
+        "883031b2b9fffff",
+        "883100580bfffff",
+        "8831005819fffff",
+        "8831005857fffff",
+        "883101c223fffff",
+        "883101c227fffff",
+        "8831062c15fffff",
+        "883108a8d1fffff",
+        "883108ac55fffff",
+        "883108aebbfffff",
+        "883109db6dfffff",
+        "88310a9253fffff",
+        "88311125adfffff",
+        "88311acb09fffff",
+        "88311b102dfffff",
+        "88311b1151fffff",
+        "88311b115bfffff",
+        "88311c4341fffff",
+        "88311c4343fffff",
+        "88311c435dfffff",
+        "88311dc455fffff",
+        "88312a6255fffff",
+        "88312a7197fffff",
+        "88312a7521fffff",
+        "88312a753dfffff",
+        "88312a7581fffff",
+        "88312a758bfffff",
+        "8831aba707fffff",
+        "8831aba72bfffff",
+        "8831aba739fffff",
+        "8831adada1fffff",
+        "88754e6499fffff"
+      ]
+    },
+    "new_layout": {
+      "prior": [
+        "LC08_L2SP_119030_20180701_02_T1_Albedo",
+        "LC08_L2SP_119030_20180701_02_T1_NDVI",
+        "LC08_L2SP_119030_20180701_02_T1_TGSI",
+        "LC08_L2SP_119030_20180717_02_T1_Albedo",
+        "LC08_L2SP_119030_20180717_02_T1_NDVI",
+        "LC08_L2SP_119030_20180717_02_T1_TGSI",
+        "LC08_L2SP_119031_20180818_02_T2_Albedo",
+        "LC08_L2SP_119031_20180818_02_T2_NDVI",
+        "LC08_L2SP_119031_20180818_02_T2_TGSI",
+        "LC08_L2SP_119031_20190805_02_T1_Albedo",
+        "LC08_L2SP_119031_20190805_02_T1_NDVI",
+        "LC08_L2SP_119031_20190805_02_T1_TGSI",
+        "LC08_L2SP_119031_20200722_02_T1_Albedo",
+        "LC08_L2SP_119031_20200722_02_T1_NDVI",
+        "LC08_L2SP_119031_20200722_02_T1_TGSI",
+        "LC08_L2SP_119031_20200807_02_T1_Albedo",
+        "LC08_L2SP_119031_20200807_02_T1_NDVI",
+        "LC08_L2SP_119031_20200807_02_T1_TGSI",
+        "LC08_L2SP_119032_20180701_02_T1_Albedo",
+        "LC08_L2SP_119032_20180701_02_T1_NDVI",
+        "LC08_L2SP_119032_20180701_02_T1_TGSI",
+        "LC08_L2SP_119032_20180717_02_T1_Albedo",
+        "LC08_L2SP_119032_20180717_02_T1_NDVI",
+        "LC08_L2SP_119032_20180717_02_T1_TGSI",
+        "LC08_L2SP_119032_20180802_02_T1_Albedo",
+        "LC08_L2SP_119032_20180802_02_T1_NDVI",
+        "LC08_L2SP_119032_20180802_02_T1_TGSI",
+        "LC08_L2SP_119032_20190805_02_T1_Albedo",
+        "LC08_L2SP_119032_20190805_02_T1_NDVI",
+        "LC08_L2SP_119032_20190805_02_T1_TGSI",
+        "LC08_L2SP_119032_20200722_02_T1_Albedo",
+        "LC08_L2SP_119032_20200722_02_T1_NDVI",
+        "LC08_L2SP_119032_20200722_02_T1_TGSI",
+        "LC08_L2SP_119032_20200807_02_T1_Albedo",
+        "LC08_L2SP_119032_20200807_02_T1_NDVI",
+        "LC08_L2SP_119032_20200807_02_T1_TGSI",
+        "LC08_L2SP_120029_20180708_02_T2_Albedo",
+        "LC08_L2SP_120029_20180708_02_T2_NDVI",
+        "LC08_L2SP_120029_20180708_02_T2_TGSI",
+        "LC08_L2SP_120029_20180724_02_T1_Albedo",
+        "LC08_L2SP_120029_20180724_02_T1_NDVI",
+        "LC08_L2SP_120029_20180724_02_T1_TGSI",
+        "LC08_L2SP_120029_20190828_02_T1_Albedo",
+        "LC08_L2SP_120029_20190828_02_T1_NDVI",
+        "LC08_L2SP_120029_20190828_02_T1_TGSI",
+        "LC08_L2SP_120030_20200814_02_T1_Albedo",
+        "LC08_L2SP_120030_20200814_02_T1_NDVI",
+        "LC08_L2SP_120030_20200814_02_T1_TGSI",
+        "LC08_L2SP_120032_20180809_02_T1_Albedo",
+        "LC08_L2SP_120032_20180809_02_T1_NDVI",
+        "LC08_L2SP_120032_20180809_02_T1_TGSI",
+        "LC08_L2SP_120032_20180825_02_T1_Albedo",
+        "LC08_L2SP_120032_20180825_02_T1_NDVI",
+        "LC08_L2SP_120032_20180825_02_T1_TGSI",
+        "LC08_L2SP_120032_20190812_02_T2_Albedo",
+        "LC08_L2SP_120032_20190812_02_T2_NDVI",
+        "LC08_L2SP_120032_20190812_02_T2_TGSI",
+        "LC08_L2SP_121029_20190718_02_T1_Albedo",
+        "LC08_L2SP_121029_20190718_02_T1_NDVI",
+        "LC08_L2SP_121029_20190718_02_T1_TGSI",
+        "LC08_L2SP_121029_20190819_02_T1_Albedo",
+        "LC08_L2SP_121029_20190819_02_T1_NDVI",
+        "LC08_L2SP_121029_20190819_02_T1_TGSI",
+        "LC08_L2SP_121029_20200720_02_T1_Albedo",
+        "LC08_L2SP_121029_20200720_02_T1_NDVI",
+        "LC08_L2SP_121029_20200720_02_T1_TGSI",
+        "LC08_L2SP_121031_20180816_02_T1_Albedo",
+        "LC08_L2SP_121031_20180816_02_T1_NDVI",
+        "LC08_L2SP_121031_20180816_02_T1_TGSI",
+        "LC08_L2SP_121031_20190702_02_T1_Albedo",
+        "LC08_L2SP_121031_20190702_02_T1_NDVI",
+        "LC08_L2SP_121031_20190702_02_T1_TGSI",
+        "LC08_L2SP_121031_20190819_02_T1_Albedo",
+        "LC08_L2SP_121031_20190819_02_T1_NDVI",
+        "LC08_L2SP_121031_20190819_02_T1_TGSI",
+        "LC08_L2SP_121032_20180816_02_T1_Albedo",
+        "LC08_L2SP_121032_20180816_02_T1_NDVI",
+        "LC08_L2SP_121032_20180816_02_T1_TGSI",
+        "LC08_L2SP_122029_20180722_02_T1_Albedo",
+        "LC08_L2SP_122029_20180722_02_T1_NDVI",
+        "LC08_L2SP_122029_20180722_02_T1_TGSI",
+        "LC08_L2SP_122029_20190725_02_T1_Albedo",
+        "LC08_L2SP_122029_20190725_02_T1_NDVI",
+        "LC08_L2SP_122029_20190725_02_T1_TGSI",
+        "LC08_L2SP_122029_20190810_02_T2_Albedo",
+        "LC08_L2SP_122029_20190810_02_T2_NDVI",
+        "LC08_L2SP_122029_20190810_02_T2_TGSI",
+        "LC08_L2SP_122029_20200711_02_T1_Albedo",
+        "LC08_L2SP_122029_20200711_02_T1_NDVI",
+        "LC08_L2SP_122029_20200711_02_T1_TGSI",
+        "LC08_L2SP_122030_20180807_02_T1_Albedo",
+        "LC08_L2SP_122030_20180807_02_T1_NDVI",
+        "LC08_L2SP_122030_20180807_02_T1_TGSI",
+        "LC08_L2SP_122030_20190709_02_T1_Albedo",
+        "LC08_L2SP_122030_20190709_02_T1_NDVI",
+        "LC08_L2SP_122030_20190709_02_T1_TGSI",
+        "LC08_L2SP_122030_20200812_02_T1_Albedo",
+        "LC08_L2SP_122030_20200812_02_T1_NDVI",
+        "LC08_L2SP_122030_20200812_02_T1_TGSI",
+        "LC08_L2SP_122031_20190826_02_T1_Albedo",
+        "LC08_L2SP_122031_20190826_02_T1_NDVI",
+        "LC08_L2SP_122031_20190826_02_T1_TGSI",
+        "LC08_L2SP_122032_20180706_02_T1_Albedo",
+        "LC08_L2SP_122032_20180706_02_T1_NDVI",
+        "LC08_L2SP_122032_20180706_02_T1_TGSI",
+        "LC08_L2SP_122032_20180722_02_T1_Albedo",
+        "LC08_L2SP_122032_20180722_02_T1_NDVI",
+        "LC08_L2SP_122032_20180722_02_T1_TGSI",
+        "LC08_L2SP_122032_20190810_02_T2_Albedo",
+        "LC08_L2SP_122032_20190810_02_T2_NDVI",
+        "LC08_L2SP_122032_20190810_02_T2_TGSI",
+        "LE07_L2SP_119030_20180826_02_T1_Albedo",
+        "LE07_L2SP_119030_20180826_02_T1_NDVI",
+        "LE07_L2SP_119030_20180826_02_T1_TGSI",
+        "LE07_L2SP_119031_20180810_02_T1_Albedo",
+        "LE07_L2SP_119031_20180810_02_T1_NDVI",
+        "LE07_L2SP_119031_20180810_02_T1_TGSI",
+        "LE07_L2SP_119031_20190829_02_T1_Albedo",
+        "LE07_L2SP_119031_20190829_02_T1_NDVI",
+        "LE07_L2SP_119031_20190829_02_T1_TGSI",
+        "LE07_L2SP_119031_20200815_02_T1_Albedo",
+        "LE07_L2SP_119031_20200815_02_T1_NDVI",
+        "LE07_L2SP_119031_20200815_02_T1_TGSI",
+        "LE07_L2SP_119032_20180810_02_T1_Albedo",
+        "LE07_L2SP_119032_20180810_02_T1_NDVI",
+        "LE07_L2SP_119032_20180810_02_T1_TGSI",
+        "LE07_L2SP_119032_20180826_02_T1_Albedo",
+        "LE07_L2SP_119032_20180826_02_T1_NDVI",
+        "LE07_L2SP_119032_20180826_02_T1_TGSI",
+        "LE07_L2SP_119032_20190712_02_T1_Albedo",
+        "LE07_L2SP_119032_20190712_02_T1_NDVI",
+        "LE07_L2SP_119032_20190712_02_T1_TGSI",
+        "LE07_L2SP_119032_20200815_02_T1_Albedo",
+        "LE07_L2SP_119032_20200815_02_T1_NDVI",
+        "LE07_L2SP_119032_20200815_02_T1_TGSI",
+        "LE07_L2SP_120029_20180716_02_T2_Albedo",
+        "LE07_L2SP_120029_20180716_02_T2_NDVI",
+        "LE07_L2SP_120029_20180716_02_T2_TGSI",
+        "LE07_L2SP_120029_20180817_02_T1_Albedo",
+        "LE07_L2SP_120029_20180817_02_T1_NDVI",
+        "LE07_L2SP_120029_20180817_02_T1_TGSI",
+        "LE07_L2SP_120029_20190703_02_T1_Albedo",
+        "LE07_L2SP_120029_20190703_02_T1_NDVI",
+        "LE07_L2SP_120029_20190703_02_T1_TGSI",
+        "LE07_L2SP_120029_20190804_02_T1_Albedo",
+        "LE07_L2SP_120029_20190804_02_T1_NDVI",
+        "LE07_L2SP_120029_20190804_02_T1_TGSI",
+        "LE07_L2SP_120029_20190820_02_T2_Albedo",
+        "LE07_L2SP_120029_20190820_02_T2_NDVI",
+        "LE07_L2SP_120029_20190820_02_T2_TGSI",
+        "LE07_L2SP_120029_20200705_02_T1_Albedo",
+        "LE07_L2SP_120029_20200705_02_T1_NDVI",
+        "LE07_L2SP_120029_20200705_02_T1_TGSI"
+      ],
+      "incoming": [
+        "LC08_L2SP_119030_20210826_02_T1_Albedo",
+        "LC08_L2SP_119030_20210826_02_T1_NDVI",
+        "LC08_L2SP_119030_20210826_02_T1_TGSI",
+        "LC08_L2SP_119031_20210709_02_T2_Albedo",
+        "LC08_L2SP_119031_20210709_02_T2_NDVI",
+        "LC08_L2SP_119031_20210709_02_T2_TGSI",
+        "LE07_L2SP_119031_20210717_02_T1_Albedo",
+        "LE07_L2SP_119031_20210717_02_T1_NDVI",
+        "LE07_L2SP_119031_20210717_02_T1_TGSI"
+      ],
+      "cells": [
+        "8830201041fffff",
+        "8830208759fffff",
+        "883022b591fffff",
+        "8830230141fffff",
+        "8830230145fffff",
+        "8830230169fffff",
+        "8830231893fffff",
+        "88302318e7fffff",
+        "8830231903fffff",
+        "883023190dfffff",
+        "88302319c1fffff",
+        "88302319dbfffff",
+        "883025c0a9fffff",
+        "883025c0adfffff",
+        "883025c105fffff",
+        "883025c11bfffff",
+        "883025ca5dfffff",
+        "883025d991fffff",
+        "8830309987fffff",
+        "8830309995fffff",
+        "883031b2b9fffff",
+        "883100580bfffff",
+        "8831005819fffff",
+        "8831005857fffff",
+        "883101c223fffff",
+        "883101c227fffff",
+        "8831062c15fffff",
+        "883108a8d1fffff",
+        "883108ac55fffff",
+        "883108aebbfffff",
+        "883109db6dfffff",
+        "88310a9253fffff",
+        "88311125adfffff",
+        "88311acb09fffff",
+        "88311b102dfffff",
+        "88311b1151fffff",
+        "88311b115bfffff",
+        "88311c4341fffff",
+        "88311c4343fffff",
+        "88311c435dfffff",
+        "88311dc455fffff",
+        "88312a6255fffff",
+        "88312a7197fffff",
+        "88312a7521fffff",
+        "88312a753dfffff",
+        "88312a7581fffff",
+        "88312a758bfffff",
+        "8831aba707fffff",
+        "8831aba72bfffff",
+        "8831aba739fffff",
+        "8831adada1fffff",
+        "88754e6499fffff"
+      ]
+    }
+  },
+  "pixel_samples": [
+    {
+      "asset": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+      "cell": "88311b102dfffff"
+    },
+    {
+      "asset": "LC08_L2SP_119032_20210810_02_T1_NDVI",
+      "cell": "8830231893fffff"
+    },
+    {
+      "asset": "LC08_L2SP_119030_20210826_02_T1_NDVI",
+      "cell": "883108aebbfffff"
+    },
+    {
+      "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+      "cell": "8830201041fffff"
+    },
+    {
+      "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+      "cell": "8830208759fffff"
+    },
+    {
+      "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+      "cell": "883022b591fffff"
+    },
+    {
+      "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+      "cell": "8830201041fffff"
+    },
+    {
+      "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+      "cell": "8830208759fffff"
+    },
+    {
+      "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+      "cell": "883022b591fffff"
+    }
+  ],
+  "assets": {
+    "LC08_L2SP_119030_20180701_02_T1_Albedo": {
+      "id": "LC08_L2SP_119030_20180701_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20180701_02_T1_Albedo.tif",
+      "bytes": 105375486,
+      "fast_digest": "fast:2033927f1194f56938f84067503560a66ee3cac7a1952b678ffe434bee88bc99",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          453285.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7741,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_405c60dd567909776e8a",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20180701_02_T1_NDVI": {
+      "id": "LC08_L2SP_119030_20180701_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20180701_02_T1_NDVI.tif",
+      "bytes": 109048203,
+      "fast_digest": "fast:1068be94e3cdcfd5515905abea4b5aea2a2f04bd5e79a343870f45bd3633f1e2",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          453285.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7741,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_405c60dd567909776e8a",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20180701_02_T1_TGSI": {
+      "id": "LC08_L2SP_119030_20180701_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20180701_02_T1_TGSI.tif",
+      "bytes": 104969209,
+      "fast_digest": "fast:cac9d160b499d7d6fd79c016a2f56e43bd8fd68c3d17c286395fa6c133f04f9a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          453285.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7741,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_405c60dd567909776e8a",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20180717_02_T1_Albedo": {
+      "id": "LC08_L2SP_119030_20180717_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20180717_02_T1_Albedo.tif",
+      "bytes": 77601690,
+      "fast_digest": "fast:78227780c44f95df104ce7057aaa84be292d81017e65d6aeeb412426920c350f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          453585.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7741,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_15865ec8ebd006336d6e",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20180717_02_T1_NDVI": {
+      "id": "LC08_L2SP_119030_20180717_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20180717_02_T1_NDVI.tif",
+      "bytes": 77063462,
+      "fast_digest": "fast:0437744ab0c15d82f6662e95804279dfc1557f6e6974a4f5f9dbd6a0ef3df178",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          453585.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7741,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_15865ec8ebd006336d6e",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20180717_02_T1_TGSI": {
+      "id": "LC08_L2SP_119030_20180717_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20180717_02_T1_TGSI.tif",
+      "bytes": 78059345,
+      "fast_digest": "fast:7bbbdb49a936401e0a5ffed1ae40080774d037ef989162f2a7955300fee55a89",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          453585.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7741,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_15865ec8ebd006336d6e",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20180818_02_T2_Albedo": {
+      "id": "LC08_L2SP_119031_20180818_02_T2_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20180818_02_T2_Albedo.tif",
+      "bytes": 314770,
+      "fast_digest": "fast:9da35c94f690be36bf414cbcbb7f33c9593b386188b3921960b4532c28c6d9de",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414885.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f7b6540237ed9bc91571",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20180818_02_T2_NDVI": {
+      "id": "LC08_L2SP_119031_20180818_02_T2_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20180818_02_T2_NDVI.tif",
+      "bytes": 314770,
+      "fast_digest": "fast:0c6b43a3b99928b7387120874d9b72dd56f11e060644e346b03ee3491c8dcebd",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414885.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f7b6540237ed9bc91571",
+      "sha256": "sha256:189a9611f8a843dafe4a88e6eacada771980bc0db6493e11a83bb51a4725a6fb"
+    },
+    "LC08_L2SP_119031_20180818_02_T2_TGSI": {
+      "id": "LC08_L2SP_119031_20180818_02_T2_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20180818_02_T2_TGSI.tif",
+      "bytes": 314770,
+      "fast_digest": "fast:3da24e97e4506fbdeeef24ebc55a582792839e00065bb579fbe3b069062a9fe6",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414885.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f7b6540237ed9bc91571",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20190805_02_T1_Albedo": {
+      "id": "LC08_L2SP_119031_20190805_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20190805_02_T1_Albedo.tif",
+      "bytes": 9198568,
+      "fast_digest": "fast:c8591d721adbbd0003a21e319fa14441071da2bb0de5528ba028205ee53010fc",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414885.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f7b6540237ed9bc91571",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20190805_02_T1_NDVI": {
+      "id": "LC08_L2SP_119031_20190805_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20190805_02_T1_NDVI.tif",
+      "bytes": 9125937,
+      "fast_digest": "fast:85e01533bb711ee642916261a9098f7648ee5c75473154dac3483cd98cee6c1e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414885.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f7b6540237ed9bc91571",
+      "sha256": "sha256:b5bee0f345fc6e15e01200069f2f448150816e12f9bb262b3a23a4df80d51985"
+    },
+    "LC08_L2SP_119031_20190805_02_T1_TGSI": {
+      "id": "LC08_L2SP_119031_20190805_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20190805_02_T1_TGSI.tif",
+      "bytes": 9288480,
+      "fast_digest": "fast:e6762ef01cab8c8740dc620dfbac2fd58bfe0a112582683d642e6eac95c44b6a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414885.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f7b6540237ed9bc91571",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20200722_02_T1_Albedo": {
+      "id": "LC08_L2SP_119031_20200722_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200722_02_T1_Albedo.tif",
+      "bytes": 136253042,
+      "fast_digest": "fast:84c3874079a3aa3db7bf27e5fc6551e40fadd466c5bc5d32dcb6ebc482486d79",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414585.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_67ab18704f458b012de6",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20200722_02_T1_NDVI": {
+      "id": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.14",
+      "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+      "bytes": 136450877,
+      "fast_digest": "fast:28b60e48aea75c286c4760cfb862508999cfcdfbd023f454b39b4ad9d1db8b62",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414585.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_67ab18704f458b012de6",
+      "sha256": "sha256:02d42940937059d4343b3983f03ebf39e034dd84a311b84334698f8323db09c3"
+    },
+    "LC08_L2SP_119031_20200722_02_T1_TGSI": {
+      "id": "LC08_L2SP_119031_20200722_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200722_02_T1_TGSI.tif",
+      "bytes": 136534474,
+      "fast_digest": "fast:cb7ee83561ab59bfcef682f45b5bfef10d9a8706f05c6ed90e8082393df2a7b9",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414585.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_67ab18704f458b012de6",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20200807_02_T1_Albedo": {
+      "id": "LC08_L2SP_119031_20200807_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200807_02_T1_Albedo.tif",
+      "bytes": 108197937,
+      "fast_digest": "fast:a396357c9fe3c4787a672b1fffce7e3cd2f5ce32487a0ef6ab9a081363bac8a0",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          415485.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1bcfd5240a5d72c19ef0",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20200807_02_T1_NDVI": {
+      "id": "LC08_L2SP_119031_20200807_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200807_02_T1_NDVI.tif",
+      "bytes": 108087251,
+      "fast_digest": "fast:de4e52e50a8ea63729b2780c96a1c9637c9a21c802f9c382e4f025ff743bdf2d",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          415485.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1bcfd5240a5d72c19ef0",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20200807_02_T1_TGSI": {
+      "id": "LC08_L2SP_119031_20200807_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200807_02_T1_TGSI.tif",
+      "bytes": 108520694,
+      "fast_digest": "fast:1eff9409913a41f057d75159c4f72822c7bcac9739af00b96ab1d1978ad4b1c8",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          415485.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1bcfd5240a5d72c19ef0",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180701_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20180701_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180701_02_T1_Albedo.tif",
+      "bytes": 314305,
+      "fast_digest": "fast:b0ef7c08d94b8afebb2f5207e9b5b9144613624867e0a8acf3f266b681ab3867",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376185.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_74b40f65e3ba1d4ad76f",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180701_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20180701_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180701_02_T1_NDVI.tif",
+      "bytes": 314305,
+      "fast_digest": "fast:b077c8dad5dd40a174143fd0fb2f8e47b9424b74c122157f4486a0d265ecaa43",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376185.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_74b40f65e3ba1d4ad76f",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180701_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20180701_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180701_02_T1_TGSI.tif",
+      "bytes": 314305,
+      "fast_digest": "fast:856407c41f98838463d5cfcde28746b6fa2c106468e42ca76b01d1ffe00c86c1",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376185.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_74b40f65e3ba1d4ad76f",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180717_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20180717_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180717_02_T1_Albedo.tif",
+      "bytes": 43052416,
+      "fast_digest": "fast:32f3265181dfaeb86176c922d3f65e94a987a778abd2957abf25a0808df0bbfd",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376485.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3b3345d188eefdefed5d",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180717_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20180717_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180717_02_T1_NDVI.tif",
+      "bytes": 43441310,
+      "fast_digest": "fast:eaf42e94ab71dd3134ad75aefbc57cb77091593ceb74072b49a3f7f96411cbb8",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376485.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3b3345d188eefdefed5d",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180717_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20180717_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180717_02_T1_TGSI.tif",
+      "bytes": 43431357,
+      "fast_digest": "fast:ce0420093310dcc70b0cbbfecd44e511d88ebc260a304a5ccfd907aac8c60184",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376485.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3b3345d188eefdefed5d",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180802_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20180802_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180802_02_T1_Albedo.tif",
+      "bytes": 133623827,
+      "fast_digest": "fast:90c1996e2124fb399875b40b010c2ff6a64f87b3f009524f22f63e5d88e57f33",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1e51343cf056fc9ca404",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180802_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20180802_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180802_02_T1_NDVI.tif",
+      "bytes": 132892393,
+      "fast_digest": "fast:64ab6262ec4c3aa9a9e460b62b49dc73bfa324c3f69b999d09d5e89dae49a630",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1e51343cf056fc9ca404",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20180802_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20180802_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20180802_02_T1_TGSI.tif",
+      "bytes": 132708852,
+      "fast_digest": "fast:121c686d4583d6135b104eb9b7dc61e3fbae6c8faaf2ddce4cf4b469ac79e70c",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1e51343cf056fc9ca404",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20190805_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20190805_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20190805_02_T1_Albedo.tif",
+      "bytes": 8108326,
+      "fast_digest": "fast:792e44a36d149687d81b033d22223d03cbe4c6dff2e4bfd4ce5aba82fdc4ccb7",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375885.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1f771a44875b8e7275cb",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20190805_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20190805_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20190805_02_T1_NDVI.tif",
+      "bytes": 8115268,
+      "fast_digest": "fast:9f583ed82a651b36aef52517bc966732c22eedf63d0fe175188eba2594638c7a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375885.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1f771a44875b8e7275cb",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20190805_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20190805_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20190805_02_T1_TGSI.tif",
+      "bytes": 8173454,
+      "fast_digest": "fast:ab2c5f83872c863e694f680aa7fa09b5a07521234b35dc7fca9130bf77297e0f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375885.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7751,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_1f771a44875b8e7275cb",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20200722_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20200722_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_Albedo.tif",
+      "bytes": 124249347,
+      "fast_digest": "fast:1ff78ce3ae04c33ab65d23dfa79fc5cf6e3e6bbb929dcacc99da8dd5be50c51f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_eefe97d0f1f445ec7d13",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20200722_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20200722_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_NDVI.tif",
+      "bytes": 123464390,
+      "fast_digest": "fast:b7abdda8deb2485ea166476ae79064cc2a22d8d95642fc6dff06a17947f260ef",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_eefe97d0f1f445ec7d13",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20200722_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20200722_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_TGSI.tif",
+      "bytes": 123194985,
+      "fast_digest": "fast:e1602d843a459aa0f15d09bbe7e1435c8dcb6cd6832b6aa46ce214c2b0d38542",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_eefe97d0f1f445ec7d13",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20200807_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20200807_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_Albedo.tif",
+      "bytes": 66720716,
+      "fast_digest": "fast:5c2ba858b96033aab5017546c0bd9a2be99fc24555e1a10d56132b3c72e3fcdb",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7741,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_df3ad369bcefdaac9661",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20200807_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20200807_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_NDVI.tif",
+      "bytes": 65954328,
+      "fast_digest": "fast:cf5a66401061f5833b0db97cdb6020a8e70bc134c9375548f5b3e8eca570800b",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7741,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_df3ad369bcefdaac9661",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20200807_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20200807_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_TGSI.tif",
+      "bytes": 66058678,
+      "fast_digest": "fast:c137bdf5c054f3f7cbfa7c2b4d6de7f4354df82c12e738a7e8c50711c5d5da7f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "width": 7741,
+        "height": 7871,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_df3ad369bcefdaac9661",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20180708_02_T2_Albedo": {
+      "id": "LC08_L2SP_120029_20180708_02_T2_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20180708_02_T2_Albedo.tif",
+      "bytes": 315456,
+      "fast_digest": "fast:67746d85dea8353378583854eea6e10e517d47477da95051696dcdee3b4f4adf",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          367485.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e1084bb6b1b46bd4853f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20180708_02_T2_NDVI": {
+      "id": "LC08_L2SP_120029_20180708_02_T2_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20180708_02_T2_NDVI.tif",
+      "bytes": 315456,
+      "fast_digest": "fast:71f14e78f9ab528a5ae493d8e9d94aac1a908faee87194cb9ea1ab378b84d079",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          367485.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e1084bb6b1b46bd4853f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20180708_02_T2_TGSI": {
+      "id": "LC08_L2SP_120029_20180708_02_T2_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20180708_02_T2_TGSI.tif",
+      "bytes": 315456,
+      "fast_digest": "fast:51e0b7bf9a62670171b9626ee72af90f515826d3fc5c800835d2c1c5ab9194ea",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          367485.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e1084bb6b1b46bd4853f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20180724_02_T1_Albedo": {
+      "id": "LC08_L2SP_120029_20180724_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20180724_02_T1_Albedo.tif",
+      "bytes": 35577890,
+      "fast_digest": "fast:b980c3eb8fe3d7f95bb1d04c2df448f2e9b8f748c4e14df2771628cd28aa525e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          368085.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_25ee550412a0017e7b3f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20180724_02_T1_NDVI": {
+      "id": "LC08_L2SP_120029_20180724_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20180724_02_T1_NDVI.tif",
+      "bytes": 36017222,
+      "fast_digest": "fast:4a1ea70683b8d42f41b44214bec0db57699faf838fcd476844539402ce149819",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          368085.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_25ee550412a0017e7b3f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20180724_02_T1_TGSI": {
+      "id": "LC08_L2SP_120029_20180724_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20180724_02_T1_TGSI.tif",
+      "bytes": 36085346,
+      "fast_digest": "fast:dae478cd08fe29e9450613692fcf6fba20497e0403caf65b42f8ba0479401ebb",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          368085.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_25ee550412a0017e7b3f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20190828_02_T1_Albedo": {
+      "id": "LC08_L2SP_120029_20190828_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20190828_02_T1_Albedo.tif",
+      "bytes": 315456,
+      "fast_digest": "fast:3619af9691a09c64c829b9505dbcc850464e0ad71dd549003d82c9d5eab0f76b",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          367485.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e1084bb6b1b46bd4853f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20190828_02_T1_NDVI": {
+      "id": "LC08_L2SP_120029_20190828_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20190828_02_T1_NDVI.tif",
+      "bytes": 315456,
+      "fast_digest": "fast:f5da1145f5b63c2ce9ab842d253276992da89c81f4df61160aa9dc6de3277dc0",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          367485.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e1084bb6b1b46bd4853f",
+      "sha256": null
+    },
+    "LC08_L2SP_120029_20190828_02_T1_TGSI": {
+      "id": "LC08_L2SP_120029_20190828_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120029_20190828_02_T1_TGSI.tif",
+      "bytes": 315456,
+      "fast_digest": "fast:e289efe02c06239734b1daa3adb23b43ce8cf8ccdd24c305e223c1c489a51f2d",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          367485.0,
+          0.0,
+          -30.0,
+          5057715.0
+        ],
+        "width": 7811,
+        "height": 7921,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e1084bb6b1b46bd4853f",
+      "sha256": null
+    },
+    "LC08_L2SP_120030_20200814_02_T1_Albedo": {
+      "id": "LC08_L2SP_120030_20200814_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120030_20200814_02_T1_Albedo.tif",
+      "bytes": 121539164,
+      "fast_digest": "fast:71e711805683d3d3cee756be6c17e8b568a2b322eb7f4e3cb3d358d887a02388",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          326985.0,
+          0.0,
+          -30.0,
+          4900215.0
+        ],
+        "width": 7821,
+        "height": 7941,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_12acf51d448b0c986c78",
+      "sha256": null
+    },
+    "LC08_L2SP_120030_20200814_02_T1_NDVI": {
+      "id": "LC08_L2SP_120030_20200814_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120030_20200814_02_T1_NDVI.tif",
+      "bytes": 123791346,
+      "fast_digest": "fast:1c0dc75af42ee8e8b52b6fded8e5753ea69e2f5c9506615833e9d182427dddf3",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          326985.0,
+          0.0,
+          -30.0,
+          4900215.0
+        ],
+        "width": 7821,
+        "height": 7941,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_12acf51d448b0c986c78",
+      "sha256": null
+    },
+    "LC08_L2SP_120030_20200814_02_T1_TGSI": {
+      "id": "LC08_L2SP_120030_20200814_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120030_20200814_02_T1_TGSI.tif",
+      "bytes": 121418989,
+      "fast_digest": "fast:ba415b5d9069d6dd179e0ca4db603330b8ef15986ed10de3f0d1af4d33ff492f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          326985.0,
+          0.0,
+          -30.0,
+          4900215.0
+        ],
+        "width": 7821,
+        "height": 7941,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_12acf51d448b0c986c78",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20180809_02_T1_Albedo": {
+      "id": "LC08_L2SP_120032_20180809_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_Albedo.tif",
+      "bytes": 140534055,
+      "fast_digest": "fast:c98e396c12e4c6369561bd9fc48da6a99b8647e08b88799c487b0962504482ff",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7841,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_c77869312afbde3c3ded",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20180809_02_T1_NDVI": {
+      "id": "LC08_L2SP_120032_20180809_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_NDVI.tif",
+      "bytes": 134443409,
+      "fast_digest": "fast:5b1a2dced4ff5458f253532475d9024bcbfe0d7501ec65f3116fd7191bf4f3f5",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7841,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_c77869312afbde3c3ded",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20180809_02_T1_TGSI": {
+      "id": "LC08_L2SP_120032_20180809_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_TGSI.tif",
+      "bytes": 133916388,
+      "fast_digest": "fast:bd1e96d0dac63b80726f5bb50a2e5ee3f2bff43d3a3a9e6ed989e812e466c447",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7841,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_c77869312afbde3c3ded",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20180825_02_T1_Albedo": {
+      "id": "LC08_L2SP_120032_20180825_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_Albedo.tif",
+      "bytes": 136876022,
+      "fast_digest": "fast:3d83530ea11b37b2f42d1a7b3b12b31aca0b22425b591d18c3af282339a8d90a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7831,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3ab868fcebfb54a4d023",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20180825_02_T1_NDVI": {
+      "id": "LC08_L2SP_120032_20180825_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_NDVI.tif",
+      "bytes": 130470264,
+      "fast_digest": "fast:f31ed2db95d4973c4c8b366ed452f284479311f2fdf8cf09edf61fa3e866cae4",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7831,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3ab868fcebfb54a4d023",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20180825_02_T1_TGSI": {
+      "id": "LC08_L2SP_120032_20180825_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_TGSI.tif",
+      "bytes": 129272035,
+      "fast_digest": "fast:03cd647b2b059e38e8c28b75372b265458e34325cb0b14159d66a3c50b1c58f5",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7831,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3ab868fcebfb54a4d023",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20190812_02_T2_Albedo": {
+      "id": "LC08_L2SP_120032_20190812_02_T2_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_Albedo.tif",
+      "bytes": 71162954,
+      "fast_digest": "fast:ab1b464fc1915bbf05fb653d1be754b044818d4d92d6fa80c3ebd6052d4d02f4",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7831,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3ab868fcebfb54a4d023",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20190812_02_T2_NDVI": {
+      "id": "LC08_L2SP_120032_20190812_02_T2_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_NDVI.tif",
+      "bytes": 74492532,
+      "fast_digest": "fast:3f2d3f97f10e4713bc32da3521efb6bbda1ad578479768048440b38ca9a290f3",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7831,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3ab868fcebfb54a4d023",
+      "sha256": null
+    },
+    "LC08_L2SP_120032_20190812_02_T2_TGSI": {
+      "id": "LC08_L2SP_120032_20190812_02_T2_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_TGSI.tif",
+      "bytes": 72392017,
+      "fast_digest": "fast:3cd8a15df436c633cbbb80540d5cb315a7403c62989fab51e7e3cc80fd43eb3a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "width": 7831,
+        "height": 7961,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3ab868fcebfb54a4d023",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20190718_02_T1_Albedo": {
+      "id": "LC08_L2SP_121029_20190718_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20190718_02_T1_Albedo.tif",
+      "bytes": 134616307,
+      "fast_digest": "fast:25588284ec2273b567ff4d32ac300f34d8a187138f4dcf2b6409e595d2ddbb16",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7891,
+        "height": 8021,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_dbe185f72e47721ad444",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20190718_02_T1_NDVI": {
+      "id": "LC08_L2SP_121029_20190718_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20190718_02_T1_NDVI.tif",
+      "bytes": 139217267,
+      "fast_digest": "fast:c09c2cdb810197e110c49d0b8658a962c15eef95694b4d3f4ae13fb918f94654",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7891,
+        "height": 8021,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_dbe185f72e47721ad444",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20190718_02_T1_TGSI": {
+      "id": "LC08_L2SP_121029_20190718_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20190718_02_T1_TGSI.tif",
+      "bytes": 134682231,
+      "fast_digest": "fast:41623e70fd087e8466f220905fded76afded351275d09a38b6e2b3f46ed4d98e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7891,
+        "height": 8021,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_dbe185f72e47721ad444",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20190819_02_T1_Albedo": {
+      "id": "LC08_L2SP_121029_20190819_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20190819_02_T1_Albedo.tif",
+      "bytes": 117456390,
+      "fast_digest": "fast:be412d195f3301566e0aa41ee1dec250fd5930cd5bbd80184583a0ae84fcb0e2",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243285.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7901,
+        "height": 8011,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_4b1b389d01c121e2e1e1",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20190819_02_T1_NDVI": {
+      "id": "LC08_L2SP_121029_20190819_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20190819_02_T1_NDVI.tif",
+      "bytes": 120102657,
+      "fast_digest": "fast:09f3457831e80ab88aee779a9c89f6f494cd73c7d1f96affb6c3902cd91c7dd5",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243285.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7901,
+        "height": 8011,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_4b1b389d01c121e2e1e1",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20190819_02_T1_TGSI": {
+      "id": "LC08_L2SP_121029_20190819_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20190819_02_T1_TGSI.tif",
+      "bytes": 117482172,
+      "fast_digest": "fast:e9eaff4ea379d9dd8d9bef2a482fbf5bd1378ecb695fe928ad52de3969b317a7",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          243285.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7901,
+        "height": 8011,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_4b1b389d01c121e2e1e1",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20200720_02_T1_Albedo": {
+      "id": "LC08_L2SP_121029_20200720_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20200720_02_T1_Albedo.tif",
+      "bytes": 136282840,
+      "fast_digest": "fast:4d07162e6df82dbfbcc9e8c39fc54304987cb824cac2752368c4fdadfa9d0b41",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          242985.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7901,
+        "height": 8021,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_ee250e5a825b5624c9ec",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20200720_02_T1_NDVI": {
+      "id": "LC08_L2SP_121029_20200720_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20200720_02_T1_NDVI.tif",
+      "bytes": 141800807,
+      "fast_digest": "fast:f60a4b3cc794f4a8bfa7971ee3b531aa7abd1c7d9f0698fac7ecaf7ce707ae0f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          242985.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7901,
+        "height": 8021,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_ee250e5a825b5624c9ec",
+      "sha256": null
+    },
+    "LC08_L2SP_121029_20200720_02_T1_TGSI": {
+      "id": "LC08_L2SP_121029_20200720_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121029_20200720_02_T1_TGSI.tif",
+      "bytes": 136674455,
+      "fast_digest": "fast:52a23cab02ae2d415385059298459906a7a39b630077c9a4ef8710ace0925744",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          242985.0,
+          0.0,
+          -30.0,
+          5060715.0
+        ],
+        "width": 7901,
+        "height": 8021,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_ee250e5a825b5624c9ec",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20180816_02_T1_Albedo": {
+      "id": "LC08_L2SP_121031_20180816_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_Albedo.tif",
+      "bytes": 123777616,
+      "fast_digest": "fast:7b6fcd4816db5bf7c6dba08047075fc01d1a741c251971d7280851f8e37aa280",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7921,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_8676ab1908005a8d05d5",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20180816_02_T1_NDVI": {
+      "id": "LC08_L2SP_121031_20180816_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_NDVI.tif",
+      "bytes": 122900913,
+      "fast_digest": "fast:0575dbc0939243cc3c1bebe30e66d1d5ed74eb4b1afeb5ac73d68ff41371a20a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7921,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_8676ab1908005a8d05d5",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20180816_02_T1_TGSI": {
+      "id": "LC08_L2SP_121031_20180816_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_TGSI.tif",
+      "bytes": 122624463,
+      "fast_digest": "fast:218fa4d330a478ffb10d1475a0c736db224801616730bcaa0626ccbb46a3435d",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7921,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_8676ab1908005a8d05d5",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20190702_02_T1_Albedo": {
+      "id": "LC08_L2SP_121031_20190702_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20190702_02_T1_Albedo.tif",
+      "bytes": 317045,
+      "fast_digest": "fast:392c1a251a5cd3f6d71987b4ac82c63059eb9ab491cdb8e576c5b852aaabb71e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          154485.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_31bd9f0c0c38342b672c",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20190702_02_T1_NDVI": {
+      "id": "LC08_L2SP_121031_20190702_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20190702_02_T1_NDVI.tif",
+      "bytes": 317045,
+      "fast_digest": "fast:d4da3ad40feb9f571d6cdb04caa04e7ef5a2413e20a72f7d15074bdd9d9c2ed3",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          154485.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_31bd9f0c0c38342b672c",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20190702_02_T1_TGSI": {
+      "id": "LC08_L2SP_121031_20190702_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20190702_02_T1_TGSI.tif",
+      "bytes": 317045,
+      "fast_digest": "fast:8b4b20f81b8ad74869770caa50e08ccb69e594669ec99b30fd4ceccff7351407",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          154485.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_31bd9f0c0c38342b672c",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20190819_02_T1_Albedo": {
+      "id": "LC08_L2SP_121031_20190819_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_Albedo.tif",
+      "bytes": 95785518,
+      "fast_digest": "fast:b3c50142cff820a713059b2b4f1cad4a320c110716ac9daf582a5debbca6d194",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_5e259bf3405f03b2abd0",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20190819_02_T1_NDVI": {
+      "id": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_NDVI.tif",
+      "bytes": 95391807,
+      "fast_digest": "fast:d2ed10490e8be26b1926bb5701fc5c6f3f712907b851646566a6e4667105d003",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_5e259bf3405f03b2abd0",
+      "sha256": "sha256:820f4d65274b6b90cb64aa5df4c6f47ac6d81ca614a3e228b7b00cd1c12b2bed"
+    },
+    "LC08_L2SP_121031_20190819_02_T1_TGSI": {
+      "id": "LC08_L2SP_121031_20190819_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_TGSI.tif",
+      "bytes": 95620092,
+      "fast_digest": "fast:ada01c18df7e28b7abedf0ecfae3d2c2e44bdbd06f49f85075d93dc423cb0161",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_5e259bf3405f03b2abd0",
+      "sha256": null
+    },
+    "LC08_L2SP_121032_20180816_02_T1_Albedo": {
+      "id": "LC08_L2SP_121032_20180816_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_Albedo.tif",
+      "bytes": 129287551,
+      "fast_digest": "fast:c4eae9db29dfb6c8cea37dd578a85f2656459aa2f8327be65b3fe5b4578859d7",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "width": 7591,
+        "height": 7721,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_453660d9c3b7330ff6e8",
+      "sha256": null
+    },
+    "LC08_L2SP_121032_20180816_02_T1_NDVI": {
+      "id": "LC08_L2SP_121032_20180816_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_NDVI.tif",
+      "bytes": 127853740,
+      "fast_digest": "fast:35a41fc66071a5eadbe2a61f8335cda4a41719cda4fa1f555adcc885d59328d0",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "width": 7591,
+        "height": 7721,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_453660d9c3b7330ff6e8",
+      "sha256": null
+    },
+    "LC08_L2SP_121032_20180816_02_T1_TGSI": {
+      "id": "LC08_L2SP_121032_20180816_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_TGSI.tif",
+      "bytes": 127220004,
+      "fast_digest": "fast:f2161929c1d1c6fe4cf67504395906baeaceba88ddfd24a5a2d44561f17019f8",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "width": 7591,
+        "height": 7721,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_453660d9c3b7330ff6e8",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20180722_02_T1_Albedo": {
+      "id": "LC08_L2SP_122029_20180722_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20180722_02_T1_Albedo.tif",
+      "bytes": 104671571,
+      "fast_digest": "fast:c10636660847f00eacb268d8607090f6ec24336babd400c35e6b89628b421be8",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          601485.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f6c17a67469b79a570b9",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20180722_02_T1_NDVI": {
+      "id": "LC08_L2SP_122029_20180722_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20180722_02_T1_NDVI.tif",
+      "bytes": 106464586,
+      "fast_digest": "fast:aa3ad243025e94c66e311447711b0394489725c59d8062975fab38b419ce560a",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          601485.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f6c17a67469b79a570b9",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20180722_02_T1_TGSI": {
+      "id": "LC08_L2SP_122029_20180722_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20180722_02_T1_TGSI.tif",
+      "bytes": 104579325,
+      "fast_digest": "fast:f0e8564c2717b2f7c5e443b8a2cd0e29c1d306681a86e210e4aec6dc30910481",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          601485.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f6c17a67469b79a570b9",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20190725_02_T1_Albedo": {
+      "id": "LC08_L2SP_122029_20190725_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20190725_02_T1_Albedo.tif",
+      "bytes": 22389074,
+      "fast_digest": "fast:b362755f7a79bb4f12184541153e59a57c84b884748d053def0115905cd97cd8",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          600885.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_7650964ae224df3b6f95",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20190725_02_T1_NDVI": {
+      "id": "LC08_L2SP_122029_20190725_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20190725_02_T1_NDVI.tif",
+      "bytes": 22572608,
+      "fast_digest": "fast:8394eeb74613549681208213fda27eba9c2af2105eb525b9dd54c6c46e4de659",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          600885.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_7650964ae224df3b6f95",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20190725_02_T1_TGSI": {
+      "id": "LC08_L2SP_122029_20190725_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20190725_02_T1_TGSI.tif",
+      "bytes": 22439192,
+      "fast_digest": "fast:3cb7582e88eee506f31ea2715ec7ad1325cfc7b71acaed665712455f5aaa0021",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          600885.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_7650964ae224df3b6f95",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20190810_02_T2_Albedo": {
+      "id": "LC08_L2SP_122029_20190810_02_T2_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20190810_02_T2_Albedo.tif",
+      "bytes": 294310,
+      "fast_digest": "fast:d8d6ebbab9b4e34bd7959fe66e2b2e4b079bccac4493d4a48aa78ed0d5e9fc40",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          600585.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_845b86da668533ed3663",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20190810_02_T2_NDVI": {
+      "id": "LC08_L2SP_122029_20190810_02_T2_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20190810_02_T2_NDVI.tif",
+      "bytes": 294310,
+      "fast_digest": "fast:ac9bba3da9d199ea15df6d16d8b7908cf27b216fd701d1655553d36c401709f0",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          600585.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_845b86da668533ed3663",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20190810_02_T2_TGSI": {
+      "id": "LC08_L2SP_122029_20190810_02_T2_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20190810_02_T2_TGSI.tif",
+      "bytes": 294310,
+      "fast_digest": "fast:71c1fe398840ad3c07337f4d68c2508b0ddacdf44e57e9493fb70686dadc3f91",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          600585.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_845b86da668533ed3663",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20200711_02_T1_Albedo": {
+      "id": "LC08_L2SP_122029_20200711_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20200711_02_T1_Albedo.tif",
+      "bytes": 85410116,
+      "fast_digest": "fast:5225703ccdf89e62bae6d389a159b4db5653610b1b72a88a18a5239ba7a449a4",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          599985.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_dc014010be572d129da3",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20200711_02_T1_NDVI": {
+      "id": "LC08_L2SP_122029_20200711_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20200711_02_T1_NDVI.tif",
+      "bytes": 88096784,
+      "fast_digest": "fast:84b9ea73b77946597359d5ae0f6ba771299413714274fa3ebef3584be25d0506",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          599985.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_dc014010be572d129da3",
+      "sha256": null
+    },
+    "LC08_L2SP_122029_20200711_02_T1_TGSI": {
+      "id": "LC08_L2SP_122029_20200711_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122029_20200711_02_T1_TGSI.tif",
+      "bytes": 85411307,
+      "fast_digest": "fast:0aaca54df7417a2467d92bb90bfa48ed35b00e815ae15bec76dc94bff4b8af94",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          599985.0,
+          0.0,
+          -30.0,
+          5058915.0
+        ],
+        "width": 7641,
+        "height": 7761,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_dc014010be572d129da3",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20180807_02_T1_Albedo": {
+      "id": "LC08_L2SP_122030_20180807_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20180807_02_T1_Albedo.tif",
+      "bytes": 25099522,
+      "fast_digest": "fast:e474a62b75c81184d97f17a6ad76fd6d35987a8f64a0a480b4e4616da49682c8",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          565785.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7651,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fbcc0a9fbe18578c1f43",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20180807_02_T1_NDVI": {
+      "id": "LC08_L2SP_122030_20180807_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20180807_02_T1_NDVI.tif",
+      "bytes": 25466169,
+      "fast_digest": "fast:b04d31325714a35745436a84ddaded411580c394bfbd5475844fbd4fb237aebe",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          565785.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7651,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fbcc0a9fbe18578c1f43",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20180807_02_T1_TGSI": {
+      "id": "LC08_L2SP_122030_20180807_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20180807_02_T1_TGSI.tif",
+      "bytes": 25216091,
+      "fast_digest": "fast:18577703b8620ddc2410438aac2d9b28c3aef9477eb7e5fc2a7d779c03dbba0d",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          565785.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7651,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fbcc0a9fbe18578c1f43",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20190709_02_T1_Albedo": {
+      "id": "LC08_L2SP_122030_20190709_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20190709_02_T1_Albedo.tif",
+      "bytes": 35605035,
+      "fast_digest": "fast:c3099783b067b98b84582119aa0658645c0d1724aa9e93787ac2ea2f5b928104",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          564885.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7661,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a00834e7f500829211a1",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20190709_02_T1_NDVI": {
+      "id": "LC08_L2SP_122030_20190709_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20190709_02_T1_NDVI.tif",
+      "bytes": 36609070,
+      "fast_digest": "fast:51dd2021a1ce5aa0d0a3c4620fec48f568ec8bdfc6a10096343f184754c8915a",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          564885.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7661,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a00834e7f500829211a1",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20190709_02_T1_TGSI": {
+      "id": "LC08_L2SP_122030_20190709_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20190709_02_T1_TGSI.tif",
+      "bytes": 35629995,
+      "fast_digest": "fast:20595537ad2fc3e0a929cc140ad7a2c079655cc900d2cb03dbc3cafdf29f93ef",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          564885.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7661,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a00834e7f500829211a1",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20200812_02_T1_Albedo": {
+      "id": "LC08_L2SP_122030_20200812_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20200812_02_T1_Albedo.tif",
+      "bytes": 294366,
+      "fast_digest": "fast:5b99992a365e8e577dd2d07c0c92d6d40ae4c8c133d5017ca9df80289384efc1",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          566385.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7651,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e4ad5ba0a77d98b93bf7",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20200812_02_T1_NDVI": {
+      "id": "LC08_L2SP_122030_20200812_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20200812_02_T1_NDVI.tif",
+      "bytes": 294366,
+      "fast_digest": "fast:d5dc929749c8ebf53b9d1fa0ca02f6f06814ac684c325e4a1d2f0b05e4a77343",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          566385.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7651,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e4ad5ba0a77d98b93bf7",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20200812_02_T1_TGSI": {
+      "id": "LC08_L2SP_122030_20200812_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20200812_02_T1_TGSI.tif",
+      "bytes": 294366,
+      "fast_digest": "fast:dc0a1dd1f7cbc19b6fb2c9cb5e1940901e3e068f2e0099e5188af6a35ee5478b",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          566385.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7651,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e4ad5ba0a77d98b93bf7",
+      "sha256": null
+    },
+    "LC08_L2SP_122031_20190826_02_T1_Albedo": {
+      "id": "LC08_L2SP_122031_20190826_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122031_20190826_02_T1_Albedo.tif",
+      "bytes": 40127367,
+      "fast_digest": "fast:b24fb90b5b8e37db48a043e014945ffadf9b6637e20a4716223b004625463588",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          529485.0,
+          0.0,
+          -30.0,
+          4740915.0
+        ],
+        "width": 7661,
+        "height": 7791,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_52216d16b5c1a45ee6ba",
+      "sha256": null
+    },
+    "LC08_L2SP_122031_20190826_02_T1_NDVI": {
+      "id": "LC08_L2SP_122031_20190826_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122031_20190826_02_T1_NDVI.tif",
+      "bytes": 40003399,
+      "fast_digest": "fast:bde5aa59937620cc6126c869c65e17cc0f9ad8ef225b89302967ad02bbe8837d",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          529485.0,
+          0.0,
+          -30.0,
+          4740915.0
+        ],
+        "width": 7661,
+        "height": 7791,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_52216d16b5c1a45ee6ba",
+      "sha256": null
+    },
+    "LC08_L2SP_122031_20190826_02_T1_TGSI": {
+      "id": "LC08_L2SP_122031_20190826_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122031_20190826_02_T1_TGSI.tif",
+      "bytes": 39772314,
+      "fast_digest": "fast:30ff5cbc078a1a79ea52eebdf022087f307646e0207edbfe666235bde6fc6ac1",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          529485.0,
+          0.0,
+          -30.0,
+          4740915.0
+        ],
+        "width": 7661,
+        "height": 7791,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_52216d16b5c1a45ee6ba",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20180706_02_T1_Albedo": {
+      "id": "LC08_L2SP_122032_20180706_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20180706_02_T1_Albedo.tif",
+      "bytes": 119852547,
+      "fast_digest": "fast:6b520d938bc32ed082869d7b787c31b43e0ba4bd306e535949f2131cfe2bf8bf",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493185.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7681,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_477329198e849af8703d",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20180706_02_T1_NDVI": {
+      "id": "LC08_L2SP_122032_20180706_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20180706_02_T1_NDVI.tif",
+      "bytes": 121216951,
+      "fast_digest": "fast:4977ee6ea29efd969960b6aadab526f79f66e4ca1bd7969d6c1b119d85ba079f",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493185.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7681,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_477329198e849af8703d",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20180706_02_T1_TGSI": {
+      "id": "LC08_L2SP_122032_20180706_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20180706_02_T1_TGSI.tif",
+      "bytes": 119561523,
+      "fast_digest": "fast:bcea40ad18a994a81c51c7e406a3d3c394eb18f17954174b433b270bda5132e2",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493185.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7681,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_477329198e849af8703d",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20180722_02_T1_Albedo": {
+      "id": "LC08_L2SP_122032_20180722_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20180722_02_T1_Albedo.tif",
+      "bytes": 83422430,
+      "fast_digest": "fast:0067b6677ef3edc6e32e3bb5308389dcb319f9ad34dd4889a6d0233488c695f8",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493785.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7681,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a2174f653ed6cc48beb8",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20180722_02_T1_NDVI": {
+      "id": "LC08_L2SP_122032_20180722_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20180722_02_T1_NDVI.tif",
+      "bytes": 83150663,
+      "fast_digest": "fast:6f3afe029577ceb5e42eecf2e64ed458a524b3696728a3be18a565e7e85ddc12",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493785.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7681,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a2174f653ed6cc48beb8",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20180722_02_T1_TGSI": {
+      "id": "LC08_L2SP_122032_20180722_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20180722_02_T1_TGSI.tif",
+      "bytes": 84019680,
+      "fast_digest": "fast:42f73e5e395177229f9723dbee5c8f03f9c5b14661b611aa89e575a88611093e",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493785.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7681,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a2174f653ed6cc48beb8",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20190810_02_T2_Albedo": {
+      "id": "LC08_L2SP_122032_20190810_02_T2_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20190810_02_T2_Albedo.tif",
+      "bytes": 280297,
+      "fast_digest": "fast:75130c43a1c0468fa47ba817da3d635d43ebf2bd3b95a1bd082b89a11fc934d7",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493185.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7671,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_17f41e3ce0e6480d5a39",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20190810_02_T2_NDVI": {
+      "id": "LC08_L2SP_122032_20190810_02_T2_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20190810_02_T2_NDVI.tif",
+      "bytes": 280297,
+      "fast_digest": "fast:8a9ce49852feb10ddb63e03c101d3409834f2ed4e3f54b27c943f3985aa7bfb6",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493185.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7671,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_17f41e3ce0e6480d5a39",
+      "sha256": null
+    },
+    "LC08_L2SP_122032_20190810_02_T2_TGSI": {
+      "id": "LC08_L2SP_122032_20190810_02_T2_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122032_20190810_02_T2_TGSI.tif",
+      "bytes": 280297,
+      "fast_digest": "fast:1dd4f44e07b3754f325d87fc6eeb314eaee6acf69b900a19aba4750d344c6f36",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          493185.0,
+          0.0,
+          -30.0,
+          4581915.0
+        ],
+        "width": 7671,
+        "height": 7801,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_17f41e3ce0e6480d5a39",
+      "sha256": null
+    },
+    "LE07_L2SP_119030_20180826_02_T1_Albedo": {
+      "id": "LE07_L2SP_119030_20180826_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119030_20180826_02_T1_Albedo.tif",
+      "bytes": 19505250,
+      "fast_digest": "fast:641c0022246d2368749a78df981870c8ed1763d39c5ad167970dda8e4a015392",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          440685.0,
+          0.0,
+          -30.0,
+          4890615.0
+        ],
+        "width": 8181,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_981ce59e1d4b2bf7b493",
+      "sha256": null
+    },
+    "LE07_L2SP_119030_20180826_02_T1_NDVI": {
+      "id": "LE07_L2SP_119030_20180826_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119030_20180826_02_T1_NDVI.tif",
+      "bytes": 18760850,
+      "fast_digest": "fast:592e1031ade415a2204b50bbf24a8bfcc5193a91987be0d0b46b78e3313186ef",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          440685.0,
+          0.0,
+          -30.0,
+          4890615.0
+        ],
+        "width": 8181,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_981ce59e1d4b2bf7b493",
+      "sha256": null
+    },
+    "LE07_L2SP_119030_20180826_02_T1_TGSI": {
+      "id": "LE07_L2SP_119030_20180826_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119030_20180826_02_T1_TGSI.tif",
+      "bytes": 18586356,
+      "fast_digest": "fast:929d56a75b69474ceb2be1ef74dc0668f4e752160702aa984612bbb4609f7b4a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          440685.0,
+          0.0,
+          -30.0,
+          4890615.0
+        ],
+        "width": 8181,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_981ce59e1d4b2bf7b493",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20180810_02_T1_Albedo": {
+      "id": "LE07_L2SP_119031_20180810_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20180810_02_T1_Albedo.tif",
+      "bytes": 101700273,
+      "fast_digest": "fast:faedd9b2d4203e5b8f7755c033ab3ee3033e1d0c100a5002d040891076896a56",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          402885.0,
+          0.0,
+          -30.0,
+          4732515.0
+        ],
+        "width": 8201,
+        "height": 7221,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fb7033939f9f1981245b",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20180810_02_T1_NDVI": {
+      "id": "LE07_L2SP_119031_20180810_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20180810_02_T1_NDVI.tif",
+      "bytes": 100246779,
+      "fast_digest": "fast:9830f17718d74b0dedd633dbd2a8a2f6935f4b25de80cc148106fd93454a0309",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          402885.0,
+          0.0,
+          -30.0,
+          4732515.0
+        ],
+        "width": 8201,
+        "height": 7221,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fb7033939f9f1981245b",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20180810_02_T1_TGSI": {
+      "id": "LE07_L2SP_119031_20180810_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20180810_02_T1_TGSI.tif",
+      "bytes": 98138348,
+      "fast_digest": "fast:6ea6b2f7497f86c19da05f10d88bf2c3bceb9e92d48229b38ade05ddd3fac400",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          402885.0,
+          0.0,
+          -30.0,
+          4732515.0
+        ],
+        "width": 8201,
+        "height": 7221,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fb7033939f9f1981245b",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20190829_02_T1_Albedo": {
+      "id": "LE07_L2SP_119031_20190829_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20190829_02_T1_Albedo.tif",
+      "bytes": 9467544,
+      "fast_digest": "fast:f4059ab24aab7c6366f100b2233f84c50ab8b5fb970b0169c407d105abcb00bc",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          399285.0,
+          0.0,
+          -30.0,
+          4732815.0
+        ],
+        "width": 8201,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_b538b77ba912a2cf1e9a",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20190829_02_T1_NDVI": {
+      "id": "LE07_L2SP_119031_20190829_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20190829_02_T1_NDVI.tif",
+      "bytes": 8884040,
+      "fast_digest": "fast:51dd58ecf484f6a3527dcf74f3225e4aab1ee3bd31e9ff7b5006c35502e5918b",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          399285.0,
+          0.0,
+          -30.0,
+          4732815.0
+        ],
+        "width": 8201,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_b538b77ba912a2cf1e9a",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20190829_02_T1_TGSI": {
+      "id": "LE07_L2SP_119031_20190829_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20190829_02_T1_TGSI.tif",
+      "bytes": 8764976,
+      "fast_digest": "fast:1d5a6929ee4fd2a79721619c3f882bbd2d53158953bf7256529bf8441cdf0810",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          399285.0,
+          0.0,
+          -30.0,
+          4732815.0
+        ],
+        "width": 8201,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_b538b77ba912a2cf1e9a",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20200815_02_T1_Albedo": {
+      "id": "LE07_L2SP_119031_20200815_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20200815_02_T1_Albedo.tif",
+      "bytes": 295277,
+      "fast_digest": "fast:89bf3ed5fb2aff1570d707d74a8661dd2def1e0c0b106bbe9cfd599a50e5cdab",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          395385.0,
+          0.0,
+          -30.0,
+          4733115.0
+        ],
+        "width": 8221,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_837a9cf5a137bd8b37ee",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20200815_02_T1_NDVI": {
+      "id": "LE07_L2SP_119031_20200815_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20200815_02_T1_NDVI.tif",
+      "bytes": 295277,
+      "fast_digest": "fast:4319ea72c6312d359956d71fd0f55e440e14d9623b498d57ce96e9369f48a050",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          395385.0,
+          0.0,
+          -30.0,
+          4733115.0
+        ],
+        "width": 8221,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_837a9cf5a137bd8b37ee",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20200815_02_T1_TGSI": {
+      "id": "LE07_L2SP_119031_20200815_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20200815_02_T1_TGSI.tif",
+      "bytes": 295277,
+      "fast_digest": "fast:13c27b27d7084f789e199d8f950edbff4c5c8198463e55d1a5904cd8a9b12af2",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          395385.0,
+          0.0,
+          -30.0,
+          4733115.0
+        ],
+        "width": 8221,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_837a9cf5a137bd8b37ee",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20180810_02_T1_Albedo": {
+      "id": "LE07_L2SP_119032_20180810_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20180810_02_T1_Albedo.tif",
+      "bytes": 97928380,
+      "fast_digest": "fast:c8e6420fe5b808a8fe2f1146dd5ba6b162a73bf88a68943e90c60a814b1a77be",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          363885.0,
+          0.0,
+          -30.0,
+          4573815.0
+        ],
+        "width": 8201,
+        "height": 7201,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_28a6d42d61c845f0ddde",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20180810_02_T1_NDVI": {
+      "id": "LE07_L2SP_119032_20180810_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20180810_02_T1_NDVI.tif",
+      "bytes": 89070251,
+      "fast_digest": "fast:a7a8a1ed440685c38f74f2ac97ec271f55c63d637e73cd65c98e704d77a68586",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          363885.0,
+          0.0,
+          -30.0,
+          4573815.0
+        ],
+        "width": 8201,
+        "height": 7201,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_28a6d42d61c845f0ddde",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20180810_02_T1_TGSI": {
+      "id": "LE07_L2SP_119032_20180810_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20180810_02_T1_TGSI.tif",
+      "bytes": 89068086,
+      "fast_digest": "fast:0c48be076ac4ca073dcf0ca9ded31ef25535996cf2e18e5d5e84ce2e0028e528",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          363885.0,
+          0.0,
+          -30.0,
+          4573815.0
+        ],
+        "width": 8201,
+        "height": 7201,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_28a6d42d61c845f0ddde",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20180826_02_T1_Albedo": {
+      "id": "LE07_L2SP_119032_20180826_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20180826_02_T1_Albedo.tif",
+      "bytes": 33057338,
+      "fast_digest": "fast:e7a577b9a3ea626734c4a9ef6caf0186c5593eb1e4ab1a243d090a85d2f22b22",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          363585.0,
+          0.0,
+          -30.0,
+          4573515.0
+        ],
+        "width": 8201,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_6f45487c29305ab73fb5",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20180826_02_T1_NDVI": {
+      "id": "LE07_L2SP_119032_20180826_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20180826_02_T1_NDVI.tif",
+      "bytes": 30152334,
+      "fast_digest": "fast:afbcb721d5cc8d68ac03120ecb51c709bbc7be9b4ed0be32903d3a2c67d057f1",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          363585.0,
+          0.0,
+          -30.0,
+          4573515.0
+        ],
+        "width": 8201,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_6f45487c29305ab73fb5",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20180826_02_T1_TGSI": {
+      "id": "LE07_L2SP_119032_20180826_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20180826_02_T1_TGSI.tif",
+      "bytes": 30667669,
+      "fast_digest": "fast:3f87d5c4221852d263537711fed060e114bf683d4978350028858da78207e85e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          363585.0,
+          0.0,
+          -30.0,
+          4573515.0
+        ],
+        "width": 8201,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_6f45487c29305ab73fb5",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20190712_02_T1_Albedo": {
+      "id": "LE07_L2SP_119032_20190712_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20190712_02_T1_Albedo.tif",
+      "bytes": 51184563,
+      "fast_digest": "fast:c455fbe755c1c10c3ec9801dd7a72e55e066d576ab209b90d0b2c2c7c1e7a190",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          359985.0,
+          0.0,
+          -30.0,
+          4575015.0
+        ],
+        "width": 8221,
+        "height": 7241,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e4d4b999e9f015c44c49",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20190712_02_T1_NDVI": {
+      "id": "LE07_L2SP_119032_20190712_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20190712_02_T1_NDVI.tif",
+      "bytes": 47591332,
+      "fast_digest": "fast:2859423c7515d2583edc8fc194601be356ca8f3523b758c687686ff002f99fb5",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          359985.0,
+          0.0,
+          -30.0,
+          4575015.0
+        ],
+        "width": 8221,
+        "height": 7241,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e4d4b999e9f015c44c49",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20190712_02_T1_TGSI": {
+      "id": "LE07_L2SP_119032_20190712_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20190712_02_T1_TGSI.tif",
+      "bytes": 48131340,
+      "fast_digest": "fast:21d775127608636b2e0ce6fd680869f96fc188cd9b55a4adc5dccc6094210d51",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          359985.0,
+          0.0,
+          -30.0,
+          4575015.0
+        ],
+        "width": 8221,
+        "height": 7241,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_e4d4b999e9f015c44c49",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20200815_02_T1_Albedo": {
+      "id": "LE07_L2SP_119032_20200815_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20200815_02_T1_Albedo.tif",
+      "bytes": 295281,
+      "fast_digest": "fast:65a8e4628472e92c79806025390141284203b46dbc7418ec4c026989c0a49b9b",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          356985.0,
+          0.0,
+          -30.0,
+          4575315.0
+        ],
+        "width": 8221,
+        "height": 7201,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fbac8250a39cbe640943",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20200815_02_T1_NDVI": {
+      "id": "LE07_L2SP_119032_20200815_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20200815_02_T1_NDVI.tif",
+      "bytes": 295281,
+      "fast_digest": "fast:24984f92c6a5bd40bd028a228989f74f1518fac4973dba4dfddd51c06cec909d",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          356985.0,
+          0.0,
+          -30.0,
+          4575315.0
+        ],
+        "width": 8221,
+        "height": 7201,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fbac8250a39cbe640943",
+      "sha256": null
+    },
+    "LE07_L2SP_119032_20200815_02_T1_TGSI": {
+      "id": "LE07_L2SP_119032_20200815_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119032_20200815_02_T1_TGSI.tif",
+      "bytes": 295281,
+      "fast_digest": "fast:2a63b209716c94008ad447c045d23b49879e6e4c7f907de0dec0d5770050317b",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          356985.0,
+          0.0,
+          -30.0,
+          4575315.0
+        ],
+        "width": 8221,
+        "height": 7201,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_fbac8250a39cbe640943",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20180716_02_T2_Albedo": {
+      "id": "LE07_L2SP_120029_20180716_02_T2_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20180716_02_T2_Albedo.tif",
+      "bytes": 311352,
+      "fast_digest": "fast:d6a6287282164ad6bf89fb63236ecf06d3661e6456ff9af49d884b8ade6fe166",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          355785.0,
+          0.0,
+          -30.0,
+          5049915.0
+        ],
+        "width": 8251,
+        "height": 7291,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3d3810a9befa84d7503e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20180716_02_T2_NDVI": {
+      "id": "LE07_L2SP_120029_20180716_02_T2_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20180716_02_T2_NDVI.tif",
+      "bytes": 311352,
+      "fast_digest": "fast:955356eeb322be34e027846625309011210f6e0e351a81721741154fa24c34cb",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          355785.0,
+          0.0,
+          -30.0,
+          5049915.0
+        ],
+        "width": 8251,
+        "height": 7291,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3d3810a9befa84d7503e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20180716_02_T2_TGSI": {
+      "id": "LE07_L2SP_120029_20180716_02_T2_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20180716_02_T2_TGSI.tif",
+      "bytes": 311352,
+      "fast_digest": "fast:f47f6a8668e627cb7ff5ca951f94f2ed9bab094a004e70728f220eb3a8a3c112",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          355785.0,
+          0.0,
+          -30.0,
+          5049915.0
+        ],
+        "width": 8251,
+        "height": 7291,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_3d3810a9befa84d7503e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20180817_02_T1_Albedo": {
+      "id": "LE07_L2SP_120029_20180817_02_T1_Albedo",
+      "period": "2018",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20180817_02_T1_Albedo.tif",
+      "bytes": 28969894,
+      "fast_digest": "fast:cfd3386dd63e2314cc27f00b6b54b72007a2ebf262c608af94014805b39b9d5c",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          354885.0,
+          0.0,
+          -30.0,
+          5049915.0
+        ],
+        "width": 8251,
+        "height": 7281,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_690c0dc04d06db64aa02",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20180817_02_T1_NDVI": {
+      "id": "LE07_L2SP_120029_20180817_02_T1_NDVI",
+      "period": "2018",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20180817_02_T1_NDVI.tif",
+      "bytes": 29019846,
+      "fast_digest": "fast:f030b2ad55f19c7eacf516d876babe8d3cebdcfb1a5c26b86f681e789cef9bc0",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          354885.0,
+          0.0,
+          -30.0,
+          5049915.0
+        ],
+        "width": 8251,
+        "height": 7281,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_690c0dc04d06db64aa02",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20180817_02_T1_TGSI": {
+      "id": "LE07_L2SP_120029_20180817_02_T1_TGSI",
+      "period": "2018",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20180817_02_T1_TGSI.tif",
+      "bytes": 28459470,
+      "fast_digest": "fast:3b00cd537739744591292940fb7da2a60cc3fa96bceaa508e02c3a209e7d362a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          354885.0,
+          0.0,
+          -30.0,
+          5049915.0
+        ],
+        "width": 8251,
+        "height": 7281,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_690c0dc04d06db64aa02",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190703_02_T1_Albedo": {
+      "id": "LE07_L2SP_120029_20190703_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190703_02_T1_Albedo.tif",
+      "bytes": 63631705,
+      "fast_digest": "fast:40da54d73947398b6cfebe5321420db499a6fe1fb8b0e9a8928ad1d887acd756",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8271,
+        "height": 7311,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_0b75077b7a02323b457e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190703_02_T1_NDVI": {
+      "id": "LE07_L2SP_120029_20190703_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190703_02_T1_NDVI.tif",
+      "bytes": 62623195,
+      "fast_digest": "fast:8173b6e9de1b9c1cc3f8eb88ed8d49f0b4b49005ebce2571b1ed1c4493baa3c2",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8271,
+        "height": 7311,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_0b75077b7a02323b457e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190703_02_T1_TGSI": {
+      "id": "LE07_L2SP_120029_20190703_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190703_02_T1_TGSI.tif",
+      "bytes": 62194872,
+      "fast_digest": "fast:6606aba9ed7224341da0f367c6ab71469a27a9d5166f619e9ca140ac2a28245e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8271,
+        "height": 7311,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_0b75077b7a02323b457e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190804_02_T1_Albedo": {
+      "id": "LE07_L2SP_120029_20190804_02_T1_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190804_02_T1_Albedo.tif",
+      "bytes": 58653133,
+      "fast_digest": "fast:2545f5f6874218209e23c1fc69563a0b7cb9e7ded9442b781e03298021f28130",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8271,
+        "height": 7311,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_0b75077b7a02323b457e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190804_02_T1_NDVI": {
+      "id": "LE07_L2SP_120029_20190804_02_T1_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190804_02_T1_NDVI.tif",
+      "bytes": 59075714,
+      "fast_digest": "fast:8ef78208ff36df366d51c44b200ac8b6d652ae9fccc9fdbc68f3f498e85da08e",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8271,
+        "height": 7311,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_0b75077b7a02323b457e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190804_02_T1_TGSI": {
+      "id": "LE07_L2SP_120029_20190804_02_T1_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190804_02_T1_TGSI.tif",
+      "bytes": 57883065,
+      "fast_digest": "fast:78a031bbb257fae4994fa5f67cc12548c1f9212e53237de9b8edf0a8ce654dce",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8271,
+        "height": 7311,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_0b75077b7a02323b457e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190820_02_T2_Albedo": {
+      "id": "LE07_L2SP_120029_20190820_02_T2_Albedo",
+      "period": "2019",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190820_02_T2_Albedo.tif",
+      "bytes": 310943,
+      "fast_digest": "fast:b9664ac1bc54b13e8efc25b131fa3e15a09b0c1acd8feba01cb59ac5020a9897",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8281,
+        "height": 7321,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_ffb199d5ebf2fe30fc3e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190820_02_T2_NDVI": {
+      "id": "LE07_L2SP_120029_20190820_02_T2_NDVI",
+      "period": "2019",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190820_02_T2_NDVI.tif",
+      "bytes": 310943,
+      "fast_digest": "fast:fd59d59f430933d0e48136aa14e53da9a9dda1ca7b366964c6b78b88ab8ec337",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8281,
+        "height": 7321,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_ffb199d5ebf2fe30fc3e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20190820_02_T2_TGSI": {
+      "id": "LE07_L2SP_120029_20190820_02_T2_TGSI",
+      "period": "2019",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20190820_02_T2_TGSI.tif",
+      "bytes": 310943,
+      "fast_digest": "fast:e458d3099cb3246e74030b06931d00b92f8b5f044a801d934256d64961a337fa",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          350985.0,
+          0.0,
+          -30.0,
+          5051115.0
+        ],
+        "width": 8281,
+        "height": 7321,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_ffb199d5ebf2fe30fc3e",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20200705_02_T1_Albedo": {
+      "id": "LE07_L2SP_120029_20200705_02_T1_Albedo",
+      "period": "2020",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20200705_02_T1_Albedo.tif",
+      "bytes": 26388558,
+      "fast_digest": "fast:5b87b44ef5fae17a0a3e04c00a88f3dd733cfb950d693378de8cf8768b30e562",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          347385.0,
+          0.0,
+          -30.0,
+          5051415.0
+        ],
+        "width": 8281,
+        "height": 7281,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_9d1b121ecb478f2dd3f7",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20200705_02_T1_NDVI": {
+      "id": "LE07_L2SP_120029_20200705_02_T1_NDVI",
+      "period": "2020",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20200705_02_T1_NDVI.tif",
+      "bytes": 26361587,
+      "fast_digest": "fast:ece6b7c7e9d9222cea53de7af2631515f4aaeb628c44f9819e5674d0598a21f1",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          347385.0,
+          0.0,
+          -30.0,
+          5051415.0
+        ],
+        "width": 8281,
+        "height": 7281,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_9d1b121ecb478f2dd3f7",
+      "sha256": null
+    },
+    "LE07_L2SP_120029_20200705_02_T1_TGSI": {
+      "id": "LE07_L2SP_120029_20200705_02_T1_TGSI",
+      "period": "2020",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_120029_20200705_02_T1_TGSI.tif",
+      "bytes": 26032521,
+      "fast_digest": "fast:ca76f8327ff7702d556556de0b1566fa955c5eea83f4def7d4c9839b97b97b47",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          347385.0,
+          0.0,
+          -30.0,
+          5051415.0
+        ],
+        "width": 8281,
+        "height": 7281,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_9d1b121ecb478f2dd3f7",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20210810_02_T1_Albedo": {
+      "id": "LC08_L2SP_119032_20210810_02_T1_Albedo",
+      "period": "2021",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20210810_02_T1_Albedo.tif",
+      "bytes": 71499728,
+      "fast_digest": "fast:8f00857f447ec81394de3dd421e6d0567e6e71570e90cbe20e28f695d36dc574",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_eefe97d0f1f445ec7d13",
+      "sha256": null
+    },
+    "LC08_L2SP_119032_20210810_02_T1_NDVI": {
+      "id": "LC08_L2SP_119032_20210810_02_T1_NDVI",
+      "period": "2021",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20210810_02_T1_NDVI.tif",
+      "bytes": 70074289,
+      "fast_digest": "fast:cba65289872b5bac96123a82ff98c30918a8d45178d757493e5b976300b0546b",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_eefe97d0f1f445ec7d13",
+      "sha256": "sha256:60cc22959217c4377950bdaf47dd9972e6783390f02fefa33162561ac6c533e7"
+    },
+    "LC08_L2SP_119032_20210810_02_T1_TGSI": {
+      "id": "LC08_L2SP_119032_20210810_02_T1_TGSI",
+      "period": "2021",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20210810_02_T1_TGSI.tif",
+      "bytes": 69820959,
+      "fast_digest": "fast:a7888b695c9a468d970b669c70c53c2eaa1a1f9a981351b501a99184abdea2eb",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "width": 7751,
+        "height": 7881,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_eefe97d0f1f445ec7d13",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20210723_02_T1_Albedo": {
+      "id": "LC08_L2SP_121031_20210723_02_T1_Albedo",
+      "period": "2021",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_Albedo.tif",
+      "bytes": 96052999,
+      "fast_digest": "fast:08583aaa26d65b50c4ffbce9e2ad8fae27d6a52edcf4edf9084ee8a3ff97968f",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_5e259bf3405f03b2abd0",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20210723_02_T1_NDVI": {
+      "id": "LC08_L2SP_121031_20210723_02_T1_NDVI",
+      "period": "2021",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_NDVI.tif",
+      "bytes": 97144096,
+      "fast_digest": "fast:886816cc497ca5a736d80b02e97e8ab30966777f058c1f94e83ff732c1027313",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_5e259bf3405f03b2abd0",
+      "sha256": null
+    },
+    "LC08_L2SP_121031_20210723_02_T1_TGSI": {
+      "id": "LC08_L2SP_121031_20210723_02_T1_TGSI",
+      "period": "2021",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_TGSI.tif",
+      "bytes": 96507843,
+      "fast_digest": "fast:15fea15e53cf6fbf21d34582e5f2eda5470e95017d8fd98b92664d8db1e042d6",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "width": 7911,
+        "height": 8031,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_5e259bf3405f03b2abd0",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20210730_02_T2_Albedo": {
+      "id": "LC08_L2SP_122030_20210730_02_T2_Albedo",
+      "period": "2021",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20210730_02_T2_Albedo.tif",
+      "bytes": 9400104,
+      "fast_digest": "fast:4bd616d36fa12b4da8e797892fa3b330cb7cf0f8d380adec35dd1acc433e7cb5",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          564885.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7661,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a00834e7f500829211a1",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20210730_02_T2_NDVI": {
+      "id": "LC08_L2SP_122030_20210730_02_T2_NDVI",
+      "period": "2021",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20210730_02_T2_NDVI.tif",
+      "bytes": 10024819,
+      "fast_digest": "fast:5a0863e2d9d27c145eb687b965dadf5ae9eca3a34e109b61264b592312646228",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          564885.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7661,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a00834e7f500829211a1",
+      "sha256": null
+    },
+    "LC08_L2SP_122030_20210730_02_T2_TGSI": {
+      "id": "LC08_L2SP_122030_20210730_02_T2_TGSI",
+      "period": "2021",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_122030_20210730_02_T2_TGSI.tif",
+      "bytes": 9651189,
+      "fast_digest": "fast:32be56ac846a3e9b2df684fc9754edcd87a946b942b9af01b3e366a769cf7a0d",
+      "layout": {
+        "crs": "EPSG:32650",
+        "affine": [
+          30.0,
+          0.0,
+          564885.0,
+          0.0,
+          -30.0,
+          4899915.0
+        ],
+        "width": 7661,
+        "height": 7781,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_a00834e7f500829211a1",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20210826_02_T1_Albedo": {
+      "id": "LC08_L2SP_119030_20210826_02_T1_Albedo",
+      "period": "2021",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20210826_02_T1_Albedo.tif",
+      "bytes": 83468966,
+      "fast_digest": "fast:491a922112587d2334c22d74e1a91740952eda4d227b18b50666e6ef7a7d4346",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          452685.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7731,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_687b9c560bf4729a2c66",
+      "sha256": null
+    },
+    "LC08_L2SP_119030_20210826_02_T1_NDVI": {
+      "id": "LC08_L2SP_119030_20210826_02_T1_NDVI",
+      "period": "2021",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20210826_02_T1_NDVI.tif",
+      "bytes": 82015989,
+      "fast_digest": "fast:a732a5f27a9650de1111cfeb663a284238024a8f85c8e0df25142a8cd92c1668",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          452685.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7731,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_687b9c560bf4729a2c66",
+      "sha256": "sha256:628f9b301f5a67755b7e574c8a25452eb6dbbd0e2d234673926fc7db6c2f705e"
+    },
+    "LC08_L2SP_119030_20210826_02_T1_TGSI": {
+      "id": "LC08_L2SP_119030_20210826_02_T1_TGSI",
+      "period": "2021",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119030_20210826_02_T1_TGSI.tif",
+      "bytes": 83271058,
+      "fast_digest": "fast:2ad9a663abf8189ccebc3d104a76d91707f4177a0c7a6d2da660031f9748e75a",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          452685.0,
+          0.0,
+          -30.0,
+          4899015.0
+        ],
+        "width": 7731,
+        "height": 7851,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_687b9c560bf4729a2c66",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20210709_02_T2_Albedo": {
+      "id": "LC08_L2SP_119031_20210709_02_T2_Albedo",
+      "period": "2021",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20210709_02_T2_Albedo.tif",
+      "bytes": 314770,
+      "fast_digest": "fast:925ca4904bafbfe8384a97eb81b618fff0180d984d964b55b56ed4c639976260",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414585.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_26ed2204305c190ffdc9",
+      "sha256": null
+    },
+    "LC08_L2SP_119031_20210709_02_T2_NDVI": {
+      "id": "LC08_L2SP_119031_20210709_02_T2_NDVI",
+      "period": "2021",
+      "variable": "NDVI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20210709_02_T2_NDVI.tif",
+      "bytes": 314770,
+      "fast_digest": "fast:0ba0f8f1e57c4f0d2773527744052be880286b508f2c240fef948b3b4e3b09f3",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414585.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_26ed2204305c190ffdc9",
+      "sha256": "sha256:60bcf0eb510e80054aff2f1c32c5c5901ea7d25804856b231ec42c9baa73a95d"
+    },
+    "LC08_L2SP_119031_20210709_02_T2_TGSI": {
+      "id": "LC08_L2SP_119031_20210709_02_T2_TGSI",
+      "period": "2021",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20210709_02_T2_TGSI.tif",
+      "bytes": 314770,
+      "fast_digest": "fast:57817c1504eeb975cbdeff01dd3ad3b19ab145c041dd7d660a6eea0442b15346",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          414585.0,
+          0.0,
+          -30.0,
+          4740615.0
+        ],
+        "width": 7741,
+        "height": 7861,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_26ed2204305c190ffdc9",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20210717_02_T1_Albedo": {
+      "id": "LE07_L2SP_119031_20210717_02_T1_Albedo",
+      "period": "2021",
+      "variable": "Albedo",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_Albedo.tif",
+      "bytes": 58945344,
+      "fast_digest": "fast:5ace19806cdff8604ea8bd21701c462a73e78bc857c4e301c870e5a4bdc89b26",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        "width": 8231,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f06c0df0498841fa11e4",
+      "sha256": null
+    },
+    "LE07_L2SP_119031_20210717_02_T1_NDVI": {
+      "id": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+      "period": "2021",
+      "variable": "NDVI",
+      "host": "10.136.1.14",
+      "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+      "bytes": 57700068,
+      "fast_digest": "fast:cc8a8de55d7556ce72da24d16a799e1278e42aa2b7216d8526b0895a78c9e2c1",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        "width": 8231,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f06c0df0498841fa11e4",
+      "sha256": "sha256:9920e299b7116d688bad8af1b4a0781d52324fc1f551fa06f3c3f81b237e3a65"
+    },
+    "LE07_L2SP_119031_20210717_02_T1_TGSI": {
+      "id": "LE07_L2SP_119031_20210717_02_T1_TGSI",
+      "period": "2021",
+      "variable": "TGSI",
+      "host": "10.136.1.13",
+      "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_TGSI.tif",
+      "bytes": 57663726,
+      "fast_digest": "fast:1f37a94dab9ea16020b7acb1f82b368b7b725a20ddd6b908149d04d894391439",
+      "layout": {
+        "crs": "EPSG:32651",
+        "affine": [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        "width": 8231,
+        "height": 7191,
+        "blockWidth": 512,
+        "blockHeight": 512
+      },
+      "layout_id": "lay_f06c0df0498841fa11e4",
+      "sha256": null
+    }
+  }
+}

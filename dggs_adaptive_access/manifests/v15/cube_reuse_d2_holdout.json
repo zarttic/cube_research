@@ -1,0 +1,92 @@
+{
+  "source_sha256": "7895bbc16a154f415f1bde2af4864ea0b1bfab43ad7a5d65cd08fd3c9c313cbe",
+  "scheme": "H3",
+  "band": 1,
+  "statistic": "fractional native-pixel areas with GDAL mask",
+  "cases": [
+    {
+      "name": "dense",
+      "cells": [
+        "883023da33fffff",
+        "883023da37fffff",
+        "883023da3bfffff",
+        "883023da41fffff",
+        "883023da45fffff",
+        "883023da49fffff",
+        "883023da4dfffff",
+        "883023da53fffff",
+        "883023da57fffff",
+        "883023da5bfffff",
+        "883023da61fffff",
+        "883023da65fffff",
+        "883023da69fffff",
+        "883023da6dfffff",
+        "883023da83fffff",
+        "883023da87fffff",
+        "883023da8bfffff",
+        "883023da91fffff",
+        "883023da95fffff",
+        "883023da99fffff",
+        "883023da9dfffff",
+        "883023daa3fffff",
+        "883023daa7fffff",
+        "883023daabfffff",
+        "873023da3ffffff",
+        "873023da4ffffff",
+        "873023da5ffffff",
+        "873023da6ffffff",
+        "873023da8ffffff",
+        "873023da9ffffff",
+        "873023daaffffff"
+      ],
+      "periods": [
+        "2020"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "w13",
+      "host": "10.136.1.13",
+      "python": "/home/liyajun/projects/cube_research/dggs_adaptive_access/.venv/bin/python",
+      "assets": [
+        {
+          "period": "2020",
+          "variable": "NDVI",
+          "id": "LC08_L2SP_119032_20200722_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_NDVI.tif"
+        },
+        {
+          "period": "2021",
+          "variable": "NDVI",
+          "id": "LC08_L2SP_119032_20210810_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20210810_02_T1_NDVI.tif"
+        },
+        {
+          "period": "2020",
+          "variable": "Albedo",
+          "id": "LC08_L2SP_119032_20200722_02_T1_Albedo.tif",
+          "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_Albedo.tif"
+        }
+      ]
+    },
+    {
+      "name": "w14",
+      "host": "10.136.1.14",
+      "python": "/home/liyajun/projects/sandcube_worker/.venv/bin/python",
+      "assets": [
+        {
+          "id": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "period": "2020",
+          "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LC08_L2SP_119031_20200722_02_T1_NDVI.tif"
+        },
+        {
+          "id": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+          "period": "2021",
+          "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LE07_L2SP_119031_20210717_02_T1_NDVI.tif"
+        }
+      ]
+    }
+  ],
+  "description": "D2 holdout. Path-row 119032 on .13 and different native scene layouts on .14."
+}

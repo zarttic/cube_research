@@ -1,0 +1,142 @@
+{
+  "cells": 145,
+  "comparisons": {
+    "annual_existing": {
+      "base_assets": 3600,
+      "incoming_assets": 144,
+      "incremental": {
+        "registration_ms": 3.863391,
+        "postings_ms": 113.467658,
+        "coverage_ms": 0.004806,
+        "windows_ms": 0.002518,
+        "build_ms": 117.401191,
+        "plan_ms": 77.29915902018547,
+        "built_layouts": 0,
+        "built_windows": 0,
+        "registered_assets": 144,
+        "coverage_pairs_tested": 0,
+        "directory_bytes": 23152,
+        "initial_directory_bytes": 23152,
+        "plan_records": 2304,
+        "plan_sha256": "063c22149ff89eef115a47e05618e0195fe4e3caefe7cfb92639701f44e42a5b"
+      },
+      "rebuild": {
+        "registration_ms": 68.390094,
+        "postings_ms": 257.991226,
+        "coverage_ms": 28.446297,
+        "windows_ms": 108.163345,
+        "build_ms": 463.212436,
+        "plan_ms": 77.4469505995512,
+        "built_layouts": 36,
+        "built_windows": 144,
+        "registered_assets": 3744,
+        "coverage_pairs_tested": 5220,
+        "directory_bytes": 23152,
+        "initial_directory_bytes": 23152,
+        "plan_records": 2304,
+        "plan_sha256": "063c22149ff89eef115a47e05618e0195fe4e3caefe7cfb92639701f44e42a5b"
+      },
+      "paired_build_speedup": 3.9264923699212306
+    },
+    "matched_existing": {
+      "base_assets": 3200,
+      "incoming_assets": 16,
+      "incremental": {
+        "registration_ms": 1.475245,
+        "postings_ms": 99.789393,
+        "coverage_ms": 0.004307,
+        "windows_ms": 0.002702,
+        "build_ms": 101.24996,
+        "plan_ms": 68.76769848167896,
+        "built_layouts": 0,
+        "built_windows": 0,
+        "registered_assets": 16,
+        "coverage_pairs_tested": 0,
+        "directory_bytes": 20583,
+        "initial_directory_bytes": 20583,
+        "plan_records": 1600,
+        "plan_sha256": "fe4986bb296f6a918c41f391870c2b14686394ae0c07a98889ef3f0642f32e7c"
+      },
+      "rebuild": {
+        "registration_ms": 59.194852,
+        "postings_ms": 244.013469,
+        "coverage_ms": 25.41176,
+        "windows_ms": 96.432449,
+        "build_ms": 424.605009,
+        "plan_ms": 70.43487019836903,
+        "built_layouts": 32,
+        "built_windows": 128,
+        "registered_assets": 3216,
+        "coverage_pairs_tested": 4640,
+        "directory_bytes": 20583,
+        "initial_directory_bytes": 20583,
+        "plan_records": 1600,
+        "plan_sha256": "fe4986bb296f6a918c41f391870c2b14686394ae0c07a98889ef3f0642f32e7c"
+      },
+      "paired_build_speedup": 4.193001780844052
+    },
+    "matched_new": {
+      "base_assets": 3200,
+      "incoming_assets": 16,
+      "incremental": {
+        "registration_ms": 1.444607,
+        "postings_ms": 99.638572,
+        "coverage_ms": 3.70078,
+        "windows_ms": 12.249734,
+        "build_ms": 117.036513,
+        "plan_ms": 69.41476464271545,
+        "built_layouts": 4,
+        "built_windows": 16,
+        "registered_assets": 16,
+        "coverage_pairs_tested": 580,
+        "directory_bytes": 23152,
+        "initial_directory_bytes": 20583,
+        "plan_records": 1600,
+        "plan_sha256": "9271406010c051a0c7d3c9365b1775a317de8381ac9bd1c43509aa38d55927db"
+      },
+      "rebuild": {
+        "registration_ms": 59.004313,
+        "postings_ms": 244.407684,
+        "coverage_ms": 28.492352,
+        "windows_ms": 108.499545,
+        "build_ms": 440.518531,
+        "plan_ms": 70.6979688256979,
+        "built_layouts": 36,
+        "built_windows": 144,
+        "registered_assets": 3216,
+        "coverage_pairs_tested": 5220,
+        "directory_bytes": 23152,
+        "initial_directory_bytes": 20583,
+        "plan_records": 1600,
+        "plan_sha256": "9271406010c051a0c7d3c9365b1775a317de8381ac9bd1c43509aa38d55927db"
+      },
+      "paired_build_speedup": 3.7641812272393183
+    }
+  },
+  "worker": {
+    "annual_existing": {
+      "correct": true,
+      "full_reads": 64,
+      "incremental_reads": 32,
+      "prior_hits": 32,
+      "valid_pixels": 35828,
+      "incoming_valid_pixels": 17740
+    },
+    "matched_existing": {
+      "correct": true,
+      "full_reads": 48,
+      "incremental_reads": 16,
+      "prior_hits": 32,
+      "valid_pixels": 27132,
+      "incoming_valid_pixels": 9044
+    },
+    "matched_new": {
+      "correct": true,
+      "full_reads": 48,
+      "incremental_reads": 16,
+      "prior_hits": 32,
+      "valid_pixels": 26784,
+      "incoming_valid_pixels": 8696
+    }
+  }
+}

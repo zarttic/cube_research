@@ -1,0 +1,178 @@
+{
+  "summary": {
+    "existing_layout": {
+      "correct": true,
+      "full_reads": 6,
+      "incremental_reads": 3,
+      "prior_hits": 3,
+      "valid_pixels": 1653,
+      "incoming_valid_pixels": 12
+    },
+    "new_layout": {
+      "correct": true,
+      "full_reads": 6,
+      "incremental_reads": 3,
+      "prior_hits": 3,
+      "valid_pixels": 1641,
+      "incoming_valid_pixels": 0
+    }
+  },
+  "sample_facts": {
+    "existing_layout": {
+      "rebuild": {
+        "LC08_L2SP_121031_20190819_02_T1_Albedo/88311b102dfffff/1": {
+          "pixels_sha256": "882aebd723cd5156eff75036901a29a557c369dfa837581f55e382171b3f8bbb",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 76.13359172642231
+        },
+        "LC08_L2SP_121031_20190819_02_T1_NDVI/88311b102dfffff/1": {
+          "pixels_sha256": "98bf67d63cc89d41ae4fa6649f6b08b1f42ca9d461addbcbbf15b728200f02ee",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 419.15323489904404
+        },
+        "LC08_L2SP_121031_20190819_02_T1_TGSI/88311b102dfffff/1": {
+          "pixels_sha256": "5b9c8577bb9b61563b96a854e818505c724f25699de71a806f05e084cfcc1ce3",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 251.64002922177315
+        },
+        "LC08_L2SP_119032_20210810_02_T1_Albedo/8830231893fffff/1": {
+          "pixels_sha256": "49c8229eb6b06d53fbebcf12d15a1a9de0ea7cef08cf04d2120655df2fd8f38c",
+          "mask_sha256": "a4265c6f46bff66bdb6d6825c42f7b1626b5721b277307708741816d2056f2b7",
+          "valid_pixels": 4,
+          "sum": 0.6922638863325119
+        },
+        "LC08_L2SP_119032_20210810_02_T1_NDVI/8830231893fffff/1": {
+          "pixels_sha256": "a0be91cdaad956397e39516062ddfe51c38ab6b5b2f251c46d821d5bdf4cd3f4",
+          "mask_sha256": "a4265c6f46bff66bdb6d6825c42f7b1626b5721b277307708741816d2056f2b7",
+          "valid_pixels": 4,
+          "sum": 3.480342388153076
+        },
+        "LC08_L2SP_119032_20210810_02_T1_TGSI/8830231893fffff/1": {
+          "pixels_sha256": "dbc54b5688465337510245b46f337ae8dbeb232364349913f23e3ebd417daf40",
+          "mask_sha256": "a4265c6f46bff66bdb6d6825c42f7b1626b5721b277307708741816d2056f2b7",
+          "valid_pixels": 4,
+          "sum": 1.994364082813263
+        }
+      },
+      "incremental": {
+        "LC08_L2SP_121031_20190819_02_T1_Albedo/88311b102dfffff/1": {
+          "pixels_sha256": "882aebd723cd5156eff75036901a29a557c369dfa837581f55e382171b3f8bbb",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 76.13359172642231
+        },
+        "LC08_L2SP_121031_20190819_02_T1_NDVI/88311b102dfffff/1": {
+          "pixels_sha256": "98bf67d63cc89d41ae4fa6649f6b08b1f42ca9d461addbcbbf15b728200f02ee",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 419.15323489904404
+        },
+        "LC08_L2SP_121031_20190819_02_T1_TGSI/88311b102dfffff/1": {
+          "pixels_sha256": "5b9c8577bb9b61563b96a854e818505c724f25699de71a806f05e084cfcc1ce3",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 251.64002922177315
+        },
+        "LC08_L2SP_119032_20210810_02_T1_Albedo/8830231893fffff/1": {
+          "pixels_sha256": "49c8229eb6b06d53fbebcf12d15a1a9de0ea7cef08cf04d2120655df2fd8f38c",
+          "mask_sha256": "a4265c6f46bff66bdb6d6825c42f7b1626b5721b277307708741816d2056f2b7",
+          "valid_pixels": 4,
+          "sum": 0.6922638863325119
+        },
+        "LC08_L2SP_119032_20210810_02_T1_NDVI/8830231893fffff/1": {
+          "pixels_sha256": "a0be91cdaad956397e39516062ddfe51c38ab6b5b2f251c46d821d5bdf4cd3f4",
+          "mask_sha256": "a4265c6f46bff66bdb6d6825c42f7b1626b5721b277307708741816d2056f2b7",
+          "valid_pixels": 4,
+          "sum": 3.480342388153076
+        },
+        "LC08_L2SP_119032_20210810_02_T1_TGSI/8830231893fffff/1": {
+          "pixels_sha256": "dbc54b5688465337510245b46f337ae8dbeb232364349913f23e3ebd417daf40",
+          "mask_sha256": "a4265c6f46bff66bdb6d6825c42f7b1626b5721b277307708741816d2056f2b7",
+          "valid_pixels": 4,
+          "sum": 1.994364082813263
+        }
+      }
+    },
+    "new_layout": {
+      "rebuild": {
+        "LC08_L2SP_121031_20190819_02_T1_Albedo/88311b102dfffff/1": {
+          "pixels_sha256": "882aebd723cd5156eff75036901a29a557c369dfa837581f55e382171b3f8bbb",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 76.13359172642231
+        },
+        "LC08_L2SP_121031_20190819_02_T1_NDVI/88311b102dfffff/1": {
+          "pixels_sha256": "98bf67d63cc89d41ae4fa6649f6b08b1f42ca9d461addbcbbf15b728200f02ee",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 419.15323489904404
+        },
+        "LC08_L2SP_121031_20190819_02_T1_TGSI/88311b102dfffff/1": {
+          "pixels_sha256": "5b9c8577bb9b61563b96a854e818505c724f25699de71a806f05e084cfcc1ce3",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 251.64002922177315
+        },
+        "LC08_L2SP_119030_20210810_02_T2_Albedo/883108aebbfffff/1": {
+          "pixels_sha256": "d505dbd15e23101d505e156eeb491c99395e97cd05cd0236ae7c910f5dca2792",
+          "mask_sha256": "4764fa77358a93d7cf360c9258957baf4bfcbb611e314d603aaf90311466bc15",
+          "valid_pixels": 0,
+          "sum": 0.0
+        },
+        "LC08_L2SP_119030_20210810_02_T2_NDVI/883108aebbfffff/1": {
+          "pixels_sha256": "d505dbd15e23101d505e156eeb491c99395e97cd05cd0236ae7c910f5dca2792",
+          "mask_sha256": "4764fa77358a93d7cf360c9258957baf4bfcbb611e314d603aaf90311466bc15",
+          "valid_pixels": 0,
+          "sum": 0.0
+        },
+        "LC08_L2SP_119030_20210810_02_T2_TGSI/883108aebbfffff/1": {
+          "pixels_sha256": "d505dbd15e23101d505e156eeb491c99395e97cd05cd0236ae7c910f5dca2792",
+          "mask_sha256": "4764fa77358a93d7cf360c9258957baf4bfcbb611e314d603aaf90311466bc15",
+          "valid_pixels": 0,
+          "sum": 0.0
+        }
+      },
+      "incremental": {
+        "LC08_L2SP_121031_20190819_02_T1_Albedo/88311b102dfffff/1": {
+          "pixels_sha256": "882aebd723cd5156eff75036901a29a557c369dfa837581f55e382171b3f8bbb",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 76.13359172642231
+        },
+        "LC08_L2SP_121031_20190819_02_T1_NDVI/88311b102dfffff/1": {
+          "pixels_sha256": "98bf67d63cc89d41ae4fa6649f6b08b1f42ca9d461addbcbbf15b728200f02ee",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 419.15323489904404
+        },
+        "LC08_L2SP_121031_20190819_02_T1_TGSI/88311b102dfffff/1": {
+          "pixels_sha256": "5b9c8577bb9b61563b96a854e818505c724f25699de71a806f05e084cfcc1ce3",
+          "mask_sha256": "0e97f18bf7c639187cd730e4eaefaee7ac587e78214bef841a7281fba0e40da4",
+          "valid_pixels": 547,
+          "sum": 251.64002922177315
+        },
+        "LC08_L2SP_119030_20210810_02_T2_Albedo/883108aebbfffff/1": {
+          "pixels_sha256": "d505dbd15e23101d505e156eeb491c99395e97cd05cd0236ae7c910f5dca2792",
+          "mask_sha256": "4764fa77358a93d7cf360c9258957baf4bfcbb611e314d603aaf90311466bc15",
+          "valid_pixels": 0,
+          "sum": 0.0
+        },
+        "LC08_L2SP_119030_20210810_02_T2_NDVI/883108aebbfffff/1": {
+          "pixels_sha256": "d505dbd15e23101d505e156eeb491c99395e97cd05cd0236ae7c910f5dca2792",
+          "mask_sha256": "4764fa77358a93d7cf360c9258957baf4bfcbb611e314d603aaf90311466bc15",
+          "valid_pixels": 0,
+          "sum": 0.0
+        },
+        "LC08_L2SP_119030_20210810_02_T2_TGSI/883108aebbfffff/1": {
+          "pixels_sha256": "d505dbd15e23101d505e156eeb491c99395e97cd05cd0236ae7c910f5dca2792",
+          "mask_sha256": "4764fa77358a93d7cf360c9258957baf4bfcbb611e314d603aaf90311466bc15",
+          "valid_pixels": 0,
+          "sum": 0.0
+        }
+      }
+    }
+  }
+}

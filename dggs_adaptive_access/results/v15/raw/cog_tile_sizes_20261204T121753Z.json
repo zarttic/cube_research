@@ -1,0 +1,1441 @@
+{
+  "manifest_sha256": "75b2a22fd63d61b0b18c6343523cad32b565230a92ae6a97fd18e0d8f94daa78",
+  "query": "n10-1-0",
+  "rasterio": "1.5.2",
+  "gdal": "3.12.2",
+  "settings": {
+    "driver": "COG",
+    "compress": "DEFLATE",
+    "level": 6,
+    "overviews": "NONE",
+    "threads": 1
+  },
+  "cases": [
+    {
+      "variable": "Albedo",
+      "asset": "LC08_L2SP_119032_20180717_02_T1_Albedo",
+      "input_sha256": "ab12577f800f319c30f85eccc6dffe3d5d744ab6893af0c2837183d9d0bd365b",
+      "windows": [
+        [
+          2982,
+          2605,
+          3007,
+          2637
+        ],
+        [
+          2973,
+          2558,
+          2999,
+          2590
+        ],
+        [
+          2988,
+          2579,
+          3014,
+          2611
+        ],
+        [
+          2945,
+          2587,
+          2970,
+          2619
+        ],
+        [
+          2960,
+          2608,
+          2985,
+          2641
+        ],
+        [
+          2952,
+          2562,
+          2977,
+          2594
+        ],
+        [
+          2849,
+          2556,
+          2875,
+          2588
+        ],
+        [
+          2864,
+          2577,
+          2890,
+          2609
+        ],
+        [
+          2856,
+          2530,
+          2882,
+          2563
+        ],
+        [
+          2871,
+          2552,
+          2897,
+          2584
+        ],
+        [
+          2827,
+          2560,
+          2853,
+          2592
+        ],
+        [
+          2842,
+          2581,
+          2868,
+          2613
+        ],
+        [
+          2834,
+          2534,
+          2860,
+          2566
+        ],
+        [
+          2873,
+          2624,
+          2898,
+          2656
+        ],
+        [
+          2888,
+          2645,
+          2913,
+          2678
+        ],
+        [
+          2879,
+          2599,
+          2905,
+          2631
+        ],
+        [
+          2894,
+          2620,
+          2920,
+          2652
+        ],
+        [
+          2851,
+          2628,
+          2876,
+          2660
+        ],
+        [
+          2866,
+          2649,
+          2891,
+          2681
+        ],
+        [
+          2858,
+          2602,
+          2883,
+          2635
+        ],
+        [
+          2885,
+          2501,
+          2910,
+          2533
+        ],
+        [
+          2900,
+          2523,
+          2925,
+          2555
+        ],
+        [
+          2891,
+          2476,
+          2917,
+          2508
+        ],
+        [
+          2906,
+          2497,
+          2932,
+          2530
+        ],
+        [
+          2863,
+          2505,
+          2888,
+          2537
+        ],
+        [
+          2878,
+          2526,
+          2903,
+          2559
+        ],
+        [
+          2869,
+          2480,
+          2895,
+          2512
+        ],
+        [
+          3013,
+          2720,
+          3039,
+          2752
+        ],
+        [
+          3028,
+          2741,
+          3054,
+          2773
+        ],
+        [
+          3020,
+          2694,
+          3046,
+          2726
+        ],
+        [
+          3035,
+          2716,
+          3061,
+          2748
+        ],
+        [
+          2992,
+          2723,
+          3017,
+          2756
+        ],
+        [
+          3007,
+          2745,
+          3032,
+          2777
+        ],
+        [
+          2998,
+          2698,
+          3024,
+          2730
+        ],
+        [
+          3037,
+          2788,
+          3062,
+          2820
+        ],
+        [
+          3052,
+          2809,
+          3077,
+          2841
+        ],
+        [
+          3043,
+          2762,
+          3069,
+          2795
+        ],
+        [
+          3058,
+          2784,
+          3084,
+          2816
+        ],
+        [
+          3015,
+          2792,
+          3040,
+          2824
+        ],
+        [
+          3030,
+          2813,
+          3055,
+          2845
+        ],
+        [
+          3022,
+          2766,
+          3047,
+          2799
+        ],
+        [
+          3049,
+          2665,
+          3074,
+          2697
+        ],
+        [
+          3064,
+          2687,
+          3089,
+          2719
+        ],
+        [
+          3055,
+          2640,
+          3081,
+          2672
+        ],
+        [
+          3070,
+          2661,
+          3096,
+          2693
+        ],
+        [
+          3027,
+          2669,
+          3052,
+          2701
+        ],
+        [
+          3042,
+          2690,
+          3067,
+          2723
+        ],
+        [
+          3034,
+          2644,
+          3059,
+          2676
+        ]
+      ],
+      "reference": {
+        "shape": [
+          7871,
+          7751
+        ],
+        "dtype": "float32",
+        "transform": [
+          30.0,
+          0.0,
+          376485.0,
+          0.0,
+          -30.0,
+          4582215.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "crs": "EPSG:32651",
+        "nodata": "-9999.0",
+        "block": [
+          512,
+          512
+        ],
+        "compression": "DEFLATE",
+        "mask_flags": [
+          "nodata"
+        ],
+        "overviews": [],
+        "bytes": 43052416,
+        "read_ms": 15.23507,
+        "mask_ms": 1.877153,
+        "unique_tiles": 3,
+        "nominal_tile_pixels": 786432,
+        "valid_pixels": 29141,
+        "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29"
+      },
+      "runs": [
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 42973389,
+          "read_ms": 16.06789,
+          "mask_ms": 1.883873,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 0,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 43052416,
+          "read_ms": 15.242565,
+          "mask_ms": 1.909057,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 0,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 43052416,
+          "read_ms": 12.894065,
+          "mask_ms": 1.905356,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 1,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 42973389,
+          "read_ms": 7.108523,
+          "mask_ms": 1.72105,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 1,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 42973389,
+          "read_ms": 6.951079,
+          "mask_ms": 1.77787,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 2,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 43052416,
+          "read_ms": 14.712646,
+          "mask_ms": 1.849055,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 2,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 43052416,
+          "read_ms": 12.584466,
+          "mask_ms": 1.795296,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 3,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 42973389,
+          "read_ms": 6.995853,
+          "mask_ms": 1.745307,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 3,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 42973389,
+          "read_ms": 7.010017,
+          "mask_ms": 1.718152,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 4,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376485.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 43052416,
+          "read_ms": 14.683185,
+          "mask_ms": 1.939214,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 29141,
+          "sha256": "6650297753cce4d531187b17f13fe8e0e876c4330b2e88e7b8f50e7a47e7ba29",
+          "repeat": 4,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "variable": "NDVI",
+      "asset": "LC08_L2SP_119032_20180802_02_T1_NDVI",
+      "input_sha256": "c2f1ab2f5ddbfb0530d6e4adb834adec39003aba7fc9ca9681c383f76a576faf",
+      "windows": [
+        [
+          2982,
+          2595,
+          3007,
+          2627
+        ],
+        [
+          2973,
+          2548,
+          2999,
+          2580
+        ],
+        [
+          2988,
+          2569,
+          3014,
+          2601
+        ],
+        [
+          2945,
+          2577,
+          2970,
+          2609
+        ],
+        [
+          2960,
+          2598,
+          2985,
+          2631
+        ],
+        [
+          2952,
+          2552,
+          2977,
+          2584
+        ],
+        [
+          2849,
+          2546,
+          2875,
+          2578
+        ],
+        [
+          2864,
+          2567,
+          2890,
+          2599
+        ],
+        [
+          2856,
+          2520,
+          2882,
+          2553
+        ],
+        [
+          2871,
+          2542,
+          2897,
+          2574
+        ],
+        [
+          2827,
+          2550,
+          2853,
+          2582
+        ],
+        [
+          2842,
+          2571,
+          2868,
+          2603
+        ],
+        [
+          2834,
+          2524,
+          2860,
+          2556
+        ],
+        [
+          2873,
+          2614,
+          2898,
+          2646
+        ],
+        [
+          2888,
+          2635,
+          2913,
+          2668
+        ],
+        [
+          2879,
+          2589,
+          2905,
+          2621
+        ],
+        [
+          2894,
+          2610,
+          2920,
+          2642
+        ],
+        [
+          2851,
+          2618,
+          2876,
+          2650
+        ],
+        [
+          2866,
+          2639,
+          2891,
+          2671
+        ],
+        [
+          2858,
+          2592,
+          2883,
+          2625
+        ],
+        [
+          2885,
+          2491,
+          2910,
+          2523
+        ],
+        [
+          2900,
+          2513,
+          2925,
+          2545
+        ],
+        [
+          2891,
+          2466,
+          2917,
+          2498
+        ],
+        [
+          2906,
+          2487,
+          2932,
+          2520
+        ],
+        [
+          2863,
+          2495,
+          2888,
+          2527
+        ],
+        [
+          2878,
+          2516,
+          2903,
+          2549
+        ],
+        [
+          2869,
+          2470,
+          2895,
+          2502
+        ],
+        [
+          3013,
+          2710,
+          3039,
+          2742
+        ],
+        [
+          3028,
+          2731,
+          3054,
+          2763
+        ],
+        [
+          3020,
+          2684,
+          3046,
+          2716
+        ],
+        [
+          3035,
+          2706,
+          3061,
+          2738
+        ],
+        [
+          2992,
+          2713,
+          3017,
+          2746
+        ],
+        [
+          3007,
+          2735,
+          3032,
+          2767
+        ],
+        [
+          2998,
+          2688,
+          3024,
+          2720
+        ],
+        [
+          3037,
+          2778,
+          3062,
+          2810
+        ],
+        [
+          3052,
+          2799,
+          3077,
+          2831
+        ],
+        [
+          3043,
+          2752,
+          3069,
+          2785
+        ],
+        [
+          3058,
+          2774,
+          3084,
+          2806
+        ],
+        [
+          3015,
+          2782,
+          3040,
+          2814
+        ],
+        [
+          3030,
+          2803,
+          3055,
+          2835
+        ],
+        [
+          3022,
+          2756,
+          3047,
+          2789
+        ],
+        [
+          3049,
+          2655,
+          3074,
+          2687
+        ],
+        [
+          3064,
+          2677,
+          3089,
+          2709
+        ],
+        [
+          3055,
+          2630,
+          3081,
+          2662
+        ],
+        [
+          3070,
+          2651,
+          3096,
+          2683
+        ],
+        [
+          3027,
+          2659,
+          3052,
+          2691
+        ],
+        [
+          3042,
+          2680,
+          3067,
+          2713
+        ],
+        [
+          3034,
+          2634,
+          3059,
+          2666
+        ]
+      ],
+      "reference": {
+        "shape": [
+          7871,
+          7751
+        ],
+        "dtype": "float32",
+        "transform": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "crs": "EPSG:32651",
+        "nodata": "-9999.0",
+        "block": [
+          512,
+          512
+        ],
+        "compression": "DEFLATE",
+        "mask_flags": [
+          "nodata"
+        ],
+        "overviews": [],
+        "bytes": 132892393,
+        "read_ms": 13.182232,
+        "mask_ms": 1.800726,
+        "unique_tiles": 3,
+        "nominal_tile_pixels": 786432,
+        "valid_pixels": 39389,
+        "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179"
+      },
+      "runs": [
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132202146,
+          "read_ms": 7.562801,
+          "mask_ms": 1.887096,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 0,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132892393,
+          "read_ms": 16.143608,
+          "mask_ms": 2.031323,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 0,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132892393,
+          "read_ms": 15.716076,
+          "mask_ms": 1.854066,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 1,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132202146,
+          "read_ms": 7.210458,
+          "mask_ms": 1.706553,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 1,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132202146,
+          "read_ms": 7.135837,
+          "mask_ms": 1.722883,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 2,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132892393,
+          "read_ms": 15.690192,
+          "mask_ms": 1.980498,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 2,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132892393,
+          "read_ms": 12.898975,
+          "mask_ms": 1.793883,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 3,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132202146,
+          "read_ms": 7.07541,
+          "mask_ms": 1.720614,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 3,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            256,
+            256
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132202146,
+          "read_ms": 7.064999,
+          "mask_ms": 1.711122,
+          "unique_tiles": 5,
+          "nominal_tile_pixels": 327680,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 4,
+          "correct": true
+        },
+        {
+          "shape": [
+            7871,
+            7751
+          ],
+          "dtype": "float32",
+          "transform": [
+            30.0,
+            0.0,
+            376785.0,
+            0.0,
+            -30.0,
+            4582215.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "crs": "EPSG:32651",
+          "nodata": "-9999.0",
+          "block": [
+            512,
+            512
+          ],
+          "compression": "DEFLATE",
+          "mask_flags": [
+            "nodata"
+          ],
+          "overviews": [],
+          "bytes": 132892393,
+          "read_ms": 15.206894,
+          "mask_ms": 1.873535,
+          "unique_tiles": 3,
+          "nominal_tile_pixels": 786432,
+          "valid_pixels": 39389,
+          "sha256": "4dc7dbe7a5a925cebbc39104b29d912ad3db12be12267e50b6353db820e1f179",
+          "repeat": 4,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

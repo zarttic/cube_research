@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/benchmark_layout_index.py", line 23, in <module>
+    from dggs_aa.index_v15.adapters import make_adapter
+  File "/tmp/cube-location.7ip46fMT/src/dggs_aa/index_v15/adapters/__init__.py", line 7, in <module>
+    from .s2 import S2Adapter
+  File "/tmp/cube-location.7ip46fMT/src/dggs_aa/index_v15/adapters/s2.py", line 15, in <module>
+    import s2sphere
+ModuleNotFoundError: No module named 's2sphere'

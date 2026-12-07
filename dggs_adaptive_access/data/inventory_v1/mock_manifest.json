@@ -1,0 +1,542 @@
+{
+  "assets": [
+    {
+      "asset_id": "s00_2000_NDVI",
+      "file": "data/cog/s00_2000_NDVI.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2000,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2000_TGSI",
+      "file": "data/cog/s00_2000_TGSI.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2000,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2000_Albedo",
+      "file": "data/cog/s00_2000_Albedo.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2000,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2010_NDVI",
+      "file": "data/cog/s00_2010_NDVI.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2010,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2010_TGSI",
+      "file": "data/cog/s00_2010_TGSI.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2010,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2010_Albedo",
+      "file": "data/cog/s00_2010_Albedo.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2010,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2020_NDVI",
+      "file": "data/cog/s00_2020_NDVI.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2020,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2020_TGSI",
+      "file": "data/cog/s00_2020_TGSI.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2020,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s00_2020_Albedo",
+      "file": "data/cog/s00_2020_Albedo.tif",
+      "size_bytes": 23163973,
+      "sha256": "b900ca0a2991e1e31b8ba21ea89ed6cdfd70cb275c3d9d06fa803ac4dd083a75",
+      "texture": "gradient",
+      "year": 2020,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2000_NDVI",
+      "file": "data/cog/s01_2000_NDVI.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2000,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2000_TGSI",
+      "file": "data/cog/s01_2000_TGSI.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2000,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2000_Albedo",
+      "file": "data/cog/s01_2000_Albedo.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2000,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2010_NDVI",
+      "file": "data/cog/s01_2010_NDVI.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2010,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2010_TGSI",
+      "file": "data/cog/s01_2010_TGSI.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2010,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2010_Albedo",
+      "file": "data/cog/s01_2010_Albedo.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2010,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2020_NDVI",
+      "file": "data/cog/s01_2020_NDVI.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2020,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2020_TGSI",
+      "file": "data/cog/s01_2020_TGSI.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2020,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s01_2020_Albedo",
+      "file": "data/cog/s01_2020_Albedo.tif",
+      "size_bytes": 66856461,
+      "sha256": "2f9a83c1460c6cab58b7346dcf2978603a94b3d09d6e0b2a7cccb7d6ae925227",
+      "texture": "noise",
+      "year": 2020,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2000_NDVI",
+      "file": "data/cog/s10_2000_NDVI.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2000,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2000_TGSI",
+      "file": "data/cog/s10_2000_TGSI.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2000,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2000_Albedo",
+      "file": "data/cog/s10_2000_Albedo.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2000,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2010_NDVI",
+      "file": "data/cog/s10_2010_NDVI.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2010,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2010_TGSI",
+      "file": "data/cog/s10_2010_TGSI.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2010,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2010_Albedo",
+      "file": "data/cog/s10_2010_Albedo.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2010,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2020_NDVI",
+      "file": "data/cog/s10_2020_NDVI.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2020,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2020_TGSI",
+      "file": "data/cog/s10_2020_TGSI.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2020,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s10_2020_Albedo",
+      "file": "data/cog/s10_2020_Albedo.tif",
+      "size_bytes": 70904,
+      "sha256": "70da41b957090eae44f1cb67fe8f4d4def932c3567d2bd90bbd9f9eee3145ed5",
+      "texture": "constant",
+      "year": 2020,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2000_NDVI",
+      "file": "data/cog/s11_2000_NDVI.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2000,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2000_TGSI",
+      "file": "data/cog/s11_2000_TGSI.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2000,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2000_Albedo",
+      "file": "data/cog/s11_2000_Albedo.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2000,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2010_NDVI",
+      "file": "data/cog/s11_2010_NDVI.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2010,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2010_TGSI",
+      "file": "data/cog/s11_2010_TGSI.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2010,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2010_Albedo",
+      "file": "data/cog/s11_2010_Albedo.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2010,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2020_NDVI",
+      "file": "data/cog/s11_2020_NDVI.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2020,
+      "variable": "NDVI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2020_TGSI",
+      "file": "data/cog/s11_2020_TGSI.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2020,
+      "variable": "TGSI",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    },
+    {
+      "asset_id": "s11_2020_Albedo",
+      "file": "data/cog/s11_2020_Albedo.tif",
+      "size_bytes": 23163973,
+      "sha256": "46818eb4552c4df01a6f1cac57806da774f7ab7dfc05844dab8d5db72561e10a",
+      "texture": "gradient",
+      "year": 2020,
+      "variable": "Albedo",
+      "crs": "EPSG:32652",
+      "block": [
+        512,
+        512
+      ]
+    }
+  ],
+  "aoi": {
+    "type": "Feature",
+    "properties": {
+      "name": "mock-aoi",
+      "crs_epsg": 32652
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            129.34102153619236,
+            43.327566481885185
+          ],
+          [
+            131.49967791981626,
+            43.30075247511205
+          ],
+          [
+            131.56694814635347,
+            44.87573551858246
+          ],
+          [
+            129.35021086190932,
+            44.90405621231631
+          ],
+          [
+            129.34102153619236,
+            43.327566481885185
+          ]
+        ]
+      ]
+    }
+  }
+}

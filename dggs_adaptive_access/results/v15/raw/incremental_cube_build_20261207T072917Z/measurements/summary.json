@@ -1,0 +1,93 @@
+{
+  "manifest_sha256": "9a44a8fe601f2333195a103c5b6dc58e271a4511f66f693c40d1b480c3348073",
+  "comparisons": {
+    "existing_layout": {
+      "incremental": {
+        "registration_ms": 1.121565,
+        "postings_ms": 17.478256,
+        "coverage_ms": 0.003434,
+        "windows_ms": 0.002022,
+        "build_ms": 18.600784,
+        "plan_ms": 14.5296361297369,
+        "built_layouts": 0,
+        "built_windows": 0,
+        "registered_assets": 9,
+        "coverage_pairs_tested": 0,
+        "directory_bytes": 35914,
+        "initial_directory_bytes": 35914,
+        "plan_records": 915,
+        "plan_sha256": "ab0a0a02d45b70661854f9ad5332072144674f9014f028c448d646b119b27cc3"
+      },
+      "rebuild": {
+        "registration_ms": 3.743407,
+        "postings_ms": 28.087277,
+        "coverage_ms": 35.326982,
+        "windows_ms": 202.311123,
+        "build_ms": 270.014665,
+        "plan_ms": 14.720583334565163,
+        "built_layouts": 47,
+        "built_windows": 267,
+        "registered_assets": 162,
+        "coverage_pairs_tested": 2303,
+        "directory_bytes": 35914,
+        "initial_directory_bytes": 35914,
+        "plan_records": 915,
+        "plan_sha256": "ab0a0a02d45b70661854f9ad5332072144674f9014f028c448d646b119b27cc3"
+      },
+      "paired_build_speedup": 14.828546635453645
+    },
+    "new_layout": {
+      "incremental": {
+        "registration_ms": 1.769474,
+        "postings_ms": 17.190126,
+        "coverage_ms": 10.664266,
+        "windows_ms": 46.374536,
+        "build_ms": 75.975775,
+        "plan_ms": 15.66150039434433,
+        "built_layouts": 14,
+        "built_windows": 61,
+        "registered_assets": 51,
+        "coverage_pairs_tested": 686,
+        "directory_bytes": 44361,
+        "initial_directory_bytes": 35914,
+        "plan_records": 1095,
+        "plan_sha256": "3aeac0d2e0e1f0150e4aa87aafd9853023edcd19b243f804d3419db1a9060de6"
+      },
+      "rebuild": {
+        "registration_ms": 4.170331,
+        "postings_ms": 28.205581,
+        "coverage_ms": 45.500808,
+        "windows_ms": 247.477692,
+        "build_ms": 325.79627,
+        "plan_ms": 15.708422288298607,
+        "built_layouts": 61,
+        "built_windows": 328,
+        "registered_assets": 204,
+        "coverage_pairs_tested": 2989,
+        "directory_bytes": 44361,
+        "initial_directory_bytes": 35914,
+        "plan_records": 1095,
+        "plan_sha256": "3aeac0d2e0e1f0150e4aa87aafd9853023edcd19b243f804d3419db1a9060de6"
+      },
+      "paired_build_speedup": 4.296581373626461
+    }
+  },
+  "worker": {
+    "existing_layout": {
+      "correct": true,
+      "full_reads": 6,
+      "incremental_reads": 3,
+      "prior_hits": 3,
+      "valid_pixels": 1653,
+      "incoming_valid_pixels": 12
+    },
+    "new_layout": {
+      "correct": true,
+      "full_reads": 6,
+      "incremental_reads": 3,
+      "prior_hits": 3,
+      "valid_pixels": 1641,
+      "incoming_valid_pixels": 0
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "manifest_sha256": "26f8a55b6723d5e6485352321f6c60a120f511dcce60edaa82eec6ce492ddcd5",
+  "source_sha256": "5b44f246f6a8e360cf6827c46afbda04f4df456e0098d3b6c8f9c00bc682cc95",
+  "summary": [
+    {
+      "size": "small",
+      "concurrency": 1,
+      "arm": "stats",
+      "requests": 24,
+      "facts_per_query": 96,
+      "p50_ms": 78.50944623351097,
+      "p95_ms": 80.95528678968549,
+      "throughput_p50_per_s": 12.207535967440835,
+      "response_body_bytes_p50": 64876.0
+    },
+    {
+      "size": "small",
+      "concurrency": 1,
+      "arm": "series",
+      "requests": 24,
+      "facts_per_query": 96,
+      "p50_ms": 78.09092290699482,
+      "p95_ms": 79.58358554169536,
+      "throughput_p50_per_s": 12.267599402058657,
+      "response_body_bytes_p50": 65458.0
+    },
+    {
+      "size": "small",
+      "concurrency": 2,
+      "arm": "stats",
+      "requests": 24,
+      "facts_per_query": 96,
+      "p50_ms": 136.73548959195614,
+      "p95_ms": 149.50722325593233,
+      "throughput_p50_per_s": 14.428873010871065,
+      "response_body_bytes_p50": 64876.0
+    },
+    {
+      "size": "small",
+      "concurrency": 2,
+      "arm": "series",
+      "requests": 24,
+      "facts_per_query": 96,
+      "p50_ms": 135.21780539304018,
+      "p95_ms": 147.20722977072,
+      "throughput_p50_per_s": 14.157927234134467,
+      "response_body_bytes_p50": 65458.0
+    },
+    {
+      "size": "small",
+      "concurrency": 4,
+      "arm": "stats",
+      "requests": 24,
+      "facts_per_query": 96,
+      "p50_ms": 316.06866978108883,
+      "p95_ms": 379.94104409590364,
+      "throughput_p50_per_s": 11.392292859708975,
+      "response_body_bytes_p50": 64876.0
+    },
+    {
+      "size": "small",
+      "concurrency": 4,
+      "arm": "series",
+      "requests": 24,
+      "facts_per_query": 96,
+      "p50_ms": 345.5538135021925,
+      "p95_ms": 384.5482929609716,
+      "throughput_p50_per_s": 11.040260734129463,
+      "response_body_bytes_p50": 65458.0
+    },
+    {
+      "size": "large",
+      "concurrency": 1,
+      "arm": "stats",
+      "requests": 24,
+      "facts_per_query": 1536,
+      "p50_ms": 470.5928275361657,
+      "p95_ms": 511.54473507776856,
+      "throughput_p50_per_s": 1.9131125204097588,
+      "response_body_bytes_p50": 1043011.5
+    },
+    {
+      "size": "large",
+      "concurrency": 1,
+      "arm": "series",
+      "requests": 24,
+      "facts_per_query": 1536,
+      "p50_ms": 464.8123709484935,
+      "p95_ms": 477.3503798060119,
+      "throughput_p50_per_s": 1.968147692371807,
+      "response_body_bytes_p50": 1048015.5
+    },
+    {
+      "size": "large",
+      "concurrency": 2,
+      "arm": "stats",
+      "requests": 24,
+      "facts_per_query": 1536,
+      "p50_ms": 1185.2884264662862,
+      "p95_ms": 1324.282547738403,
+      "throughput_p50_per_s": 1.5902563956216298,
+      "response_body_bytes_p50": 1043011.5
+    },
+    {
+      "size": "large",
+      "concurrency": 2,
+      "arm": "series",
+      "requests": 24,
+      "facts_per_query": 1536,
+      "p50_ms": 1089.0278918668628,
+      "p95_ms": 1238.3575762622058,
+      "throughput_p50_per_s": 1.715900212152002,
+      "response_body_bytes_p50": 1048015.5
+    },
+    {
+      "size": "large",
+      "concurrency": 4,
+      "arm": "stats",
+      "requests": 24,
+      "facts_per_query": 1536,
+      "p50_ms": 3373.2891604304314,
+      "p95_ms": 5176.619642600417,
+      "throughput_p50_per_s": 1.132666306050923,
+      "response_body_bytes_p50": 1043011.5
+    },
+    {
+      "size": "large",
+      "concurrency": 4,
+      "arm": "series",
+      "requests": 24,
+      "facts_per_query": 1536,
+      "p50_ms": 3374.5411271229386,
+      "p95_ms": 3614.169963542372,
+      "throughput_p50_per_s": 1.1333211704396777,
+      "response_body_bytes_p50": 1048015.5
+    }
+  ]
+}

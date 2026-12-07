@@ -1,0 +1,46 @@
+[
+  {
+    "dataset": "D0_M",
+    "heldout_year": 2025,
+    "heldout_assets": 144,
+    "asset_rows_on_existing_catalog_layouts": 144,
+    "new_catalog_layouts": 0,
+    "full_temporal_rebuild_ms": 192.92042893357575,
+    "checked_variables": [
+      "Albedo",
+      "Desertification",
+      "NDVI",
+      "TGSI",
+      "UNREGISTERED"
+    ]
+  },
+  {
+    "dataset": "D0_L",
+    "heldout_year": 2025,
+    "heldout_assets": 576,
+    "asset_rows_on_existing_catalog_layouts": 576,
+    "new_catalog_layouts": 0,
+    "full_temporal_rebuild_ms": 327.90785492397845,
+    "checked_variables": [
+      "Albedo",
+      "Desertification",
+      "NDVI",
+      "TGSI",
+      "UNREGISTERED"
+    ]
+  },
+  {
+    "dataset": "D2",
+    "heldout_year": 2021,
+    "heldout_assets": 60,
+    "asset_rows_on_existing_catalog_layouts": 0,
+    "new_catalog_layouts": 20,
+    "full_temporal_rebuild_ms": 26.55623503960669,
+    "checked_variables": [
+      "Albedo",
+      "NDVI",
+      "TGSI",
+      "UNREGISTERED"
+    ]
+  }
+]

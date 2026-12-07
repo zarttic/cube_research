@@ -1,0 +1,1968 @@
+{
+  "summary": {
+    "annual_existing": {
+      "correct": true,
+      "full_reads": 64,
+      "incremental_reads": 32,
+      "prior_hits": 32,
+      "valid_pixels": 35828,
+      "incoming_valid_pixels": 17740
+    },
+    "matched_existing": {
+      "correct": true,
+      "full_reads": 48,
+      "incremental_reads": 16,
+      "prior_hits": 32,
+      "valid_pixels": 27132,
+      "incoming_valid_pixels": 9044
+    },
+    "matched_new": {
+      "correct": true,
+      "full_reads": 48,
+      "incremental_reads": 16,
+      "prior_hits": 32,
+      "valid_pixels": 26784,
+      "incoming_valid_pixels": 8696
+    }
+  },
+  "sample_facts": {
+    "annual_existing": {
+      "rebuild": {
+        "r00_s00_2000_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "614045f025a53f51afc9ce87d7f1fb1cf4301bc4c98c7731ca15079b50acd216",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483660768.0
+        },
+        "r00_s00_2000_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2000_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a006c437cc7659edbd4a90406ac81028f1cd4a4d00d4296443f6bd01a44c2aae",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362257126.0
+        },
+        "r00_s00_2000_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "9daaa702085449c7a1e260d8a7a2947f096627a56298cbf679a6d3d04b10d635",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1422958947.0
+        },
+        "r00_s00_2024_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "248e33ebefcaaee48af6ff92322cce4117e98ea4edc5b410b49e4334093393da",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483908424.0
+        },
+        "r00_s00_2024_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "e82f34eaa2a04bbfcc9a1d9448d2b1ffdf75ab993d5a6b4279e4c1c63c2ab811",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1211.0
+        },
+        "r00_s00_2024_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a0440598a19bde150dd6856b91edaf944e9e44f8d01eb032b279ef374eedacc6",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362504782.0
+        },
+        "r00_s00_2024_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "8e99d3f5147d832cb559e3f8e520fb236ae2d03f8caf069c436fe5e5b8f127f1",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423206603.0
+        },
+        "r00_s00_2025_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "1ef7cce01236f45ccb9240d70748b7eacecd53b3112fb2aa85ac247cd226c5d9",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483918743.0
+        },
+        "r00_s00_2025_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2025_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "8438c466449a3b928c0018b0faa3ea7c375c6cb6c9f01f5ba68ebc151b0b8722",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362515101.0
+        },
+        "r00_s00_2025_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "4e5b43bb4f23bd2210fb18fa5b5d0c3e5aa1e3b178ead3da4c89b4b0d9078b5f",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423216922.0
+        },
+        "r00_s22_2025_Albedo/8831aa0ae7fffff/1": {
+          "pixels_sha256": "2822ffe96af42a6a5199c8385796ed9c7681d580b7c9f01a70146ee37a1f9825",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29631.0
+        },
+        "r00_s22_2025_Desertification/8831aa0ae7fffff/1": {
+          "pixels_sha256": "daba9c95a9e1e39d01c7444113d5421fd232250c0afdf5b03646e8f012077626",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 1155.0
+        },
+        "r00_s22_2025_NDVI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "008ea43041b9f978f7f09428ee8c806b8b08296fca27694633e2fe221b0b0b17",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 28469.0
+        },
+        "r00_s22_2025_TGSI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "6e480d5ceae23949416ed005c50bdf80b8b5f92bbbeb69665372f4930819e985",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29050.0
+        },
+        "r01_s00_2000_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "bb2800f3714a0f0adb7ba2df71137a4b0a17bf1cf35c9beb42c88c6821fa883b",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1410789476.0
+        },
+        "r01_s00_2000_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2000_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "8b73dd091eab2a86fa136622f911b33cc35f2bf8e411f0bf8574fbd955e207b2",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295186008.0
+        },
+        "r01_s00_2000_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "8ffd3d15f4873b986436bb0b3a69db3024d9f0f6c672318de9d0bf6ca9b52fb4",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1352987742.0
+        },
+        "r01_s00_2024_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "84b3db860d6cd7afd51e2967c246abe313ed8567fcbd8e4cffb9161522cd1263",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411025300.0
+        },
+        "r01_s00_2024_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "f9e14df34eaed33c049ce9472282cd34a73ed9bdf70aa9c7cd816b45b6c3e06a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1163.0
+        },
+        "r01_s00_2024_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "0b8b04cd3631e78af87b342b6d8ae1306519725aaa7f5fb9e413734ab222c690",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295421832.0
+        },
+        "r01_s00_2024_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "d48a011ec3e8d206ab4ea9b10e9cebd4a24dc906fc1bebb8b5a1e58c6f169d0a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353223566.0
+        },
+        "r01_s00_2025_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "fc2e5446d71f312d3fe0b8cccec5ab1589234592d0c2586467ab125ffb9eddfb",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411035126.0
+        },
+        "r01_s00_2025_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2025_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "3f1666685a2ebcbd8dd703dc204c0b86c70bb86146c679cf24506470c9254de8",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295431658.0
+        },
+        "r01_s00_2025_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "77c9be5b84fc23028f2fac40cf7546cf89ac0b717c02a0ec57cd1c765c861560",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353233392.0
+        },
+        "r01_s22_2025_Albedo/8830360125fffff/1": {
+          "pixels_sha256": "b015dbcb5ce771e7e9e27e84dd6a01a2a244bfa873e8c1f4b044d8708cfed424",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 28152.0
+        },
+        "r01_s22_2025_Desertification/8830360125fffff/1": {
+          "pixels_sha256": "df82396f350bf60c3029ad28f3066060561b18250865cc54fbc205b9c8aad776",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 1099.0
+        },
+        "r01_s22_2025_NDVI/8830360125fffff/1": {
+          "pixels_sha256": "f60ffa11434a1aa2460c3ac244cbf7643ce8b1658c0c51c59b84feade0494241",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27048.0
+        },
+        "r01_s22_2025_TGSI/8830360125fffff/1": {
+          "pixels_sha256": "4f3e8c724444e6b8e3daa25ebbf33bda0ba3b577f94f93601d6830cbd76852f3",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27600.0
+        },
+        "r02_s00_2000_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "8446f07402e6f5c22cf8e3da8e204363585ae5a24f38f0666929f036c65cc5f8",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308395966.0
+        },
+        "r02_s00_2000_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2000_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "49d01293d0ea717ae0bcbd2390711ee277e28feb6c91314ae12c295f4c281dda",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1199792708.0
+        },
+        "r02_s00_2000_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "31ab076f56fea3db2f59f8e53b8cac091317d5e4a159b283247b11f2c3a18ea2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254094337.0
+        },
+        "r02_s00_2024_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "55c072fb827a9df44dba479fbf38ddabd6af8a61dae94505d9e03dc01bafd2c2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308617510.0
+        },
+        "r02_s00_2024_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "51c96c7b7cd830e8d10098cb1e3f7a1f23c2faf7dd022042c18a5f7569335482",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1078.0
+        },
+        "r02_s00_2024_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "9aefdcb2db2b4ffd5edb1b7bfa275ca171bec1ff1e8bc85087f90412d6c2cc3c",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200014252.0
+        },
+        "r02_s00_2024_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "1be7de9ac912e7e72672a0fd83cc68c4d499cfa0b05a68ad7a8c8bbade3c5cc3",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254315881.0
+        },
+        "r02_s00_2025_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "9f2235e70345d36a910d60b27d29b8e9a202a37954a569410075007e1b3b8466",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308626741.0
+        },
+        "r02_s00_2025_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2025_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "5c9250c79f24a310a4549e95fb2f3eff94ac81d60f671eb99546567edad281e4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200023483.0
+        },
+        "r02_s00_2025_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "a0fcdd3a1d0149fc8c2b7d168579b31ccf601ad9cfe524763a50feb3274a5624",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254325112.0
+        },
+        "r02_s22_2025_Albedo/8830311535fffff/1": {
+          "pixels_sha256": "7dee7cac1040ebf1a712e1a87ef13502f4ade011513a3efc79337c18cf6a7432",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26826.0
+        },
+        "r02_s22_2025_Desertification/8830311535fffff/1": {
+          "pixels_sha256": "af181687ff7910bd71a01266b8702ef1f6e5a2abd16ad214725783f100bccf3c",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 1047.0
+        },
+        "r02_s22_2025_NDVI/8830311535fffff/1": {
+          "pixels_sha256": "5c74154582a724828d1b7082245638277a18a16e1b0f44fa5f684c09cf7ee6fd",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 25774.0
+        },
+        "r02_s22_2025_TGSI/8830311535fffff/1": {
+          "pixels_sha256": "e2d32caa32bca4b9b6b8c8ebc1dc0972de77011ec88e859fe900f4da02d2f651",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26300.0
+        },
+        "r03_s00_2000_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "bb2b5c6dc7805eb71379e8b33617c65855a13d939536f9b016d968af0fa4c441",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1289871932.0
+        },
+        "r03_s00_2000_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2000_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "39a546df1ec4a6e46bd6cc4aa830890941b4aa8256ce7bbc20ba4b02f1b3b5ae",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183268734.0
+        },
+        "r03_s00_2000_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "9a6944b256a23054d31296c365bbda228e29ae503155f450fd44685c32591cb6",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236570333.0
+        },
+        "r03_s00_2024_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "df825c08115bf92dae11a9340e8da55cbb3445ae202bf9eb24487f6704cade99",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290089396.0
+        },
+        "r03_s00_2024_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "334e72c5d18777ea9ecd6e6a7c7bd5220e752b83973e39a2538e5931f76f1c1c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1069.0
+        },
+        "r03_s00_2024_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "08039a9bf8ab6834c711f42f272a0323117ce03ab364bb072925d5960039871c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183486198.0
+        },
+        "r03_s00_2024_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "86a1c78624695228d4029b9256eea9a757d2210628c9ce3cbdf79293cbc26b12",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236787797.0
+        },
+        "r03_s00_2025_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "95e1907283ae34d3f7bb1748b02b3cea73975944af00fea547366c8091b5240f",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290098457.0
+        },
+        "r03_s00_2025_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2025_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "e7490cd85a5ddf5917567b259441ee95d57b03d698023b2513b7aa72f7c5ec28",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183495259.0
+        },
+        "r03_s00_2025_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "676512cf72d30dd1c246ed92544142213a8932d5b3f7507aaa8090a9651d9855",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236796858.0
+        },
+        "r03_s22_2025_Albedo/88302329d7fffff/1": {
+          "pixels_sha256": "511045ca89a8b4b8409e919388d8e3779e45dcaa3d8290b8b1d259d1ffefec03",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 26265.0
+        },
+        "r03_s22_2025_Desertification/88302329d7fffff/1": {
+          "pixels_sha256": "f55695c928f200b3db699e8019e1fb250df5eab5d6df561a897253523f5124b5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 1030.0
+        },
+        "r03_s22_2025_NDVI/88302329d7fffff/1": {
+          "pixels_sha256": "e85c92d432e59aff1331326b99fb5c1ef00d622e90e04e39b9398b5a4ec495ed",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25235.0
+        },
+        "r03_s22_2025_TGSI/88302329d7fffff/1": {
+          "pixels_sha256": "ae2fece448f0d3a6c744723c15b2d5af74a68b4a33cde8b617cf15f5fb3d6de5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25750.0
+        }
+      },
+      "incremental": {
+        "r00_s00_2000_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "614045f025a53f51afc9ce87d7f1fb1cf4301bc4c98c7731ca15079b50acd216",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483660768.0
+        },
+        "r00_s00_2000_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2000_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a006c437cc7659edbd4a90406ac81028f1cd4a4d00d4296443f6bd01a44c2aae",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362257126.0
+        },
+        "r00_s00_2000_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "9daaa702085449c7a1e260d8a7a2947f096627a56298cbf679a6d3d04b10d635",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1422958947.0
+        },
+        "r00_s00_2024_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "248e33ebefcaaee48af6ff92322cce4117e98ea4edc5b410b49e4334093393da",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483908424.0
+        },
+        "r00_s00_2024_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "e82f34eaa2a04bbfcc9a1d9448d2b1ffdf75ab993d5a6b4279e4c1c63c2ab811",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1211.0
+        },
+        "r00_s00_2024_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a0440598a19bde150dd6856b91edaf944e9e44f8d01eb032b279ef374eedacc6",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362504782.0
+        },
+        "r00_s00_2024_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "8e99d3f5147d832cb559e3f8e520fb236ae2d03f8caf069c436fe5e5b8f127f1",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423206603.0
+        },
+        "r01_s00_2000_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "bb2800f3714a0f0adb7ba2df71137a4b0a17bf1cf35c9beb42c88c6821fa883b",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1410789476.0
+        },
+        "r01_s00_2000_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2000_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "8b73dd091eab2a86fa136622f911b33cc35f2bf8e411f0bf8574fbd955e207b2",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295186008.0
+        },
+        "r01_s00_2000_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "8ffd3d15f4873b986436bb0b3a69db3024d9f0f6c672318de9d0bf6ca9b52fb4",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1352987742.0
+        },
+        "r01_s00_2024_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "84b3db860d6cd7afd51e2967c246abe313ed8567fcbd8e4cffb9161522cd1263",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411025300.0
+        },
+        "r01_s00_2024_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "f9e14df34eaed33c049ce9472282cd34a73ed9bdf70aa9c7cd816b45b6c3e06a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1163.0
+        },
+        "r01_s00_2024_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "0b8b04cd3631e78af87b342b6d8ae1306519725aaa7f5fb9e413734ab222c690",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295421832.0
+        },
+        "r01_s00_2024_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "d48a011ec3e8d206ab4ea9b10e9cebd4a24dc906fc1bebb8b5a1e58c6f169d0a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353223566.0
+        },
+        "r02_s00_2000_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "8446f07402e6f5c22cf8e3da8e204363585ae5a24f38f0666929f036c65cc5f8",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308395966.0
+        },
+        "r02_s00_2000_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2000_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "49d01293d0ea717ae0bcbd2390711ee277e28feb6c91314ae12c295f4c281dda",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1199792708.0
+        },
+        "r02_s00_2000_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "31ab076f56fea3db2f59f8e53b8cac091317d5e4a159b283247b11f2c3a18ea2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254094337.0
+        },
+        "r02_s00_2024_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "55c072fb827a9df44dba479fbf38ddabd6af8a61dae94505d9e03dc01bafd2c2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308617510.0
+        },
+        "r02_s00_2024_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "51c96c7b7cd830e8d10098cb1e3f7a1f23c2faf7dd022042c18a5f7569335482",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1078.0
+        },
+        "r02_s00_2024_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "9aefdcb2db2b4ffd5edb1b7bfa275ca171bec1ff1e8bc85087f90412d6c2cc3c",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200014252.0
+        },
+        "r02_s00_2024_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "1be7de9ac912e7e72672a0fd83cc68c4d499cfa0b05a68ad7a8c8bbade3c5cc3",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254315881.0
+        },
+        "r03_s00_2000_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "bb2b5c6dc7805eb71379e8b33617c65855a13d939536f9b016d968af0fa4c441",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1289871932.0
+        },
+        "r03_s00_2000_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2000_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "39a546df1ec4a6e46bd6cc4aa830890941b4aa8256ce7bbc20ba4b02f1b3b5ae",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183268734.0
+        },
+        "r03_s00_2000_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "9a6944b256a23054d31296c365bbda228e29ae503155f450fd44685c32591cb6",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236570333.0
+        },
+        "r03_s00_2024_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "df825c08115bf92dae11a9340e8da55cbb3445ae202bf9eb24487f6704cade99",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290089396.0
+        },
+        "r03_s00_2024_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "334e72c5d18777ea9ecd6e6a7c7bd5220e752b83973e39a2538e5931f76f1c1c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1069.0
+        },
+        "r03_s00_2024_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "08039a9bf8ab6834c711f42f272a0323117ce03ab364bb072925d5960039871c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183486198.0
+        },
+        "r03_s00_2024_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "86a1c78624695228d4029b9256eea9a757d2210628c9ce3cbdf79293cbc26b12",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236787797.0
+        },
+        "r00_s00_2025_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "1ef7cce01236f45ccb9240d70748b7eacecd53b3112fb2aa85ac247cd226c5d9",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483918743.0
+        },
+        "r00_s00_2025_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2025_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "8438c466449a3b928c0018b0faa3ea7c375c6cb6c9f01f5ba68ebc151b0b8722",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362515101.0
+        },
+        "r00_s00_2025_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "4e5b43bb4f23bd2210fb18fa5b5d0c3e5aa1e3b178ead3da4c89b4b0d9078b5f",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423216922.0
+        },
+        "r00_s22_2025_Albedo/8831aa0ae7fffff/1": {
+          "pixels_sha256": "2822ffe96af42a6a5199c8385796ed9c7681d580b7c9f01a70146ee37a1f9825",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29631.0
+        },
+        "r00_s22_2025_Desertification/8831aa0ae7fffff/1": {
+          "pixels_sha256": "daba9c95a9e1e39d01c7444113d5421fd232250c0afdf5b03646e8f012077626",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 1155.0
+        },
+        "r00_s22_2025_NDVI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "008ea43041b9f978f7f09428ee8c806b8b08296fca27694633e2fe221b0b0b17",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 28469.0
+        },
+        "r00_s22_2025_TGSI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "6e480d5ceae23949416ed005c50bdf80b8b5f92bbbeb69665372f4930819e985",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29050.0
+        },
+        "r01_s00_2025_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "fc2e5446d71f312d3fe0b8cccec5ab1589234592d0c2586467ab125ffb9eddfb",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411035126.0
+        },
+        "r01_s00_2025_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2025_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "3f1666685a2ebcbd8dd703dc204c0b86c70bb86146c679cf24506470c9254de8",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295431658.0
+        },
+        "r01_s00_2025_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "77c9be5b84fc23028f2fac40cf7546cf89ac0b717c02a0ec57cd1c765c861560",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353233392.0
+        },
+        "r01_s22_2025_Albedo/8830360125fffff/1": {
+          "pixels_sha256": "b015dbcb5ce771e7e9e27e84dd6a01a2a244bfa873e8c1f4b044d8708cfed424",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 28152.0
+        },
+        "r01_s22_2025_Desertification/8830360125fffff/1": {
+          "pixels_sha256": "df82396f350bf60c3029ad28f3066060561b18250865cc54fbc205b9c8aad776",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 1099.0
+        },
+        "r01_s22_2025_NDVI/8830360125fffff/1": {
+          "pixels_sha256": "f60ffa11434a1aa2460c3ac244cbf7643ce8b1658c0c51c59b84feade0494241",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27048.0
+        },
+        "r01_s22_2025_TGSI/8830360125fffff/1": {
+          "pixels_sha256": "4f3e8c724444e6b8e3daa25ebbf33bda0ba3b577f94f93601d6830cbd76852f3",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27600.0
+        },
+        "r02_s00_2025_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "9f2235e70345d36a910d60b27d29b8e9a202a37954a569410075007e1b3b8466",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308626741.0
+        },
+        "r02_s00_2025_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2025_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "5c9250c79f24a310a4549e95fb2f3eff94ac81d60f671eb99546567edad281e4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200023483.0
+        },
+        "r02_s00_2025_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "a0fcdd3a1d0149fc8c2b7d168579b31ccf601ad9cfe524763a50feb3274a5624",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254325112.0
+        },
+        "r02_s22_2025_Albedo/8830311535fffff/1": {
+          "pixels_sha256": "7dee7cac1040ebf1a712e1a87ef13502f4ade011513a3efc79337c18cf6a7432",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26826.0
+        },
+        "r02_s22_2025_Desertification/8830311535fffff/1": {
+          "pixels_sha256": "af181687ff7910bd71a01266b8702ef1f6e5a2abd16ad214725783f100bccf3c",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 1047.0
+        },
+        "r02_s22_2025_NDVI/8830311535fffff/1": {
+          "pixels_sha256": "5c74154582a724828d1b7082245638277a18a16e1b0f44fa5f684c09cf7ee6fd",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 25774.0
+        },
+        "r02_s22_2025_TGSI/8830311535fffff/1": {
+          "pixels_sha256": "e2d32caa32bca4b9b6b8c8ebc1dc0972de77011ec88e859fe900f4da02d2f651",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26300.0
+        },
+        "r03_s00_2025_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "95e1907283ae34d3f7bb1748b02b3cea73975944af00fea547366c8091b5240f",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290098457.0
+        },
+        "r03_s00_2025_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2025_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "e7490cd85a5ddf5917567b259441ee95d57b03d698023b2513b7aa72f7c5ec28",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183495259.0
+        },
+        "r03_s00_2025_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "676512cf72d30dd1c246ed92544142213a8932d5b3f7507aaa8090a9651d9855",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236796858.0
+        },
+        "r03_s22_2025_Albedo/88302329d7fffff/1": {
+          "pixels_sha256": "511045ca89a8b4b8409e919388d8e3779e45dcaa3d8290b8b1d259d1ffefec03",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 26265.0
+        },
+        "r03_s22_2025_Desertification/88302329d7fffff/1": {
+          "pixels_sha256": "f55695c928f200b3db699e8019e1fb250df5eab5d6df561a897253523f5124b5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 1030.0
+        },
+        "r03_s22_2025_NDVI/88302329d7fffff/1": {
+          "pixels_sha256": "e85c92d432e59aff1331326b99fb5c1ef00d622e90e04e39b9398b5a4ec495ed",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25235.0
+        },
+        "r03_s22_2025_TGSI/88302329d7fffff/1": {
+          "pixels_sha256": "ae2fece448f0d3a6c744723c15b2d5af74a68b4a33cde8b617cf15f5fb3d6de5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25750.0
+        }
+      }
+    },
+    "matched_existing": {
+      "rebuild": {
+        "r00_s00_2000_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "614045f025a53f51afc9ce87d7f1fb1cf4301bc4c98c7731ca15079b50acd216",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483660768.0
+        },
+        "r00_s00_2000_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2000_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a006c437cc7659edbd4a90406ac81028f1cd4a4d00d4296443f6bd01a44c2aae",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362257126.0
+        },
+        "r00_s00_2000_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "9daaa702085449c7a1e260d8a7a2947f096627a56298cbf679a6d3d04b10d635",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1422958947.0
+        },
+        "r00_s00_2024_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "248e33ebefcaaee48af6ff92322cce4117e98ea4edc5b410b49e4334093393da",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483908424.0
+        },
+        "r00_s00_2024_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "e82f34eaa2a04bbfcc9a1d9448d2b1ffdf75ab993d5a6b4279e4c1c63c2ab811",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1211.0
+        },
+        "r00_s00_2024_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a0440598a19bde150dd6856b91edaf944e9e44f8d01eb032b279ef374eedacc6",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362504782.0
+        },
+        "r00_s00_2024_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "8e99d3f5147d832cb559e3f8e520fb236ae2d03f8caf069c436fe5e5b8f127f1",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423206603.0
+        },
+        "r00_s00_2025_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "1ef7cce01236f45ccb9240d70748b7eacecd53b3112fb2aa85ac247cd226c5d9",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483918743.0
+        },
+        "r00_s00_2025_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2025_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "8438c466449a3b928c0018b0faa3ea7c375c6cb6c9f01f5ba68ebc151b0b8722",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362515101.0
+        },
+        "r00_s00_2025_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "4e5b43bb4f23bd2210fb18fa5b5d0c3e5aa1e3b178ead3da4c89b4b0d9078b5f",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423216922.0
+        },
+        "r01_s00_2000_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "bb2800f3714a0f0adb7ba2df71137a4b0a17bf1cf35c9beb42c88c6821fa883b",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1410789476.0
+        },
+        "r01_s00_2000_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2000_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "8b73dd091eab2a86fa136622f911b33cc35f2bf8e411f0bf8574fbd955e207b2",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295186008.0
+        },
+        "r01_s00_2000_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "8ffd3d15f4873b986436bb0b3a69db3024d9f0f6c672318de9d0bf6ca9b52fb4",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1352987742.0
+        },
+        "r01_s00_2024_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "84b3db860d6cd7afd51e2967c246abe313ed8567fcbd8e4cffb9161522cd1263",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411025300.0
+        },
+        "r01_s00_2024_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "f9e14df34eaed33c049ce9472282cd34a73ed9bdf70aa9c7cd816b45b6c3e06a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1163.0
+        },
+        "r01_s00_2024_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "0b8b04cd3631e78af87b342b6d8ae1306519725aaa7f5fb9e413734ab222c690",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295421832.0
+        },
+        "r01_s00_2024_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "d48a011ec3e8d206ab4ea9b10e9cebd4a24dc906fc1bebb8b5a1e58c6f169d0a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353223566.0
+        },
+        "r01_s00_2025_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "fc2e5446d71f312d3fe0b8cccec5ab1589234592d0c2586467ab125ffb9eddfb",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411035126.0
+        },
+        "r01_s00_2025_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2025_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "3f1666685a2ebcbd8dd703dc204c0b86c70bb86146c679cf24506470c9254de8",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295431658.0
+        },
+        "r01_s00_2025_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "77c9be5b84fc23028f2fac40cf7546cf89ac0b717c02a0ec57cd1c765c861560",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353233392.0
+        },
+        "r02_s00_2000_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "8446f07402e6f5c22cf8e3da8e204363585ae5a24f38f0666929f036c65cc5f8",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308395966.0
+        },
+        "r02_s00_2000_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2000_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "49d01293d0ea717ae0bcbd2390711ee277e28feb6c91314ae12c295f4c281dda",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1199792708.0
+        },
+        "r02_s00_2000_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "31ab076f56fea3db2f59f8e53b8cac091317d5e4a159b283247b11f2c3a18ea2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254094337.0
+        },
+        "r02_s00_2024_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "55c072fb827a9df44dba479fbf38ddabd6af8a61dae94505d9e03dc01bafd2c2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308617510.0
+        },
+        "r02_s00_2024_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "51c96c7b7cd830e8d10098cb1e3f7a1f23c2faf7dd022042c18a5f7569335482",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1078.0
+        },
+        "r02_s00_2024_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "9aefdcb2db2b4ffd5edb1b7bfa275ca171bec1ff1e8bc85087f90412d6c2cc3c",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200014252.0
+        },
+        "r02_s00_2024_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "1be7de9ac912e7e72672a0fd83cc68c4d499cfa0b05a68ad7a8c8bbade3c5cc3",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254315881.0
+        },
+        "r02_s00_2025_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "9f2235e70345d36a910d60b27d29b8e9a202a37954a569410075007e1b3b8466",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308626741.0
+        },
+        "r02_s00_2025_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2025_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "5c9250c79f24a310a4549e95fb2f3eff94ac81d60f671eb99546567edad281e4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200023483.0
+        },
+        "r02_s00_2025_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "a0fcdd3a1d0149fc8c2b7d168579b31ccf601ad9cfe524763a50feb3274a5624",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254325112.0
+        },
+        "r03_s00_2000_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "bb2b5c6dc7805eb71379e8b33617c65855a13d939536f9b016d968af0fa4c441",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1289871932.0
+        },
+        "r03_s00_2000_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2000_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "39a546df1ec4a6e46bd6cc4aa830890941b4aa8256ce7bbc20ba4b02f1b3b5ae",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183268734.0
+        },
+        "r03_s00_2000_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "9a6944b256a23054d31296c365bbda228e29ae503155f450fd44685c32591cb6",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236570333.0
+        },
+        "r03_s00_2024_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "df825c08115bf92dae11a9340e8da55cbb3445ae202bf9eb24487f6704cade99",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290089396.0
+        },
+        "r03_s00_2024_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "334e72c5d18777ea9ecd6e6a7c7bd5220e752b83973e39a2538e5931f76f1c1c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1069.0
+        },
+        "r03_s00_2024_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "08039a9bf8ab6834c711f42f272a0323117ce03ab364bb072925d5960039871c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183486198.0
+        },
+        "r03_s00_2024_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "86a1c78624695228d4029b9256eea9a757d2210628c9ce3cbdf79293cbc26b12",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236787797.0
+        },
+        "r03_s00_2025_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "95e1907283ae34d3f7bb1748b02b3cea73975944af00fea547366c8091b5240f",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290098457.0
+        },
+        "r03_s00_2025_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2025_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "e7490cd85a5ddf5917567b259441ee95d57b03d698023b2513b7aa72f7c5ec28",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183495259.0
+        },
+        "r03_s00_2025_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "676512cf72d30dd1c246ed92544142213a8932d5b3f7507aaa8090a9651d9855",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236796858.0
+        }
+      },
+      "incremental": {
+        "r00_s00_2000_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "614045f025a53f51afc9ce87d7f1fb1cf4301bc4c98c7731ca15079b50acd216",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483660768.0
+        },
+        "r00_s00_2000_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2000_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a006c437cc7659edbd4a90406ac81028f1cd4a4d00d4296443f6bd01a44c2aae",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362257126.0
+        },
+        "r00_s00_2000_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "9daaa702085449c7a1e260d8a7a2947f096627a56298cbf679a6d3d04b10d635",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1422958947.0
+        },
+        "r00_s00_2024_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "248e33ebefcaaee48af6ff92322cce4117e98ea4edc5b410b49e4334093393da",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483908424.0
+        },
+        "r00_s00_2024_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "e82f34eaa2a04bbfcc9a1d9448d2b1ffdf75ab993d5a6b4279e4c1c63c2ab811",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1211.0
+        },
+        "r00_s00_2024_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a0440598a19bde150dd6856b91edaf944e9e44f8d01eb032b279ef374eedacc6",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362504782.0
+        },
+        "r00_s00_2024_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "8e99d3f5147d832cb559e3f8e520fb236ae2d03f8caf069c436fe5e5b8f127f1",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423206603.0
+        },
+        "r01_s00_2000_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "bb2800f3714a0f0adb7ba2df71137a4b0a17bf1cf35c9beb42c88c6821fa883b",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1410789476.0
+        },
+        "r01_s00_2000_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2000_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "8b73dd091eab2a86fa136622f911b33cc35f2bf8e411f0bf8574fbd955e207b2",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295186008.0
+        },
+        "r01_s00_2000_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "8ffd3d15f4873b986436bb0b3a69db3024d9f0f6c672318de9d0bf6ca9b52fb4",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1352987742.0
+        },
+        "r01_s00_2024_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "84b3db860d6cd7afd51e2967c246abe313ed8567fcbd8e4cffb9161522cd1263",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411025300.0
+        },
+        "r01_s00_2024_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "f9e14df34eaed33c049ce9472282cd34a73ed9bdf70aa9c7cd816b45b6c3e06a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1163.0
+        },
+        "r01_s00_2024_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "0b8b04cd3631e78af87b342b6d8ae1306519725aaa7f5fb9e413734ab222c690",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295421832.0
+        },
+        "r01_s00_2024_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "d48a011ec3e8d206ab4ea9b10e9cebd4a24dc906fc1bebb8b5a1e58c6f169d0a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353223566.0
+        },
+        "r02_s00_2000_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "8446f07402e6f5c22cf8e3da8e204363585ae5a24f38f0666929f036c65cc5f8",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308395966.0
+        },
+        "r02_s00_2000_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2000_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "49d01293d0ea717ae0bcbd2390711ee277e28feb6c91314ae12c295f4c281dda",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1199792708.0
+        },
+        "r02_s00_2000_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "31ab076f56fea3db2f59f8e53b8cac091317d5e4a159b283247b11f2c3a18ea2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254094337.0
+        },
+        "r02_s00_2024_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "55c072fb827a9df44dba479fbf38ddabd6af8a61dae94505d9e03dc01bafd2c2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308617510.0
+        },
+        "r02_s00_2024_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "51c96c7b7cd830e8d10098cb1e3f7a1f23c2faf7dd022042c18a5f7569335482",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1078.0
+        },
+        "r02_s00_2024_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "9aefdcb2db2b4ffd5edb1b7bfa275ca171bec1ff1e8bc85087f90412d6c2cc3c",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200014252.0
+        },
+        "r02_s00_2024_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "1be7de9ac912e7e72672a0fd83cc68c4d499cfa0b05a68ad7a8c8bbade3c5cc3",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254315881.0
+        },
+        "r03_s00_2000_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "bb2b5c6dc7805eb71379e8b33617c65855a13d939536f9b016d968af0fa4c441",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1289871932.0
+        },
+        "r03_s00_2000_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2000_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "39a546df1ec4a6e46bd6cc4aa830890941b4aa8256ce7bbc20ba4b02f1b3b5ae",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183268734.0
+        },
+        "r03_s00_2000_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "9a6944b256a23054d31296c365bbda228e29ae503155f450fd44685c32591cb6",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236570333.0
+        },
+        "r03_s00_2024_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "df825c08115bf92dae11a9340e8da55cbb3445ae202bf9eb24487f6704cade99",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290089396.0
+        },
+        "r03_s00_2024_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "334e72c5d18777ea9ecd6e6a7c7bd5220e752b83973e39a2538e5931f76f1c1c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1069.0
+        },
+        "r03_s00_2024_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "08039a9bf8ab6834c711f42f272a0323117ce03ab364bb072925d5960039871c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183486198.0
+        },
+        "r03_s00_2024_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "86a1c78624695228d4029b9256eea9a757d2210628c9ce3cbdf79293cbc26b12",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236787797.0
+        },
+        "r00_s00_2025_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "1ef7cce01236f45ccb9240d70748b7eacecd53b3112fb2aa85ac247cd226c5d9",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483918743.0
+        },
+        "r00_s00_2025_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2025_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "8438c466449a3b928c0018b0faa3ea7c375c6cb6c9f01f5ba68ebc151b0b8722",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362515101.0
+        },
+        "r00_s00_2025_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "4e5b43bb4f23bd2210fb18fa5b5d0c3e5aa1e3b178ead3da4c89b4b0d9078b5f",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423216922.0
+        },
+        "r01_s00_2025_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "fc2e5446d71f312d3fe0b8cccec5ab1589234592d0c2586467ab125ffb9eddfb",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411035126.0
+        },
+        "r01_s00_2025_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2025_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "3f1666685a2ebcbd8dd703dc204c0b86c70bb86146c679cf24506470c9254de8",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295431658.0
+        },
+        "r01_s00_2025_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "77c9be5b84fc23028f2fac40cf7546cf89ac0b717c02a0ec57cd1c765c861560",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353233392.0
+        },
+        "r02_s00_2025_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "9f2235e70345d36a910d60b27d29b8e9a202a37954a569410075007e1b3b8466",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308626741.0
+        },
+        "r02_s00_2025_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2025_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "5c9250c79f24a310a4549e95fb2f3eff94ac81d60f671eb99546567edad281e4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200023483.0
+        },
+        "r02_s00_2025_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "a0fcdd3a1d0149fc8c2b7d168579b31ccf601ad9cfe524763a50feb3274a5624",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254325112.0
+        },
+        "r03_s00_2025_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "95e1907283ae34d3f7bb1748b02b3cea73975944af00fea547366c8091b5240f",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290098457.0
+        },
+        "r03_s00_2025_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2025_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "e7490cd85a5ddf5917567b259441ee95d57b03d698023b2513b7aa72f7c5ec28",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183495259.0
+        },
+        "r03_s00_2025_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "676512cf72d30dd1c246ed92544142213a8932d5b3f7507aaa8090a9651d9855",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236796858.0
+        }
+      }
+    },
+    "matched_new": {
+      "rebuild": {
+        "r00_s00_2000_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "614045f025a53f51afc9ce87d7f1fb1cf4301bc4c98c7731ca15079b50acd216",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483660768.0
+        },
+        "r00_s00_2000_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2000_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a006c437cc7659edbd4a90406ac81028f1cd4a4d00d4296443f6bd01a44c2aae",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362257126.0
+        },
+        "r00_s00_2000_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "9daaa702085449c7a1e260d8a7a2947f096627a56298cbf679a6d3d04b10d635",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1422958947.0
+        },
+        "r00_s00_2024_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "248e33ebefcaaee48af6ff92322cce4117e98ea4edc5b410b49e4334093393da",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483908424.0
+        },
+        "r00_s00_2024_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "e82f34eaa2a04bbfcc9a1d9448d2b1ffdf75ab993d5a6b4279e4c1c63c2ab811",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1211.0
+        },
+        "r00_s00_2024_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a0440598a19bde150dd6856b91edaf944e9e44f8d01eb032b279ef374eedacc6",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362504782.0
+        },
+        "r00_s00_2024_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "8e99d3f5147d832cb559e3f8e520fb236ae2d03f8caf069c436fe5e5b8f127f1",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423206603.0
+        },
+        "r00_s22_2025_Albedo/8831aa0ae7fffff/1": {
+          "pixels_sha256": "2822ffe96af42a6a5199c8385796ed9c7681d580b7c9f01a70146ee37a1f9825",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29631.0
+        },
+        "r00_s22_2025_Desertification/8831aa0ae7fffff/1": {
+          "pixels_sha256": "daba9c95a9e1e39d01c7444113d5421fd232250c0afdf5b03646e8f012077626",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 1155.0
+        },
+        "r00_s22_2025_NDVI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "008ea43041b9f978f7f09428ee8c806b8b08296fca27694633e2fe221b0b0b17",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 28469.0
+        },
+        "r00_s22_2025_TGSI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "6e480d5ceae23949416ed005c50bdf80b8b5f92bbbeb69665372f4930819e985",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29050.0
+        },
+        "r01_s00_2000_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "bb2800f3714a0f0adb7ba2df71137a4b0a17bf1cf35c9beb42c88c6821fa883b",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1410789476.0
+        },
+        "r01_s00_2000_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2000_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "8b73dd091eab2a86fa136622f911b33cc35f2bf8e411f0bf8574fbd955e207b2",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295186008.0
+        },
+        "r01_s00_2000_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "8ffd3d15f4873b986436bb0b3a69db3024d9f0f6c672318de9d0bf6ca9b52fb4",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1352987742.0
+        },
+        "r01_s00_2024_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "84b3db860d6cd7afd51e2967c246abe313ed8567fcbd8e4cffb9161522cd1263",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411025300.0
+        },
+        "r01_s00_2024_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "f9e14df34eaed33c049ce9472282cd34a73ed9bdf70aa9c7cd816b45b6c3e06a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1163.0
+        },
+        "r01_s00_2024_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "0b8b04cd3631e78af87b342b6d8ae1306519725aaa7f5fb9e413734ab222c690",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295421832.0
+        },
+        "r01_s00_2024_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "d48a011ec3e8d206ab4ea9b10e9cebd4a24dc906fc1bebb8b5a1e58c6f169d0a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353223566.0
+        },
+        "r01_s22_2025_Albedo/8830360125fffff/1": {
+          "pixels_sha256": "b015dbcb5ce771e7e9e27e84dd6a01a2a244bfa873e8c1f4b044d8708cfed424",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 28152.0
+        },
+        "r01_s22_2025_Desertification/8830360125fffff/1": {
+          "pixels_sha256": "df82396f350bf60c3029ad28f3066060561b18250865cc54fbc205b9c8aad776",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 1099.0
+        },
+        "r01_s22_2025_NDVI/8830360125fffff/1": {
+          "pixels_sha256": "f60ffa11434a1aa2460c3ac244cbf7643ce8b1658c0c51c59b84feade0494241",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27048.0
+        },
+        "r01_s22_2025_TGSI/8830360125fffff/1": {
+          "pixels_sha256": "4f3e8c724444e6b8e3daa25ebbf33bda0ba3b577f94f93601d6830cbd76852f3",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27600.0
+        },
+        "r02_s00_2000_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "8446f07402e6f5c22cf8e3da8e204363585ae5a24f38f0666929f036c65cc5f8",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308395966.0
+        },
+        "r02_s00_2000_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2000_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "49d01293d0ea717ae0bcbd2390711ee277e28feb6c91314ae12c295f4c281dda",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1199792708.0
+        },
+        "r02_s00_2000_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "31ab076f56fea3db2f59f8e53b8cac091317d5e4a159b283247b11f2c3a18ea2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254094337.0
+        },
+        "r02_s00_2024_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "55c072fb827a9df44dba479fbf38ddabd6af8a61dae94505d9e03dc01bafd2c2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308617510.0
+        },
+        "r02_s00_2024_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "51c96c7b7cd830e8d10098cb1e3f7a1f23c2faf7dd022042c18a5f7569335482",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1078.0
+        },
+        "r02_s00_2024_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "9aefdcb2db2b4ffd5edb1b7bfa275ca171bec1ff1e8bc85087f90412d6c2cc3c",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200014252.0
+        },
+        "r02_s00_2024_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "1be7de9ac912e7e72672a0fd83cc68c4d499cfa0b05a68ad7a8c8bbade3c5cc3",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254315881.0
+        },
+        "r02_s22_2025_Albedo/8830311535fffff/1": {
+          "pixels_sha256": "7dee7cac1040ebf1a712e1a87ef13502f4ade011513a3efc79337c18cf6a7432",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26826.0
+        },
+        "r02_s22_2025_Desertification/8830311535fffff/1": {
+          "pixels_sha256": "af181687ff7910bd71a01266b8702ef1f6e5a2abd16ad214725783f100bccf3c",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 1047.0
+        },
+        "r02_s22_2025_NDVI/8830311535fffff/1": {
+          "pixels_sha256": "5c74154582a724828d1b7082245638277a18a16e1b0f44fa5f684c09cf7ee6fd",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 25774.0
+        },
+        "r02_s22_2025_TGSI/8830311535fffff/1": {
+          "pixels_sha256": "e2d32caa32bca4b9b6b8c8ebc1dc0972de77011ec88e859fe900f4da02d2f651",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26300.0
+        },
+        "r03_s00_2000_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "bb2b5c6dc7805eb71379e8b33617c65855a13d939536f9b016d968af0fa4c441",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1289871932.0
+        },
+        "r03_s00_2000_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2000_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "39a546df1ec4a6e46bd6cc4aa830890941b4aa8256ce7bbc20ba4b02f1b3b5ae",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183268734.0
+        },
+        "r03_s00_2000_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "9a6944b256a23054d31296c365bbda228e29ae503155f450fd44685c32591cb6",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236570333.0
+        },
+        "r03_s00_2024_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "df825c08115bf92dae11a9340e8da55cbb3445ae202bf9eb24487f6704cade99",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290089396.0
+        },
+        "r03_s00_2024_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "334e72c5d18777ea9ecd6e6a7c7bd5220e752b83973e39a2538e5931f76f1c1c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1069.0
+        },
+        "r03_s00_2024_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "08039a9bf8ab6834c711f42f272a0323117ce03ab364bb072925d5960039871c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183486198.0
+        },
+        "r03_s00_2024_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "86a1c78624695228d4029b9256eea9a757d2210628c9ce3cbdf79293cbc26b12",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236787797.0
+        },
+        "r03_s22_2025_Albedo/88302329d7fffff/1": {
+          "pixels_sha256": "511045ca89a8b4b8409e919388d8e3779e45dcaa3d8290b8b1d259d1ffefec03",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 26265.0
+        },
+        "r03_s22_2025_Desertification/88302329d7fffff/1": {
+          "pixels_sha256": "f55695c928f200b3db699e8019e1fb250df5eab5d6df561a897253523f5124b5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 1030.0
+        },
+        "r03_s22_2025_NDVI/88302329d7fffff/1": {
+          "pixels_sha256": "e85c92d432e59aff1331326b99fb5c1ef00d622e90e04e39b9398b5a4ec495ed",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25235.0
+        },
+        "r03_s22_2025_TGSI/88302329d7fffff/1": {
+          "pixels_sha256": "ae2fece448f0d3a6c744723c15b2d5af74a68b4a33cde8b617cf15f5fb3d6de5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25750.0
+        }
+      },
+      "incremental": {
+        "r00_s00_2000_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "614045f025a53f51afc9ce87d7f1fb1cf4301bc4c98c7731ca15079b50acd216",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483660768.0
+        },
+        "r00_s00_2000_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "a9b0fdbfb91c2e84409addffe7e9230adc97e3666ddc1dd8ac82030f7d400b47",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1215.0
+        },
+        "r00_s00_2000_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a006c437cc7659edbd4a90406ac81028f1cd4a4d00d4296443f6bd01a44c2aae",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362257126.0
+        },
+        "r00_s00_2000_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "9daaa702085449c7a1e260d8a7a2947f096627a56298cbf679a6d3d04b10d635",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1422958947.0
+        },
+        "r00_s00_2024_Albedo/8831a304c9fffff/1": {
+          "pixels_sha256": "248e33ebefcaaee48af6ff92322cce4117e98ea4edc5b410b49e4334093393da",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1483908424.0
+        },
+        "r00_s00_2024_Desertification/8831a304c9fffff/1": {
+          "pixels_sha256": "e82f34eaa2a04bbfcc9a1d9448d2b1ffdf75ab993d5a6b4279e4c1c63c2ab811",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1211.0
+        },
+        "r00_s00_2024_NDVI/8831a304c9fffff/1": {
+          "pixels_sha256": "a0440598a19bde150dd6856b91edaf944e9e44f8d01eb032b279ef374eedacc6",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1362504782.0
+        },
+        "r00_s00_2024_TGSI/8831a304c9fffff/1": {
+          "pixels_sha256": "8e99d3f5147d832cb559e3f8e520fb236ae2d03f8caf069c436fe5e5b8f127f1",
+          "mask_sha256": "aa602d525bb1d0e0fab85df4b5a8e46e52dea5a0cef00bd8322175761e589290",
+          "valid_pixels": 607,
+          "sum": 1423206603.0
+        },
+        "r01_s00_2000_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "bb2800f3714a0f0adb7ba2df71137a4b0a17bf1cf35c9beb42c88c6821fa883b",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1410789476.0
+        },
+        "r01_s00_2000_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "5d64c8c7681eabf41d30e8ef416f621a9abffcbf725c46361e0d8419266a8d69",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1169.0
+        },
+        "r01_s00_2000_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "8b73dd091eab2a86fa136622f911b33cc35f2bf8e411f0bf8574fbd955e207b2",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295186008.0
+        },
+        "r01_s00_2000_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "8ffd3d15f4873b986436bb0b3a69db3024d9f0f6c672318de9d0bf6ca9b52fb4",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1352987742.0
+        },
+        "r01_s00_2024_Albedo/8831a80647fffff/1": {
+          "pixels_sha256": "84b3db860d6cd7afd51e2967c246abe313ed8567fcbd8e4cffb9161522cd1263",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1411025300.0
+        },
+        "r01_s00_2024_Desertification/8831a80647fffff/1": {
+          "pixels_sha256": "f9e14df34eaed33c049ce9472282cd34a73ed9bdf70aa9c7cd816b45b6c3e06a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1163.0
+        },
+        "r01_s00_2024_NDVI/8831a80647fffff/1": {
+          "pixels_sha256": "0b8b04cd3631e78af87b342b6d8ae1306519725aaa7f5fb9e413734ab222c690",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1295421832.0
+        },
+        "r01_s00_2024_TGSI/8831a80647fffff/1": {
+          "pixels_sha256": "d48a011ec3e8d206ab4ea9b10e9cebd4a24dc906fc1bebb8b5a1e58c6f169d0a",
+          "mask_sha256": "64258cc657654e2efa7081d49f98f64b211c4d4172c06c0d07e438dfa3b1144e",
+          "valid_pixels": 578,
+          "sum": 1353223566.0
+        },
+        "r02_s00_2000_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "8446f07402e6f5c22cf8e3da8e204363585ae5a24f38f0666929f036c65cc5f8",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308395966.0
+        },
+        "r02_s00_2000_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "7ebe66236b7ac3cecf2fede9bc670106dd47e27aace074473c6d45b6800422f4",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1094.0
+        },
+        "r02_s00_2000_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "49d01293d0ea717ae0bcbd2390711ee277e28feb6c91314ae12c295f4c281dda",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1199792708.0
+        },
+        "r02_s00_2000_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "31ab076f56fea3db2f59f8e53b8cac091317d5e4a159b283247b11f2c3a18ea2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254094337.0
+        },
+        "r02_s00_2024_Albedo/8830341419fffff/1": {
+          "pixels_sha256": "55c072fb827a9df44dba479fbf38ddabd6af8a61dae94505d9e03dc01bafd2c2",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1308617510.0
+        },
+        "r02_s00_2024_Desertification/8830341419fffff/1": {
+          "pixels_sha256": "51c96c7b7cd830e8d10098cb1e3f7a1f23c2faf7dd022042c18a5f7569335482",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1078.0
+        },
+        "r02_s00_2024_NDVI/8830341419fffff/1": {
+          "pixels_sha256": "9aefdcb2db2b4ffd5edb1b7bfa275ca171bec1ff1e8bc85087f90412d6c2cc3c",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1200014252.0
+        },
+        "r02_s00_2024_TGSI/8830341419fffff/1": {
+          "pixels_sha256": "1be7de9ac912e7e72672a0fd83cc68c4d499cfa0b05a68ad7a8c8bbade3c5cc3",
+          "mask_sha256": "ea6a090926f14c8e5c8fc3f36f5cda98382b1545eea5f9bc4704cabf49fdcbcc",
+          "valid_pixels": 543,
+          "sum": 1254315881.0
+        },
+        "r03_s00_2000_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "bb2b5c6dc7805eb71379e8b33617c65855a13d939536f9b016d968af0fa4c441",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1289871932.0
+        },
+        "r03_s00_2000_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "56090f0a40fb65450a53e7515190aedba3a8a009801f9baeecfb00b69f46defa",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1065.0
+        },
+        "r03_s00_2000_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "39a546df1ec4a6e46bd6cc4aa830890941b4aa8256ce7bbc20ba4b02f1b3b5ae",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183268734.0
+        },
+        "r03_s00_2000_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "9a6944b256a23054d31296c365bbda228e29ae503155f450fd44685c32591cb6",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236570333.0
+        },
+        "r03_s00_2024_Albedo/8830229559fffff/1": {
+          "pixels_sha256": "df825c08115bf92dae11a9340e8da55cbb3445ae202bf9eb24487f6704cade99",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1290089396.0
+        },
+        "r03_s00_2024_Desertification/8830229559fffff/1": {
+          "pixels_sha256": "334e72c5d18777ea9ecd6e6a7c7bd5220e752b83973e39a2538e5931f76f1c1c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1069.0
+        },
+        "r03_s00_2024_NDVI/8830229559fffff/1": {
+          "pixels_sha256": "08039a9bf8ab6834c711f42f272a0323117ce03ab364bb072925d5960039871c",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1183486198.0
+        },
+        "r03_s00_2024_TGSI/8830229559fffff/1": {
+          "pixels_sha256": "86a1c78624695228d4029b9256eea9a757d2210628c9ce3cbdf79293cbc26b12",
+          "mask_sha256": "598fa28116cb62f309a754fe42e9f886a496670c417d15d90de13869f64c87ad",
+          "valid_pixels": 533,
+          "sum": 1236787797.0
+        },
+        "r00_s22_2025_Albedo/8831aa0ae7fffff/1": {
+          "pixels_sha256": "2822ffe96af42a6a5199c8385796ed9c7681d580b7c9f01a70146ee37a1f9825",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29631.0
+        },
+        "r00_s22_2025_Desertification/8831aa0ae7fffff/1": {
+          "pixels_sha256": "daba9c95a9e1e39d01c7444113d5421fd232250c0afdf5b03646e8f012077626",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 1155.0
+        },
+        "r00_s22_2025_NDVI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "008ea43041b9f978f7f09428ee8c806b8b08296fca27694633e2fe221b0b0b17",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 28469.0
+        },
+        "r00_s22_2025_TGSI/8831aa0ae7fffff/1": {
+          "pixels_sha256": "6e480d5ceae23949416ed005c50bdf80b8b5f92bbbeb69665372f4930819e985",
+          "mask_sha256": "8541e100cd17ff43a79a6569e4b4dcbd3a814b47221e7bbf5a4f6299b7db0118",
+          "valid_pixels": 581,
+          "sum": 29050.0
+        },
+        "r01_s22_2025_Albedo/8830360125fffff/1": {
+          "pixels_sha256": "b015dbcb5ce771e7e9e27e84dd6a01a2a244bfa873e8c1f4b044d8708cfed424",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 28152.0
+        },
+        "r01_s22_2025_Desertification/8830360125fffff/1": {
+          "pixels_sha256": "df82396f350bf60c3029ad28f3066060561b18250865cc54fbc205b9c8aad776",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 1099.0
+        },
+        "r01_s22_2025_NDVI/8830360125fffff/1": {
+          "pixels_sha256": "f60ffa11434a1aa2460c3ac244cbf7643ce8b1658c0c51c59b84feade0494241",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27048.0
+        },
+        "r01_s22_2025_TGSI/8830360125fffff/1": {
+          "pixels_sha256": "4f3e8c724444e6b8e3daa25ebbf33bda0ba3b577f94f93601d6830cbd76852f3",
+          "mask_sha256": "a9d9543753c596d578835216e840fea8cefff9c9463e00c6963ee29ee7b7a469",
+          "valid_pixels": 552,
+          "sum": 27600.0
+        },
+        "r02_s22_2025_Albedo/8830311535fffff/1": {
+          "pixels_sha256": "7dee7cac1040ebf1a712e1a87ef13502f4ade011513a3efc79337c18cf6a7432",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26826.0
+        },
+        "r02_s22_2025_Desertification/8830311535fffff/1": {
+          "pixels_sha256": "af181687ff7910bd71a01266b8702ef1f6e5a2abd16ad214725783f100bccf3c",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 1047.0
+        },
+        "r02_s22_2025_NDVI/8830311535fffff/1": {
+          "pixels_sha256": "5c74154582a724828d1b7082245638277a18a16e1b0f44fa5f684c09cf7ee6fd",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 25774.0
+        },
+        "r02_s22_2025_TGSI/8830311535fffff/1": {
+          "pixels_sha256": "e2d32caa32bca4b9b6b8c8ebc1dc0972de77011ec88e859fe900f4da02d2f651",
+          "mask_sha256": "df19b62705c65b7e0d237b7757522798f095b48308f50bcd38de8ee272c32403",
+          "valid_pixels": 526,
+          "sum": 26300.0
+        },
+        "r03_s22_2025_Albedo/88302329d7fffff/1": {
+          "pixels_sha256": "511045ca89a8b4b8409e919388d8e3779e45dcaa3d8290b8b1d259d1ffefec03",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 26265.0
+        },
+        "r03_s22_2025_Desertification/88302329d7fffff/1": {
+          "pixels_sha256": "f55695c928f200b3db699e8019e1fb250df5eab5d6df561a897253523f5124b5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 1030.0
+        },
+        "r03_s22_2025_NDVI/88302329d7fffff/1": {
+          "pixels_sha256": "e85c92d432e59aff1331326b99fb5c1ef00d622e90e04e39b9398b5a4ec495ed",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25235.0
+        },
+        "r03_s22_2025_TGSI/88302329d7fffff/1": {
+          "pixels_sha256": "ae2fece448f0d3a6c744723c15b2d5af74a68b4a33cde8b617cf15f5fb3d6de5",
+          "mask_sha256": "2745232c3205a7db38313487b5da722a6434f78af81b67d11424fb2192a4101f",
+          "valid_pixels": 515,
+          "sum": 25750.0
+        }
+      }
+    }
+  }
+}

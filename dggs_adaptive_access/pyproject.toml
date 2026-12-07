@@ -1,0 +1,32 @@
+[project]
+name = "dggs-aa"
+version = "0.2.0"
+description = "DGGS remote-sensing cube logical organisation and block-aware adaptive access (pilot)"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "rasterio",
+  "h3",
+  "pyproj",
+  "shapely",
+  "pandas",
+  "pyarrow",
+  "pyyaml",
+  "psutil",
+  "matplotlib",
+]
+
+[project.scripts]
+dggs-aa = "dggs_aa.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

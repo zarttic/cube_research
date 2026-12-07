@@ -1,0 +1,3585 @@
+{
+  "created": "2026-12-05T08:25:36.734076+00:00",
+  "host": "inspur-PR2510R",
+  "dataset": "fixed_M3",
+  "assets": 100000,
+  "layouts": 994,
+  "grid": "s2",
+  "level": 14,
+  "common_cover_ms": 98091.63433,
+  "query_manifest_sha256": "c52b9072ddee2bd94d736c7db9747f9f0a5d53a739ccd852ee4a29c2a8fed6bb",
+  "index": {
+    "I5": {
+      "serialized_index_bytes": null,
+      "layout_footprint_wkb_bytes": 92442
+    },
+    "I7": {
+      "serialized_index_bytes": 244442710,
+      "build_ms": 58595.96995078027
+    },
+    "compact": {
+      "serialized_index_bytes": 13592314,
+      "build_ms": 43615.56580290198
+    },
+    "layout_ranges": {
+      "serialized_index_bytes": 2898600,
+      "build_ms": 1507.244485
+    }
+  },
+  "summary": [
+    {
+      "method": "I5",
+      "output": "assets",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 0.2670475,
+      "p95_ms": 0.34880184999999997
+    },
+    {
+      "method": "I5",
+      "output": "assets",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.0943695,
+      "p95_ms": 3.169841
+    },
+    {
+      "method": "I5",
+      "output": "assets",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.9429155000000002,
+      "p95_ms": 4.55162495
+    },
+    {
+      "method": "I5",
+      "output": "assets",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 31.918114,
+      "p95_ms": 44.092057149999995
+    },
+    {
+      "method": "I5",
+      "output": "pairs",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 0.176076,
+      "p95_ms": 0.2809676
+    },
+    {
+      "method": "I5",
+      "output": "pairs",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.718441,
+      "p95_ms": 3.77150335
+    },
+    {
+      "method": "I5",
+      "output": "pairs",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.0893425,
+      "p95_ms": 4.2401587
+    },
+    {
+      "method": "I5",
+      "output": "pairs",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 10.993231,
+      "p95_ms": 11.181799
+    },
+    {
+      "method": "I5",
+      "output": "plan",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 0.503287,
+      "p95_ms": 0.8243885499999999
+    },
+    {
+      "method": "I5",
+      "output": "plan",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.8431895,
+      "p95_ms": 8.811403250000001
+    },
+    {
+      "method": "I5",
+      "output": "plan",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.939692,
+      "p95_ms": 10.15943725
+    },
+    {
+      "method": "I5",
+      "output": "plan",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 38.5288995,
+      "p95_ms": 52.2028363
+    },
+    {
+      "method": "I7",
+      "output": "assets",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.101018,
+      "p95_ms": 7.519509199999999
+    },
+    {
+      "method": "I7",
+      "output": "assets",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.109624,
+      "p95_ms": 3.1711353499999997
+    },
+    {
+      "method": "I7",
+      "output": "assets",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.9929365,
+      "p95_ms": 4.53517865
+    },
+    {
+      "method": "I7",
+      "output": "assets",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 26.061225,
+      "p95_ms": 36.83967165
+    },
+    {
+      "method": "I7",
+      "output": "pairs",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.034612,
+      "p95_ms": 7.43902755
+    },
+    {
+      "method": "I7",
+      "output": "pairs",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.6066935,
+      "p95_ms": 3.6276053999999998
+    },
+    {
+      "method": "I7",
+      "output": "pairs",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.01303,
+      "p95_ms": 4.209085
+    },
+    {
+      "method": "I7",
+      "output": "pairs",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 10.8547865,
+      "p95_ms": 11.040079599999999
+    },
+    {
+      "method": "I7",
+      "output": "plan",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.3901734999999995,
+      "p95_ms": 7.798235699999999
+    },
+    {
+      "method": "I7",
+      "output": "plan",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.753616,
+      "p95_ms": 8.67173255
+    },
+    {
+      "method": "I7",
+      "output": "plan",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.894567500000001,
+      "p95_ms": 10.07264845
+    },
+    {
+      "method": "I7",
+      "output": "plan",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 38.264613000000004,
+      "p95_ms": 52.61511275
+    },
+    {
+      "method": "compact",
+      "output": "assets",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.502959000000001,
+      "p95_ms": 13.03812975
+    },
+    {
+      "method": "compact",
+      "output": "assets",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.210759,
+      "p95_ms": 3.3060927
+    },
+    {
+      "method": "compact",
+      "output": "assets",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.087187,
+      "p95_ms": 4.6477039499999995
+    },
+    {
+      "method": "compact",
+      "output": "assets",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 27.3709475,
+      "p95_ms": 37.9969798
+    },
+    {
+      "method": "compact",
+      "output": "pairs",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.450566500000001,
+      "p95_ms": 12.94041405
+    },
+    {
+      "method": "compact",
+      "output": "pairs",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 3.9772454999999995,
+      "p95_ms": 4.04985885
+    },
+    {
+      "method": "compact",
+      "output": "pairs",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 4.622869,
+      "p95_ms": 4.7201518
+    },
+    {
+      "method": "compact",
+      "output": "pairs",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 12.2514485,
+      "p95_ms": 12.3736079
+    },
+    {
+      "method": "compact",
+      "output": "plan",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.7232225,
+      "p95_ms": 13.2790995
+    },
+    {
+      "method": "compact",
+      "output": "plan",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 8.093853,
+      "p95_ms": 8.9437186
+    },
+    {
+      "method": "compact",
+      "output": "plan",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 8.857027500000001,
+      "p95_ms": 10.59223555
+    },
+    {
+      "method": "compact",
+      "output": "plan",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 39.9388605,
+      "p95_ms": 53.8729932
+    },
+    {
+      "method": "layout_ranges",
+      "output": "assets",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 0.299359,
+      "p95_ms": 0.3794339
+    },
+    {
+      "method": "layout_ranges",
+      "output": "assets",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 6.053724,
+      "p95_ms": 6.1527769
+    },
+    {
+      "method": "layout_ranges",
+      "output": "assets",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 6.812227,
+      "p95_ms": 7.37851185
+    },
+    {
+      "method": "layout_ranges",
+      "output": "assets",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 33.1502235,
+      "p95_ms": 44.6611384
+    },
+    {
+      "method": "layout_ranges",
+      "output": "pairs",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 0.199402,
+      "p95_ms": 0.30785139999999994
+    },
+    {
+      "method": "layout_ranges",
+      "output": "pairs",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 6.5894379999999995,
+      "p95_ms": 6.70834235
+    },
+    {
+      "method": "layout_ranges",
+      "output": "pairs",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 7.027103500000001,
+      "p95_ms": 7.30703545
+    },
+    {
+      "method": "layout_ranges",
+      "output": "pairs",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 16.093376,
+      "p95_ms": 16.1697747
+    },
+    {
+      "method": "layout_ranges",
+      "output": "plan",
+      "kind": "aoi",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 0.535262,
+      "p95_ms": 0.8483012499999999
+    },
+    {
+      "method": "layout_ranges",
+      "output": "plan",
+      "kind": "continuous",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 10.7723345,
+      "p95_ms": 11.7100207
+    },
+    {
+      "method": "layout_ranges",
+      "output": "plan",
+      "kind": "mixed",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 11.235482000000001,
+      "p95_ms": 13.04702685
+    },
+    {
+      "method": "layout_ranges",
+      "output": "plan",
+      "kind": "scattered",
+      "source": "independent",
+      "queries": 4,
+      "correct": 4,
+      "p50_ms": 45.801602,
+      "p95_ms": 59.79062005
+    }
+  ],
+  "rows": [
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.237722,
+      "repeats_ms": [
+        0.577068,
+        0.237722,
+        0.212757
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 7.756523,
+      "repeats_ms": [
+        13.110854,
+        7.737298,
+        7.756523
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 13.447497,
+      "repeats_ms": [
+        15.040255,
+        13.447497,
+        13.436963
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.269956,
+      "repeats_ms": [
+        0.269956,
+        0.272457,
+        0.246402
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.173589,
+      "repeats_ms": [
+        0.190272,
+        0.159165,
+        0.173589
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 7.675272,
+      "repeats_ms": [
+        7.656147,
+        7.693998,
+        7.675272
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 13.347474,
+      "repeats_ms": [
+        13.347474,
+        13.336578,
+        13.397886
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.19333,
+      "repeats_ms": [
+        0.19333,
+        0.20449,
+        0.191878
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.484329,
+      "repeats_ms": [
+        0.600666,
+        0.473966,
+        0.484329
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 8.054625,
+      "repeats_ms": [
+        8.04184,
+        8.054625,
+        8.057455
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 13.703226,
+      "repeats_ms": [
+        13.689621,
+        13.809301,
+        13.703226
+      ]
+    },
+    {
+      "query_id": "independent-000",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.50356,
+      "repeats_ms": [
+        0.50356,
+        0.517105,
+        0.498661
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 3.475743,
+      "repeats_ms": [
+        4.854806,
+        3.314172,
+        3.475743
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 3.55017,
+      "repeats_ms": [
+        3.55017,
+        3.434378,
+        3.61704
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 6.163973,
+      "repeats_ms": [
+        6.553152,
+        6.163973,
+        6.098751
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 3.357145,
+      "repeats_ms": [
+        3.394549,
+        3.297816,
+        3.357145
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.909761,
+      "repeats_ms": [
+        3.906846,
+        3.909761,
+        4.695308
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.621388,
+      "repeats_ms": [
+        4.621388,
+        6.019912,
+        4.592945
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 7.349428,
+      "repeats_ms": [
+        7.382184,
+        7.349428,
+        7.295118
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.950768,
+      "repeats_ms": [
+        4.474128,
+        3.943207,
+        3.950768
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 5.953736,
+      "repeats_ms": [
+        6.08178,
+        5.953736,
+        5.650932
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 7.407541,
+      "repeats_ms": [
+        7.407541,
+        8.445845,
+        6.254882
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 9.702704,
+      "repeats_ms": [
+        10.582889,
+        9.349657,
+        9.702704
+      ]
+    },
+    {
+      "query_id": "independent-001",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 6.051672,
+      "repeats_ms": [
+        6.52039,
+        6.051672,
+        5.960836
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 3.202042,
+      "repeats_ms": [
+        3.573928,
+        3.202042,
+        3.141063
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 6.032747,
+      "repeats_ms": [
+        6.111563,
+        6.032747,
+        5.955316
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 3.089346,
+      "repeats_ms": [
+        3.155443,
+        3.089346,
+        3.044269
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 3.108217,
+      "repeats_ms": [
+        3.266668,
+        3.108217,
+        3.068576
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.914544,
+      "repeats_ms": [
+        3.914544,
+        3.933607,
+        3.865509
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.591322,
+      "repeats_ms": [
+        6.504431,
+        6.591322,
+        7.063436
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.774544,
+      "repeats_ms": [
+        3.774544,
+        7.070958,
+        3.740259
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.620972,
+      "repeats_ms": [
+        3.620972,
+        4.019111,
+        3.614403
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 8.780743,
+      "repeats_ms": [
+        9.286791,
+        8.780743,
+        8.751614
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 11.565621,
+      "repeats_ms": [
+        11.565621,
+        11.582554,
+        11.510572
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 8.643337,
+      "repeats_ms": [
+        8.666629,
+        8.643337,
+        8.632237
+      ]
+    },
+    {
+      "query_id": "independent-002",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 8.511607,
+      "repeats_ms": [
+        8.551593,
+        8.495417,
+        8.511607
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 2002,
+      "actual": 2002,
+      "median_ms": 22.369122,
+      "repeats_ms": [
+        34.248167,
+        22.369122,
+        22.006249
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 2002,
+      "actual": 2002,
+      "median_ms": 21.824511,
+      "repeats_ms": [
+        23.745375,
+        21.616996,
+        21.824511
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 2002,
+      "actual": 2002,
+      "median_ms": 16.0298,
+      "repeats_ms": [
+        16.960852,
+        15.893843,
+        16.0298
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 2002,
+      "actual": 2002,
+      "median_ms": 17.491545,
+      "repeats_ms": [
+        20.462556,
+        17.179671,
+        17.491545
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 16.091422,
+      "repeats_ms": [
+        16.157826,
+        16.091422,
+        16.002106
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 10.810086,
+      "repeats_ms": [
+        10.845372,
+        10.739953,
+        10.810086
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 10.70451,
+      "repeats_ms": [
+        10.70451,
+        10.669784,
+        10.720382
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 12.147066,
+      "repeats_ms": [
+        12.306735,
+        11.900279,
+        12.147066
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 77,
+      "actual": 77,
+      "median_ms": 33.052762,
+      "repeats_ms": [
+        33.052762,
+        33.088476,
+        32.950394
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 77,
+      "actual": 77,
+      "median_ms": 26.39035,
+      "repeats_ms": [
+        26.588107,
+        26.279117,
+        26.39035
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 77,
+      "actual": 77,
+      "median_ms": 26.335232,
+      "repeats_ms": [
+        26.335232,
+        26.095789,
+        26.385406
+      ]
+    },
+    {
+      "query_id": "independent-003",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 77,
+      "actual": 77,
+      "median_ms": 27.838596,
+      "repeats_ms": [
+        28.352878,
+        27.385447,
+        27.838596
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 20,
+      "actual": 20,
+      "median_ms": 0.296373,
+      "repeats_ms": [
+        0.721627,
+        0.294042,
+        0.296373
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 20,
+      "actual": 20,
+      "median_ms": 1.847562,
+      "repeats_ms": [
+        3.149285,
+        1.847562,
+        1.846153
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 20,
+      "actual": 20,
+      "median_ms": 3.81795,
+      "repeats_ms": [
+        4.529416,
+        3.813845,
+        3.81795
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 20,
+      "actual": 20,
+      "median_ms": 0.328762,
+      "repeats_ms": [
+        0.331898,
+        0.328762,
+        0.314793
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.178563,
+      "repeats_ms": [
+        0.217477,
+        0.178452,
+        0.178563
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 1.714288,
+      "repeats_ms": [
+        1.714288,
+        1.716799,
+        1.70679
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 3.697913,
+      "repeats_ms": [
+        3.705462,
+        3.697913,
+        3.679473
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.205474,
+      "repeats_ms": [
+        0.203448,
+        0.205474,
+        0.205572
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 5,
+      "actual": 5,
+      "median_ms": 0.878146,
+      "repeats_ms": [
+        0.938479,
+        0.878146,
+        0.877118
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 5,
+      "actual": 5,
+      "median_ms": 2.434984,
+      "repeats_ms": [
+        2.427047,
+        2.438954,
+        2.434984
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 5,
+      "actual": 5,
+      "median_ms": 4.425105,
+      "repeats_ms": [
+        4.425105,
+        4.444855,
+        4.425013
+      ]
+    },
+    {
+      "query_id": "independent-004",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 5,
+      "actual": 5,
+      "median_ms": 0.897949,
+      "repeats_ms": [
+        0.908163,
+        0.887991,
+        0.897949
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 4.539599,
+      "repeats_ms": [
+        9.255327,
+        4.539599,
+        4.536335
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 4.651851,
+      "repeats_ms": [
+        4.741501,
+        4.646338,
+        4.651851
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 7.392627,
+      "repeats_ms": [
+        7.520011,
+        7.392627,
+        7.342639
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 4.555673,
+      "repeats_ms": [
+        4.559378,
+        4.555673,
+        4.52331
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.225459,
+      "repeats_ms": [
+        4.286977,
+        4.224061,
+        4.225459
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.737058,
+      "repeats_ms": [
+        4.737909,
+        4.736636,
+        4.737058
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.987396,
+      "repeats_ms": [
+        6.977764,
+        6.987396,
+        6.99258
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.227917,
+      "repeats_ms": [
+        4.241822,
+        4.227917,
+        4.216237
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 9.835399,
+      "repeats_ms": [
+        10.074904,
+        9.833694,
+        9.835399
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 10.306514,
+      "repeats_ms": [
+        10.306514,
+        10.307914,
+        10.281576
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 12.76826,
+      "repeats_ms": [
+        12.822689,
+        12.762557,
+        12.76826
+      ]
+    },
+    {
+      "query_id": "independent-005",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 9.827712,
+      "repeats_ms": [
+        9.827712,
+        9.815181,
+        9.828587
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 8,
+      "actual": 8,
+      "median_ms": 3.219476,
+      "repeats_ms": [
+        3.580015,
+        3.219476,
+        3.167416
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 8,
+      "actual": 8,
+      "median_ms": 5.982141,
+      "repeats_ms": [
+        6.093093,
+        5.982141,
+        5.970543
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 8,
+      "actual": 8,
+      "median_ms": 3.099393,
+      "repeats_ms": [
+        3.125618,
+        3.099393,
+        3.089368
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 8,
+      "actual": 8,
+      "median_ms": 3.111031,
+      "repeats_ms": [
+        3.261846,
+        3.111031,
+        3.106677
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.039947,
+      "repeats_ms": [
+        4.039947,
+        4.087031,
+        3.987579
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.570726,
+      "repeats_ms": [
+        6.570726,
+        6.581516,
+        6.566773
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.682609,
+      "repeats_ms": [
+        3.707736,
+        3.682609,
+        3.660061
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.592415,
+      "repeats_ms": [
+        3.592415,
+        3.599764,
+        3.590593
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 7.406963,
+      "repeats_ms": [
+        7.469441,
+        7.406963,
+        7.370222
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 9.979048,
+      "repeats_ms": [
+        9.979048,
+        9.972594,
+        10.051652
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 7.043042,
+      "repeats_ms": [
+        7.043042,
+        7.089468,
+        7.027586
+      ]
+    },
+    {
+      "query_id": "independent-006",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 6.995625,
+      "repeats_ms": [
+        6.995625,
+        6.997238,
+        6.921974
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 8460,
+      "actual": 8460,
+      "median_ms": 44.789929,
+      "repeats_ms": [
+        60.218507,
+        44.701189,
+        44.789929
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 8460,
+      "actual": 8460,
+      "median_ms": 44.459176,
+      "repeats_ms": [
+        44.459176,
+        41.998677,
+        44.719054
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 8460,
+      "actual": 8460,
+      "median_ms": 36.971499,
+      "repeats_ms": [
+        37.723864,
+        36.305423,
+        36.971499
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 8460,
+      "actual": 8460,
+      "median_ms": 38.128738,
+      "repeats_ms": [
+        41.030985,
+        37.891049,
+        38.128738
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 16.09533,
+      "repeats_ms": [
+        16.535482,
+        16.09255,
+        16.09533
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 11.182756,
+      "repeats_ms": [
+        11.20123,
+        11.058351,
+        11.182756
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 11.005063,
+      "repeats_ms": [
+        11.042357,
+        10.948203,
+        11.005063
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 12.355831,
+      "repeats_ms": [
+        12.630225,
+        12.174146,
+        12.355831
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 84,
+      "actual": 84,
+      "median_ms": 60.009475,
+      "repeats_ms": [
+        60.067323,
+        60.005991,
+        60.009475
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 84,
+      "actual": 84,
+      "median_ms": 52.473787,
+      "repeats_ms": [
+        52.542035,
+        51.740024,
+        52.473787
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 84,
+      "actual": 84,
+      "median_ms": 53.042369,
+      "repeats_ms": [
+        52.133837,
+        53.042369,
+        55.177861
+      ]
+    },
+    {
+      "query_id": "independent-007",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 84,
+      "actual": 84,
+      "median_ms": 54.196617,
+      "repeats_ms": [
+        53.635738,
+        54.349434,
+        54.196617
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.210028,
+      "repeats_ms": [
+        0.496556,
+        0.210028,
+        0.209819
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 2.025605,
+      "repeats_ms": [
+        3.296632,
+        2.001391,
+        2.025605
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 4.287536,
+      "repeats_ms": [
+        4.671534,
+        4.286921,
+        4.287536
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.235626,
+      "repeats_ms": [
+        0.251645,
+        0.235626,
+        0.234489
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.157113,
+      "repeats_ms": [
+        0.18998,
+        0.157113,
+        0.15364
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 1.968915,
+      "repeats_ms": [
+        1.969615,
+        1.95524,
+        1.968915
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 4.267392,
+      "repeats_ms": [
+        4.286894,
+        4.267392,
+        4.201456
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.184556,
+      "repeats_ms": [
+        0.184556,
+        0.203212,
+        0.181721
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.486811,
+      "repeats_ms": [
+        0.602781,
+        0.468182,
+        0.486811
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 2.269696,
+      "repeats_ms": [
+        2.269696,
+        2.269331,
+        2.276472
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 4.570729,
+      "repeats_ms": [
+        4.570729,
+        4.55841,
+        4.57488
+      ]
+    },
+    {
+      "query_id": "independent-008",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 2,
+      "actual": 2,
+      "median_ms": 0.49042,
+      "repeats_ms": [
+        0.488854,
+        0.510856,
+        0.49042
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 3.304472,
+      "repeats_ms": [
+        3.765462,
+        3.300865,
+        3.304472
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 3.423709,
+      "repeats_ms": [
+        3.461814,
+        3.423709,
+        3.423155
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 6.325928,
+      "repeats_ms": [
+        6.325928,
+        6.333822,
+        6.209683
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 26,
+      "actual": 26,
+      "median_ms": 3.311059,
+      "repeats_ms": [
+        3.325319,
+        3.311059,
+        3.300329
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.748972,
+      "repeats_ms": [
+        3.736428,
+        3.749138,
+        3.748972
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.331111,
+      "repeats_ms": [
+        4.310641,
+        4.331111,
+        4.347791
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.718955,
+      "repeats_ms": [
+        6.718955,
+        6.6615,
+        6.725577
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.809808,
+      "repeats_ms": [
+        3.799308,
+        3.811919,
+        3.809808
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 5.637573,
+      "repeats_ms": [
+        5.712745,
+        5.62078,
+        5.637573
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 6.1895,
+      "repeats_ms": [
+        6.168004,
+        6.189525,
+        6.1895
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 8.715379,
+      "repeats_ms": [
+        8.715379,
+        8.691038,
+        8.853116
+      ]
+    },
+    {
+      "query_id": "independent-009",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 5.694262,
+      "repeats_ms": [
+        5.708167,
+        5.682686,
+        5.694262
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 3.14951,
+      "repeats_ms": [
+        3.334319,
+        3.14951,
+        3.083483
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 6.166555,
+      "repeats_ms": [
+        6.201657,
+        6.132752,
+        6.166555
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 3.067433,
+      "repeats_ms": [
+        3.072487,
+        3.067433,
+        3.012021
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 3.051623,
+      "repeats_ms": [
+        3.202118,
+        3.051623,
+        3.008912
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.051608,
+      "repeats_ms": [
+        4.077769,
+        4.051608,
+        3.974977
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.728993,
+      "repeats_ms": [
+        6.71045,
+        6.750782,
+        6.728993
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.619527,
+      "repeats_ms": [
+        3.631552,
+        3.619527,
+        3.553616
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.553145,
+      "repeats_ms": [
+        3.578959,
+        3.553145,
+        3.537758
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 5.798705,
+      "repeats_ms": [
+        8.400379,
+        5.798705,
+        5.771387
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 8.610326,
+      "repeats_ms": [
+        8.61318,
+        8.573807,
+        8.610326
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 5.394827,
+      "repeats_ms": [
+        5.416092,
+        5.394827,
+        5.320341
+      ]
+    },
+    {
+      "query_id": "independent-010",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 5.332799,
+      "repeats_ms": [
+        5.351577,
+        5.332799,
+        5.287671
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 1734,
+      "actual": 1734,
+      "median_ms": 21.312788,
+      "repeats_ms": [
+        21.771176,
+        21.312788,
+        20.725209
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 1734,
+      "actual": 1734,
+      "median_ms": 20.25253,
+      "repeats_ms": [
+        20.451129,
+        20.235273,
+        20.25253
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 1734,
+      "actual": 1734,
+      "median_ms": 15.133348,
+      "repeats_ms": [
+        15.9739,
+        14.983775,
+        15.133348
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 1734,
+      "actual": 1734,
+      "median_ms": 16.678551,
+      "repeats_ms": [
+        17.699828,
+        16.455756,
+        16.678551
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 15.919674,
+      "repeats_ms": [
+        15.919674,
+        15.922108,
+        15.759968
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 10.791319,
+      "repeats_ms": [
+        10.852276,
+        10.710486,
+        10.791319
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 10.685084,
+      "repeats_ms": [
+        10.685084,
+        10.643775,
+        10.716373
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 12.12898,
+      "repeats_ms": [
+        12.264479,
+        11.890438,
+        12.12898
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 69,
+      "actual": 69,
+      "median_ms": 31.086592,
+      "repeats_ms": [
+        31.477909,
+        31.075711,
+        31.086592
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 69,
+      "actual": 69,
+      "median_ms": 24.931526,
+      "repeats_ms": [
+        25.086957,
+        24.747276,
+        24.931526
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 69,
+      "actual": 69,
+      "median_ms": 24.758492,
+      "repeats_ms": [
+        24.758492,
+        24.591835,
+        24.833187
+      ]
+    },
+    {
+      "query_id": "independent-011",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 69,
+      "actual": 69,
+      "median_ms": 26.242933,
+      "repeats_ms": [
+        26.36237,
+        25.762129,
+        26.242933
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 0.358054,
+      "repeats_ms": [
+        0.529152,
+        0.358054,
+        0.349359
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 6.176431,
+      "repeats_ms": [
+        10.401172,
+        6.176431,
+        6.151753
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 10.718382,
+      "repeats_ms": [
+        11.296462,
+        10.718382,
+        10.705932
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 0.388376,
+      "repeats_ms": [
+        0.393562,
+        0.388218,
+        0.388376
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.299039,
+      "repeats_ms": [
+        0.326458,
+        0.284732,
+        0.299039
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 6.100309,
+      "repeats_ms": [
+        6.111638,
+        6.100309,
+        6.090411
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 10.633741,
+      "repeats_ms": [
+        10.633741,
+        10.613311,
+        10.636899
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.325918,
+      "repeats_ms": [
+        0.326595,
+        0.325918,
+        0.325354
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.519763,
+      "repeats_ms": [
+        0.579594,
+        0.516035,
+        0.519763
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 6.345363,
+      "repeats_ms": [
+        6.345363,
+        6.332287,
+        6.356716
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 10.875716,
+      "repeats_ms": [
+        10.875716,
+        10.921545,
+        10.860688
+      ]
+    },
+    {
+      "query_id": "independent-012",
+      "kind": "aoi",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 1,
+      "actual": 1,
+      "median_ms": 0.566964,
+      "repeats_ms": [
+        0.552653,
+        0.566964,
+        0.568169
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 4.51013,
+      "repeats_ms": [
+        4.985549,
+        4.51013,
+        4.509764
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 4.624204,
+      "repeats_ms": [
+        4.624204,
+        4.588229,
+        4.640691
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 7.298526,
+      "repeats_ms": [
+        7.36764,
+        7.298526,
+        7.282124
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 312,
+      "actual": 312,
+      "median_ms": 4.528686,
+      "repeats_ms": [
+        4.528686,
+        4.532514,
+        4.4969
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.116299,
+      "repeats_ms": [
+        4.152928,
+        4.116299,
+        4.089433
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.62435,
+      "repeats_ms": [
+        4.625875,
+        4.622759,
+        4.62435
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 7.066811,
+      "repeats_ms": [
+        6.941617,
+        7.087721,
+        7.066811
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 4.242319,
+      "repeats_ms": [
+        4.217048,
+        4.288161,
+        4.242319
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 10.114516,
+      "repeats_ms": [
+        10.432104,
+        10.095642,
+        10.114516
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 10.642657,
+      "repeats_ms": [
+        10.597145,
+        10.642657,
+        10.654228
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 13.096221,
+      "repeats_ms": [
+        13.197914,
+        13.091171,
+        13.096221
+      ]
+    },
+    {
+      "query_id": "independent-013",
+      "kind": "mixed",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 3,
+      "actual": 3,
+      "median_ms": 10.217977,
+      "repeats_ms": [
+        10.283263,
+        10.214243,
+        10.217977
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.321378,
+      "repeats_ms": [
+        3.612867,
+        3.321378,
+        3.270795
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.074701,
+      "repeats_ms": [
+        6.164379,
+        6.074701,
+        6.073257
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.182273,
+      "repeats_ms": [
+        3.201457,
+        3.182273,
+        3.126009
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.181742,
+      "repeats_ms": [
+        3.366388,
+        3.181742,
+        3.150958
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.884475,
+      "repeats_ms": [
+        3.934606,
+        3.884475,
+        3.854202
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 6.587554,
+      "repeats_ms": [
+        6.591378,
+        6.569524,
+        6.587554
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.754273,
+      "repeats_ms": [
+        3.763973,
+        3.754273,
+        3.72093
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 16,
+      "actual": 16,
+      "median_ms": 3.628776,
+      "repeats_ms": [
+        3.628776,
+        3.6326,
+        3.610797
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 8.972479,
+      "repeats_ms": [
+        9.063995,
+        8.972479,
+        8.940474
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 11.735503,
+      "repeats_ms": [
+        11.735503,
+        11.739358,
+        11.73204
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 8.841062,
+      "repeats_ms": [
+        8.881851,
+        8.841062,
+        8.834963
+      ]
+    },
+    {
+      "query_id": "independent-014",
+      "kind": "continuous",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 4,
+      "actual": 4,
+      "median_ms": 8.69999,
+      "repeats_ms": [
+        8.694299,
+        8.767692,
+        8.69999
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "assets",
+      "correct": true,
+      "expected": 8240,
+      "actual": 8240,
+      "median_ms": 43.931325,
+      "repeats_ms": [
+        45.286083,
+        43.931325,
+        43.913543
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "assets",
+      "correct": true,
+      "expected": 8240,
+      "actual": 8240,
+      "median_ms": 42.011717,
+      "repeats_ms": [
+        42.171288,
+        41.077253,
+        42.011717
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "assets",
+      "correct": true,
+      "expected": 8240,
+      "actual": 8240,
+      "median_ms": 36.09265,
+      "repeats_ms": [
+        36.934585,
+        35.349757,
+        36.09265
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "assets",
+      "correct": true,
+      "expected": 8240,
+      "actual": 8240,
+      "median_ms": 37.25035,
+      "repeats_ms": [
+        38.1046,
+        36.979495,
+        37.25035
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 16.182912,
+      "repeats_ms": [
+        16.573621,
+        16.182912,
+        16.108959
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 11.176376,
+      "repeats_ms": [
+        11.259356,
+        11.164174,
+        11.176376
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 11.046259,
+      "repeats_ms": [
+        11.073249,
+        10.967904,
+        11.046259
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "pairs",
+      "correct": true,
+      "expected": 48,
+      "actual": 48,
+      "median_ms": 12.376745,
+      "repeats_ms": [
+        12.665813,
+        12.195605,
+        12.376745
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "layout_ranges",
+      "output": "plan",
+      "correct": true,
+      "expected": 81,
+      "actual": 81,
+      "median_ms": 58.550442,
+      "repeats_ms": [
+        58.783099,
+        58.550442,
+        58.481511
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I5",
+      "output": "plan",
+      "correct": true,
+      "expected": 81,
+      "actual": 81,
+      "median_ms": 50.667449,
+      "repeats_ms": [
+        50.91559,
+        49.912795,
+        50.667449
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "I7",
+      "output": "plan",
+      "correct": true,
+      "expected": 81,
+      "actual": 81,
+      "median_ms": 50.193994,
+      "repeats_ms": [
+        50.193994,
+        50.144222,
+        50.99723
+      ]
+    },
+    {
+      "query_id": "independent-015",
+      "kind": "scattered",
+      "source": "independent",
+      "method": "compact",
+      "output": "plan",
+      "correct": true,
+      "expected": 81,
+      "actual": 81,
+      "median_ms": 52.039125,
+      "repeats_ms": [
+        52.039125,
+        51.899273,
+        52.047357
+      ]
+    }
+  ]
+}

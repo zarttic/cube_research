@@ -1,0 +1,216 @@
+[
+  {
+    "asset": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+    "cell": "88311b102dfffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+          "cellId": "88311b102dfffff",
+          "period": "2019",
+          "state": "ok",
+          "mean": 0.7662558015768735,
+          "pixelCount": 605,
+          "validAreaM2": 492777.7651280509,
+          "totalAreaM2": 492777.76512804383,
+          "weightSum": 547.5308501422787,
+          "sumValueWeight": 419.54869046383874,
+          "classAreaM2": null,
+          "minValue": 0.4201907813549042,
+          "maxValue": 0.8608543872833252
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.13",
+    "client_ms": 555.060962215066,
+    "request_id": "req_e54892253e184da2",
+    "worker_rpc_ms": 352.844787761569
+  },
+  {
+    "asset": "LC08_L2SP_119030_20210826_02_T1_NDVI",
+    "cell": "883108aebbfffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119030_20210826_02_T1_NDVI",
+          "cellId": "883108aebbfffff",
+          "period": "2021",
+          "state": "ok",
+          "mean": 0.8205672703614573,
+          "pixelCount": 641,
+          "validAreaM2": 522428.5969587736,
+          "totalAreaM2": 522428.59695876617,
+          "weightSum": 580.4762188430818,
+          "sumValueWeight": 476.3197864058076,
+          "classAreaM2": null,
+          "minValue": 0.3351837992668152,
+          "maxValue": 0.8891099691390991
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.13",
+    "client_ms": 150.20782873034477,
+    "request_id": "req_6796d95d13f04368",
+    "worker_rpc_ms": 96.95394523441792
+  },
+  {
+    "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+    "cell": "8830201041fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+          "cellId": "8830201041fffff",
+          "period": "2020",
+          "state": "ok",
+          "mean": 0.7441679757030107,
+          "pixelCount": 599,
+          "validAreaM2": 485158.401824165,
+          "totalAreaM2": 485158.4018241562,
+          "weightSum": 539.0648909157389,
+          "sumValueWeight": 401.15482864532976,
+          "classAreaM2": null,
+          "minValue": 0.4808332026004791,
+          "maxValue": 0.9017696380615234
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 194.71899047493935,
+    "request_id": "req_43199e5e91be4839",
+    "worker_rpc_ms": 118.68031322956085
+  },
+  {
+    "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+    "cell": "8830208759fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+          "cellId": "8830208759fffff",
+          "period": "2020",
+          "state": "ok",
+          "mean": 0.7618919272908824,
+          "pixelCount": 603,
+          "validAreaM2": 488668.1222884649,
+          "totalAreaM2": 488668.12228845764,
+          "weightSum": 542.9645803205166,
+          "sumValueWeight": 413.6803305510835,
+          "classAreaM2": null,
+          "minValue": 0.5504776239395142,
+          "maxValue": 0.8898798227310181
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 215.8357035368681,
+    "request_id": "req_42fe1bd669494a01",
+    "worker_rpc_ms": 131.22396543622017
+  },
+  {
+    "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+    "cell": "883022b591fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LC08_L2SP_119031_20200722_02_T1_NDVI",
+          "cellId": "883022b591fffff",
+          "period": "2020",
+          "state": "empty",
+          "mean": null,
+          "pixelCount": 0,
+          "validAreaM2": 0.0,
+          "totalAreaM2": 475689.86209407524,
+          "weightSum": 0.0,
+          "sumValueWeight": 0.0,
+          "classAreaM2": null,
+          "minValue": null,
+          "maxValue": null
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 369.86019648611546,
+    "request_id": "req_c520aeaf10d44df5",
+    "worker_rpc_ms": 298.8380752503872
+  },
+  {
+    "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+    "cell": "8830201041fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+          "cellId": "8830201041fffff",
+          "period": "2021",
+          "state": "ok",
+          "mean": 0.8073442107820904,
+          "pixelCount": 497,
+          "validAreaM2": 400276.15689348354,
+          "totalAreaM2": 485158.4018241562,
+          "weightSum": 444.75128543720393,
+          "sumValueWeight": 359.06737553561965,
+          "classAreaM2": null,
+          "minValue": 0.437328577041626,
+          "maxValue": 0.9410467147827148
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 163.93007896840572,
+    "request_id": "req_69848df469d44664",
+    "worker_rpc_ms": 108.90893451869488
+  },
+  {
+    "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+    "cell": "8830208759fffff",
+    "stable": {
+      "facts": [
+        {
+          "sliceId": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+          "cellId": "8830208759fffff",
+          "period": "2021",
+          "state": "ok",
+          "mean": 0.9046455682932917,
+          "pixelCount": 603,
+          "validAreaM2": 488668.1222884649,
+          "totalAreaM2": 488668.12228845764,
+          "weightSum": 542.9645803205166,
+          "sumValueWeight": 491.19050132718235,
+          "classAreaM2": null,
+          "minValue": 0.6311818957328796,
+          "maxValue": 0.9450774192810059
+        }
+      ],
+      "missing": []
+    },
+    "host": "10.136.1.14",
+    "client_ms": 156.78833238780499,
+    "request_id": "req_bdc37fe9059f4d4a",
+    "worker_rpc_ms": 101.41311772167683
+  },
+  {
+    "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+    "cell": "883022b591fffff",
+    "stable": {
+      "facts": [],
+      "missing": [
+        {
+          "cellId": "883022b591fffff",
+          "sliceId": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+          "reason": "no_coverage"
+        }
+      ]
+    },
+    "host": "10.136.1.14",
+    "client_ms": 107.83549025654793,
+    "request_id": "req_5c11655ca48343eb",
+    "worker_rpc_ms": 52.51830443739891
+  }
+]

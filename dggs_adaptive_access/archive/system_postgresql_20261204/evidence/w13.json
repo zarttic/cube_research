@@ -1,0 +1,38 @@
+{
+  "database": "sandcube_w13",
+  "version": "16.10",
+  "tables": {
+    "meta": {
+      "rows": 1,
+      "sha256": "e766d3c4eba791f050a3aa8e4416592aeb55820b3737b33b14e34a2b797aa10f"
+    },
+    "products": {
+      "rows": 5,
+      "sha256": "2b08fc103af0b00287c0f2bc852312b7281d862cd84fab86c76ff123a8a276c8"
+    },
+    "layouts": {
+      "rows": 11,
+      "sha256": "fff660a02ee3b41b0570707598d2b67b5bb69bf8b132e7e30136415691235821"
+    },
+    "slices": {
+      "rows": 26,
+      "sha256": "3f820b6d64e857175a3037d9dc63f8c1d825e5d80609135e7bb7779069383592"
+    },
+    "scopes": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "windows": {
+      "rows": 141,
+      "sha256": "5ec51e2568ec12db7ee70bfb1dcd4f075645899bb9b62a89fe9a001573f8abe0"
+    },
+    "runs": {
+      "rows": 83,
+      "sha256": "bc0cdf4b7333a2cb6a1dd4af2b924cc5bca52ec819b4cf0f5e6bd9292a6af248"
+    },
+    "facts": {
+      "rows": 336,
+      "sha256": "80dbfc406fe50b55a82cbdb0a70f7e78359001b630032645d3c9b20f5517ae7c"
+    }
+  }
+}

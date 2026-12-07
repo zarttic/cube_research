@@ -1,0 +1,1240 @@
+{
+  "experiment": "E32",
+  "observed_at": "2026-12-07T12:47:17.562776+00:00",
+  "manifest": "/home/liyajun/projects/cube_research/dggs_adaptive_access/manifests/v15/exactextract_matched_e32_20261207T124640Z.json",
+  "manifest_sha256": "3e640db8ca0e1ef451a04f9444981d1aefb508008fe9e357a0516f94f345f724",
+  "source": "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_exactextract_matched.py",
+  "source_sha256": "3fed0e1b9ee9b7d9059790873c43bf65a2ca4ebfd6cd61269c81af40fb08ed4a",
+  "prescan": {
+    "performed_at": "2026-12-07T12:46:40.477500+00:00",
+    "method": "Read-only SSH prescan before freezing: open COG, project the frozen H3 cell to the native CRS, derive the native rectangle from projected bounds with pad=2, build_weights, read band and GDAL mask, and classify solely by finite valid touched pixels. No timing values were used for selection.",
+    "scope": "All 96 unique H3 cells in the E27 manifest were checked on the E27 assets and on the additional existing .13 2020 asset; observed raw files are archived with the run.",
+    "candidate_cells": 96,
+    "observed_nonempty": {
+      "w13_2018": 0,
+      "w13_2019": 8,
+      "w13_2021": 0,
+      "w13_2020": 48,
+      "w14_2020": 48,
+      "w14_le07": 25
+    },
+    "archived_raw": {
+      "w13_manifest_assets": "dggs_adaptive_access/results/v15/raw/exactextract_matched_e32_20261207T124640Z/prescan/w13_manifest_assets.jsonl",
+      "w14_manifest_assets": "dggs_adaptive_access/results/v15/raw/exactextract_matched_e32_20261207T124640Z/prescan/w14_manifest_assets.jsonl",
+      "w13_2020_asset": "dggs_adaptive_access/results/v15/raw/exactextract_matched_e32_20261207T124640Z/prescan/w13_2020_asset.jsonl"
+    }
+  },
+  "versions": {
+    "python": "3.12.14",
+    "exactextract": "0.3.0",
+    "exactextract_wheel": "exactextract-0.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "exactextract_wheel_sha256": "7edb8c3654fabe25a5bebde0769e80a0bdba604e93e3a7ba9ea8054ff0571cef",
+    "rasterio": "1.5.2",
+    "gdal": "3.12.2",
+    "numpy": "2.5.5",
+    "shapely": "2.2.0",
+    "h3": "4.5.1",
+    "sandcube": "0.1.0",
+    "sandcube_geo_sha256": "6b89c4c78cb7ab06c16a82391aff8c361febb5500557b5a1b943db1fd796430b",
+    "exactextract_site": "/tmp/e27_exactextract/site"
+  },
+  "thresholds": {
+    "count": "integer valid touched-pixel counts must be exactly equal",
+    "coverage_sum_rel": 1e-06,
+    "coverage_sum_abs": 1e-06,
+    "weighted_sum_rel": 1e-06,
+    "weighted_sum_abs": 1e-06,
+    "mean_rel": 1e-06,
+    "mean_abs": 1e-06,
+    "coverage_pixel_abs": 1e-06,
+    "coverage_positive_threshold": 1e-12,
+    "oracle_tolerance_rel": 1e-06,
+    "oracle_tolerance_abs": 1e-06,
+    "note": "Matches E27's script convention (rel=1e-6, abs=1e-6 and exact count); mean is also checked at abs=1e-6 here, stricter than E27's abs=1e-9 mean-only setting."
+  },
+  "timing_protocol": {
+    "rounds": 8,
+    "strategy": "feature-sequential",
+    "order": "4 rounds project-first and 4 rounds exactextract-first, alternating per cell",
+    "oracle_limit": 1,
+    "start_state": "Both arms begin with the identical already-projected H3 geometry and the same already-open COG handle. Projection is outside both timers.",
+    "project_timer": "native rectangle from projected geometry bounds (pad=2 pixels, clipped) + build_weights + ds.read band + ds.read_masks + SparseWeights.accumulate + four-field output",
+    "exact_timer": "JSONFeatureSource construction from the same projected geometry + public exact_extract(count,sum,mean,coverage) + finite coverage threshold for integer touched + four-field output",
+    "conservative_rectangle": "Derived in native CRS from the projected polygon bounds with 2-pixel pad; conservative_window(lonlat) is NOT called in either timed arm. No densification or reprojection is inside either timed path.",
+    "warm": "After opening the COG, read the union of the group's native windows once (band and GDAL mask), then one untimed call per arm per cell with alternating first arm. Warm outputs are discarded; no per-polygon coverage is cached. Both timed arms therefore start from the same block-cache and file-cache state; caches are never flushed between arms.",
+    "correctness": "All numerical comparisons and the independent per-pixel oracle run after both timers stop; none is included in a timing.",
+    "output_fields": [
+      "integer valid touched pixels",
+      "sum of coverage fractions",
+      "coverage-weighted value sum",
+      "coverage-weighted mean"
+    ],
+    "count_semantics": "Project count is SparseWeights.accumulate valid_pixel_count; library count is the number of finite coverage entries > 1e-12. exactextract's own 'count' operation is the coverage-fraction sum and is reported as coverage_sum."
+  },
+  "exclusions": {
+    "performance_only": "zero and coverage-out cells are untimed and reported in a separate correctness-only cohort",
+    "not_timed": [
+      "w13_2018 candidate cells",
+      "w14 LE07 outside cells"
+    ],
+    "not_claimed": "no general sensor-wide, API-wide, or deployment performance claim"
+  },
+  "workers": [
+    {
+      "node": "w13",
+      "host": "10.136.1.13",
+      "python": "/home/liyajun/projects/cube_research/dggs_adaptive_access/.venv/bin/python",
+      "returncode": 0,
+      "expected_pairs": 80,
+      "pairs": 80,
+      "matched": 80,
+      "mismatched": 0,
+      "oracle": 3,
+      "oracle_matched": 3,
+      "correctness": 2,
+      "correctness_matched": 2,
+      "errors": 0,
+      "error_rows": [],
+      "meta": {
+        "type": "meta",
+        "host": "slave01",
+        "pid": 3283343,
+        "source_sha256": "3fed0e1b9ee9b7d9059790873c43bf65a2ca4ebfd6cd61269c81af40fb08ed4a",
+        "strategy": "feature-sequential",
+        "rounds": 8,
+        "versions": {
+          "python": "3.12.14",
+          "exactextract": "0.3.0",
+          "rasterio": "1.5.2",
+          "gdal": "3.12.2",
+          "numpy": "2.5.5",
+          "shapely": "2.2.0",
+          "h3": "4.5.1",
+          "sandcube": "0.1.0",
+          "sandcube_geo_sha256": "6b89c4c78cb7ab06c16a82391aff8c361febb5500557b5a1b943db1fd796430b"
+        },
+        "version_mismatch": {}
+      },
+      "assets": [
+        {
+          "type": "asset",
+          "group": "w13_sparse_disjoint",
+          "id": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "sha256": "02d42940937059d4343b3983f03ebf39e034dd84a311b84334698f8323db09c3",
+          "bytes": 136450877,
+          "crs": "EPSG:32651",
+          "transform": [
+            30.0,
+            0.0,
+            414585.0,
+            0.0,
+            -30.0,
+            4740615.0
+          ],
+          "shape": [
+            7871,
+            7741
+          ],
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        {
+          "type": "asset",
+          "group": "w13_overlap_nested",
+          "id": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "sha256": "02d42940937059d4343b3983f03ebf39e034dd84a311b84334698f8323db09c3",
+          "bytes": 136450877,
+          "crs": "EPSG:32651",
+          "transform": [
+            30.0,
+            0.0,
+            414585.0,
+            0.0,
+            -30.0,
+            4740615.0
+          ],
+          "shape": [
+            7871,
+            7741
+          ],
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        {
+          "type": "asset",
+          "group": "w13_high_mask",
+          "id": "LC08_L2SP_119031_20190805_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/cube_research/dggs_adaptive_access/data/real_v14/D2/cog/LC08_L2SP_119031_20190805_02_T1_NDVI.tif",
+          "sha256": "b5bee0f345fc6e15e01200069f2f448150816e12f9bb262b3a23a4df80d51985",
+          "bytes": 9125937,
+          "crs": "EPSG:32651",
+          "transform": [
+            30.0,
+            0.0,
+            414885.0,
+            0.0,
+            -30.0,
+            4740615.0
+          ],
+          "shape": [
+            7861,
+            7741
+          ],
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        }
+      ],
+      "warm": [
+        {
+          "type": "warm",
+          "group": "w13_sparse_disjoint",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "window": [
+            5664,
+            3331,
+            5807,
+            5439
+          ],
+          "protocol": "union of native windows, one read of band and GDAL mask after opening the COG; outside all timers"
+        },
+        {
+          "type": "warm",
+          "group": "w13_overlap_nested",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "window": [
+            5858,
+            1997,
+            5926,
+            2085
+          ],
+          "protocol": "union of native windows, one read of band and GDAL mask after opening the COG; outside all timers"
+        },
+        {
+          "type": "warm",
+          "group": "w13_high_mask",
+          "asset": "LC08_L2SP_119031_20190805_02_T1_NDVI.tif",
+          "window": [
+            5270,
+            2677,
+            5341,
+            2765
+          ],
+          "protocol": "union of native windows, one read of band and GDAL mask after opening the COG; outside all timers"
+        }
+      ],
+      "groups": [
+        {
+          "group": "w13_sparse_disjoint",
+          "trait": "sparse_disjoint",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "cells": 3,
+          "rounds": 8,
+          "pairs": 24,
+          "matched": 24,
+          "cell_summaries": [
+            {
+              "cell": "883020b191fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.651893480215222,
+              "project_ms_range": [
+                7.5132090132683516,
+                8.282708004117012
+              ],
+              "exact_ms_median": 1.3587430003099144,
+              "exact_ms_range": [
+                1.196261029690504,
+                1.5089180087670684
+              ],
+              "paired_ratio_median": 5.689568824755374,
+              "paired_ratio_range": [
+                5.038923286301968,
+                6.923829999093015
+              ]
+            },
+            {
+              "cell": "8830252911fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 8.182475925423205,
+              "project_ms_range": [
+                7.669772952795029,
+                8.557324996218085
+              ],
+              "exact_ms_median": 1.4344204682856798,
+              "exact_ms_range": [
+                1.3332749949768186,
+                1.6478609759360552
+              ],
+              "paired_ratio_median": 5.489285999773579,
+              "paired_ratio_range": [
+                5.139710095724341,
+                6.407272317684537
+              ]
+            },
+            {
+              "cell": "8830256021fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.809211499989033,
+              "project_ms_range": [
+                7.532328017987311,
+                8.368614013306797
+              ],
+              "exact_ms_median": 1.3814879930578172,
+              "exact_ms_range": [
+                1.2227200204506516,
+                1.528506982140243
+              ],
+              "paired_ratio_median": 5.798949526548762,
+              "paired_ratio_range": [
+                5.029217070126351,
+                6.342407778286094
+              ]
+            }
+          ],
+          "group_round_project_ms_median": 23.547335469629616,
+          "group_round_project_ms_range": [
+            23.38527189567685,
+            24.545573978684843
+          ],
+          "group_round_exact_ms_median": 4.172151500824839,
+          "group_round_exact_ms_range": [
+            3.8110929308459163,
+            4.63916698936373
+          ],
+          "paired_ratio_median": 5.672476087954994,
+          "paired_ratio_range": [
+            5.09825046354375,
+            6.381805766526169
+          ],
+          "paired_rounds": 8,
+          "per_cell_paired_ratio_median": 5.6124966905119305,
+          "oracle_cells": 1,
+          "oracle_matched": 1
+        },
+        {
+          "group": "w13_overlap_nested",
+          "trait": "overlap_nested",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "cells": 3,
+          "rounds": 8,
+          "pairs": 24,
+          "matched": 24,
+          "cell_summaries": [
+            {
+              "cell": "873020104ffffff",
+              "matched_rounds": 8,
+              "project_ms_median": 16.874197055585682,
+              "project_ms_range": [
+                16.691919998265803,
+                23.266388103365898
+              ],
+              "exact_ms_median": 1.765027001965791,
+              "exact_ms_range": [
+                1.629992970265448,
+                1.9187598954886198
+              ],
+              "paired_ratio_median": 10.087974613946013,
+              "paired_ratio_range": [
+                8.745766447830247,
+                12.484626780678036
+              ]
+            },
+            {
+              "cell": "8830201041fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.540017948485911,
+              "project_ms_range": [
+                7.365445024333894,
+                8.984899031929672
+              ],
+              "exact_ms_median": 1.3740534777753055,
+              "exact_ms_range": [
+                1.1900210520252585,
+                1.516986987553537
+              ],
+              "paired_ratio_median": 5.4959432044373555,
+              "paired_ratio_range": [
+                4.855311933962094,
+                7.460681915595168
+              ]
+            },
+            {
+              "cell": "8830201043fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 8.548896526917815,
+              "project_ms_range": [
+                8.27048800420016,
+                10.883840033784509
+              ],
+              "exact_ms_median": 1.6127984854392707,
+              "exact_ms_range": [
+                1.2772970367223024,
+                1.7970759654417634
+              ],
+              "paired_ratio_median": 5.698818513202362,
+              "paired_ratio_range": [
+                4.808298254635243,
+                6.512944706558518
+              ]
+            }
+          ],
+          "group_round_project_ms_median": 32.985911006107926,
+          "group_round_project_ms_range": [
+            32.48952608555555,
+            39.33442407287657
+          ],
+          "group_round_exact_ms_median": 4.749418993014842,
+          "group_round_exact_ms_range": [
+            4.149709129706025,
+            5.147058051079512
+          ],
+          "paired_ratio_median": 7.553142645052391,
+          "paired_ratio_range": [
+            6.4456292748278035,
+            8.057446653656985
+          ],
+          "paired_rounds": 8,
+          "per_cell_paired_ratio_median": 6.19053664916902,
+          "oracle_cells": 1,
+          "oracle_matched": 1
+        },
+        {
+          "group": "w13_high_mask",
+          "trait": "high_mask",
+          "asset": "LC08_L2SP_119031_20190805_02_T1_NDVI.tif",
+          "cells": 4,
+          "rounds": 8,
+          "pairs": 32,
+          "matched": 32,
+          "cell_summaries": [
+            {
+              "cell": "873020875ffffff",
+              "matched_rounds": 8,
+              "project_ms_median": 18.067913013510406,
+              "project_ms_range": [
+                16.954258899204433,
+                25.856080930680037
+              ],
+              "exact_ms_median": 1.841653953306377,
+              "exact_ms_range": [
+                1.6387529904022813,
+                2.09502293728292
+              ],
+              "paired_ratio_median": 9.89508744236163,
+              "paired_ratio_range": [
+                8.584816274183698,
+                15.77790007530841
+              ]
+            },
+            {
+              "cell": "8830208751fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.677697984036058,
+              "project_ms_range": [
+                7.443862035870552,
+                9.95888898614794
+              ],
+              "exact_ms_median": 1.4775789459235966,
+              "exact_ms_range": [
+                1.2671470176428556,
+                2.467688056640327
+              ],
+              "paired_ratio_median": 5.201901912570959,
+              "paired_ratio_range": [
+                4.035716329440208,
+                6.006986497573202
+              ]
+            },
+            {
+              "cell": "8830208753fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.64716393314302,
+              "project_ms_range": [
+                7.409233949147165,
+                9.10723302513361
+              ],
+              "exact_ms_median": 1.3936719624325633,
+              "exact_ms_range": [
+                1.1996700195595622,
+                1.5437660040333867
+              ],
+              "paired_ratio_median": 5.72288261833342,
+              "paired_ratio_range": [
+                4.864424778463455,
+                6.677870867268772
+              ]
+            },
+            {
+              "cell": "8830208757fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 8.188622479792684,
+              "project_ms_range": [
+                7.445732015185058,
+                9.761946042999625
+              ],
+              "exact_ms_median": 1.4821090153418481,
+              "exact_ms_range": [
+                1.241008983924985,
+                2.1461620926856995
+              ],
+              "paired_ratio_median": 5.357147936941582,
+              "paired_ratio_range": [
+                4.548559531579258,
+                6.302778776341462
+              ]
+            }
+          ],
+          "group_round_project_ms_median": 42.24669298855588,
+          "group_round_project_ms_range": [
+            41.16961790714413,
+            50.77055096626282
+          ],
+          "group_round_exact_ms_median": 6.376396922860295,
+          "group_round_exact_ms_range": [
+            5.634065950289369,
+            7.487100083380938
+          ],
+          "paired_ratio_median": 6.6952822153111775,
+          "paired_ratio_range": [
+            5.75499719344401,
+            9.01135191072004
+          ],
+          "paired_rounds": 8,
+          "per_cell_paired_ratio_median": 5.91302694290085,
+          "oracle_cells": 1,
+          "oracle_matched": 1
+        }
+      ],
+      "correctness_cohorts": [
+        {
+          "cohort": "w13_zero_2018",
+          "class": "zero",
+          "cells": 2,
+          "matched": 2,
+          "rows": [
+            {
+              "type": "correctness",
+              "cohort": "w13_zero_2018",
+              "class": "zero",
+              "asset": "LC08_L2SP_119031_20180818_02_T2_NDVI.tif",
+              "cell": "8830201041fffff",
+              "project": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "exactextract": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "project_ms": 12.527113081887364,
+              "exact_ms": 1.9322200678288937,
+              "compare": {
+                "count_equal": true,
+                "coverage_sum_equal": true,
+                "weighted_sum_equal": true,
+                "mean_equal": true,
+                "matched": true,
+                "count_delta": 0,
+                "coverage_sum_delta": 0.0,
+                "weighted_sum_delta": 0.0
+              },
+              "expected_zero": true,
+              "matched": true,
+              "timed": false
+            },
+            {
+              "type": "correctness",
+              "cohort": "w13_zero_2018",
+              "class": "zero",
+              "asset": "LC08_L2SP_119031_20180818_02_T2_NDVI.tif",
+              "cell": "8830252911fffff",
+              "project": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "exactextract": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "project_ms": 9.8580940393731,
+              "exact_ms": 1.7015889752656221,
+              "compare": {
+                "count_equal": true,
+                "coverage_sum_equal": true,
+                "weighted_sum_equal": true,
+                "mean_equal": true,
+                "matched": true,
+                "count_delta": 0,
+                "coverage_sum_delta": 0.0,
+                "weighted_sum_delta": 0.0
+              },
+              "expected_zero": true,
+              "matched": true,
+              "timed": false
+            }
+          ]
+        }
+      ],
+      "done": {
+        "type": "done",
+        "pairs": 80,
+        "oracle": 3,
+        "correctness": 2,
+        "errors": 0
+      },
+      "complete": true,
+      "timing_comparable": true,
+      "observed_order_counts": {
+        "('project', 'exactextract')": 40,
+        "('exactextract', 'project')": 40
+      },
+      "observed_rounds_per_cell": 1,
+      "observed_cells_per_group": {
+        "w13_sparse_disjoint": 3,
+        "w13_overlap_nested": 3,
+        "w13_high_mask": 4
+      }
+    },
+    {
+      "node": "w14",
+      "host": "10.136.1.14",
+      "python": "/home/liyajun/projects/sandcube_worker/.venv/bin/python",
+      "returncode": 0,
+      "expected_pairs": 80,
+      "pairs": 80,
+      "matched": 80,
+      "mismatched": 0,
+      "oracle": 3,
+      "oracle_matched": 3,
+      "correctness": 4,
+      "correctness_matched": 4,
+      "errors": 0,
+      "error_rows": [],
+      "meta": {
+        "type": "meta",
+        "host": "slave02",
+        "pid": 1424530,
+        "source_sha256": "3fed0e1b9ee9b7d9059790873c43bf65a2ca4ebfd6cd61269c81af40fb08ed4a",
+        "strategy": "feature-sequential",
+        "rounds": 8,
+        "versions": {
+          "python": "3.12.14",
+          "exactextract": "0.3.0",
+          "rasterio": "1.5.2",
+          "gdal": "3.12.2",
+          "numpy": "2.5.5",
+          "shapely": "2.2.0",
+          "h3": "4.5.1",
+          "sandcube": "0.1.0",
+          "sandcube_geo_sha256": "6b89c4c78cb7ab06c16a82391aff8c361febb5500557b5a1b943db1fd796430b"
+        },
+        "version_mismatch": {}
+      },
+      "assets": [
+        {
+          "type": "asset",
+          "group": "w14_sparse_disjoint",
+          "id": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "sha256": "02d42940937059d4343b3983f03ebf39e034dd84a311b84334698f8323db09c3",
+          "bytes": 136450877,
+          "crs": "EPSG:32651",
+          "transform": [
+            30.0,
+            0.0,
+            414585.0,
+            0.0,
+            -30.0,
+            4740615.0
+          ],
+          "shape": [
+            7871,
+            7741
+          ],
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        {
+          "type": "asset",
+          "group": "w14_overlap_nested",
+          "id": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "sha256": "02d42940937059d4343b3983f03ebf39e034dd84a311b84334698f8323db09c3",
+          "bytes": 136450877,
+          "crs": "EPSG:32651",
+          "transform": [
+            30.0,
+            0.0,
+            414585.0,
+            0.0,
+            -30.0,
+            4740615.0
+          ],
+          "shape": [
+            7871,
+            7741
+          ],
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        {
+          "type": "asset",
+          "group": "w14_high_mask",
+          "id": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+          "path": "/home/liyajun/projects/sandcube_worker/data/landsat/LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+          "sha256": "9920e299b7116d688bad8af1b4a0781d52324fc1f551fa06f3c3f81b237e3a65",
+          "bytes": 57700068,
+          "crs": "EPSG:32651",
+          "transform": [
+            30.0,
+            0.0,
+            392085.0,
+            0.0,
+            -30.0,
+            4734015.0
+          ],
+          "shape": [
+            7191,
+            8231
+          ],
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        }
+      ],
+      "warm": [
+        {
+          "type": "warm",
+          "group": "w14_sparse_disjoint",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "window": [
+            5267,
+            2717,
+            5744,
+            4623
+          ],
+          "protocol": "union of native windows, one read of band and GDAL mask after opening the COG; outside all timers"
+        },
+        {
+          "type": "warm",
+          "group": "w14_overlap_nested",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "window": [
+            5858,
+            1997,
+            5926,
+            2085
+          ],
+          "protocol": "union of native windows, one read of band and GDAL mask after opening the COG; outside all timers"
+        },
+        {
+          "type": "warm",
+          "group": "w14_high_mask",
+          "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+          "window": [
+            5538,
+            4056,
+            5610,
+            4143
+          ],
+          "protocol": "union of native windows, one read of band and GDAL mask after opening the COG; outside all timers"
+        }
+      ],
+      "groups": [
+        {
+          "group": "w14_sparse_disjoint",
+          "trait": "sparse_disjoint",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "cells": 3,
+          "rounds": 8,
+          "pairs": 24,
+          "matched": 24,
+          "cell_summaries": [
+            {
+              "cell": "8830208759fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.667532656341791,
+              "project_ms_range": [
+                7.583454251289368,
+                7.830269634723663
+              ],
+              "exact_ms_median": 1.3950718566775322,
+              "exact_ms_range": [
+                1.2230398133397102,
+                1.5061954036355019
+              ],
+              "paired_ratio_median": 5.458705676549339,
+              "paired_ratio_range": [
+                5.198707694781004,
+                6.321847141663792
+              ]
+            },
+            {
+              "cell": "8830256021fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.65073299407959,
+              "project_ms_range": [
+                7.576862350106239,
+                7.88118876516819
+              ],
+              "exact_ms_median": 1.3863774947822094,
+              "exact_ms_range": [
+                1.295529305934906,
+                1.502765342593193
+              ],
+              "paired_ratio_median": 5.4996380364322235,
+              "paired_ratio_range": [
+                5.146793283514565,
+                5.898663900438801
+              ]
+            },
+            {
+              "cell": "8830257101fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.90796335786581,
+              "project_ms_range": [
+                7.739020511507988,
+                8.986590430140495
+              ],
+              "exact_ms_median": 1.357472501695156,
+              "exact_ms_range": [
+                1.25172920525074,
+                1.5354938805103302
+              ],
+              "paired_ratio_median": 6.196057541908784,
+              "paired_ratio_range": [
+                5.066038342378712,
+                6.352982306443393
+              ]
+            }
+          ],
+          "group_round_project_ms_median": 23.265067487955093,
+          "group_round_project_ms_range": [
+            22.961309179663658,
+            24.218947626650333
+          ],
+          "group_round_exact_ms_median": 4.170085769146681,
+          "group_round_exact_ms_range": [
+            3.791017457842827,
+            4.46629524230957
+          ],
+          "paired_ratio_median": 5.7224175223408,
+          "paired_ratio_range": [
+            5.1821376381252335,
+            6.129882910862203
+          ],
+          "paired_rounds": 8,
+          "per_cell_paired_ratio_median": 5.5953400925599635,
+          "oracle_cells": 1,
+          "oracle_matched": 1
+        },
+        {
+          "group": "w14_overlap_nested",
+          "trait": "overlap_nested",
+          "asset": "LC08_L2SP_119031_20200722_02_T1_NDVI.tif",
+          "cells": 3,
+          "rounds": 8,
+          "pairs": 24,
+          "matched": 24,
+          "cell_summaries": [
+            {
+              "cell": "873020104ffffff",
+              "matched_rounds": 8,
+              "project_ms_median": 16.93894388154149,
+              "project_ms_range": [
+                16.7866013944149,
+                17.244813963770866
+              ],
+              "exact_ms_median": 1.7366656102240086,
+              "exact_ms_range": [
+                1.5736138448119164,
+                1.8790289759635925
+              ],
+              "paired_ratio_median": 9.817522037776166,
+              "paired_ratio_range": [
+                8.938069738579456,
+                10.841939330810137
+              ]
+            },
+            {
+              "cell": "8830201041fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.681042421609163,
+              "project_ms_range": [
+                7.511834613978863,
+                9.176847524940968
+              ],
+              "exact_ms_median": 1.3987715356051922,
+              "exact_ms_range": [
+                1.1590607464313507,
+                1.4636963605880737
+              ],
+              "paired_ratio_median": 5.4800210580178526,
+              "paired_ratio_range": [
+                5.20725017052338,
+                6.8221701008893305
+              ]
+            },
+            {
+              "cell": "8830201043fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.785181049257517,
+              "project_ms_range": [
+                7.687313482165337,
+                7.9295579344034195
+              ],
+              "exact_ms_median": 1.320387702435255,
+              "exact_ms_range": [
+                1.2242691591382027,
+                1.4475956559181213
+              ],
+              "paired_ratio_median": 5.95517334811401,
+              "paired_ratio_range": [
+                5.320313263987894,
+                6.397784335159815
+              ]
+            }
+          ],
+          "group_round_project_ms_median": 32.56152616813779,
+          "group_round_project_ms_range": [
+            32.15801529586315,
+            34.14296265691519
+          ],
+          "group_round_exact_ms_median": 4.435385577380657,
+          "group_round_exact_ms_range": [
+            4.035673104226589,
+            4.764331504702568
+          ],
+          "paired_ratio_median": 7.360971985783017,
+          "paired_ratio_range": [
+            6.752862679356064,
+            8.073472903033297
+          ],
+          "paired_rounds": 8,
+          "per_cell_paired_ratio_median": 6.353805697439128,
+          "oracle_cells": 1,
+          "oracle_matched": 1
+        },
+        {
+          "group": "w14_high_mask",
+          "trait": "high_mask",
+          "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+          "cells": 4,
+          "rounds": 8,
+          "pairs": 32,
+          "matched": 32,
+          "cell_summaries": [
+            {
+              "cell": "873020b19ffffff",
+              "matched_rounds": 8,
+              "project_ms_median": 17.135071102529764,
+              "project_ms_range": [
+                16.723671928048134,
+                21.528903394937515
+              ],
+              "exact_ms_median": 1.6763629391789436,
+              "exact_ms_range": [
+                1.521204598248005,
+                2.4291789159178734
+              ],
+              "paired_ratio_median": 10.541158111459243,
+              "paired_ratio_range": [
+                8.862625660820354,
+                11.104831242762726
+              ]
+            },
+            {
+              "cell": "883020b191fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.687641773372889,
+              "project_ms_range": [
+                7.532214745879173,
+                8.279752917587757
+              ],
+              "exact_ms_median": 1.4469968155026436,
+              "exact_ms_range": [
+                1.2323101982474327,
+                1.6126437112689018
+              ],
+              "paired_ratio_median": 5.416075222458416,
+              "paired_ratio_range": [
+                4.949265411428348,
+                6.235826034645245
+              ]
+            },
+            {
+              "cell": "883020b193fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.712981663644314,
+              "project_ms_range": [
+                7.661983370780945,
+                8.66288598626852
+              ],
+              "exact_ms_median": 1.4033564366400242,
+              "exact_ms_range": [
+                1.1578314006328583,
+                1.4253752306103706
+              ],
+              "paired_ratio_median": 5.831499390569301,
+              "paired_ratio_range": [
+                5.385872069279663,
+                6.649175134114635
+              ]
+            },
+            {
+              "cell": "883020b197fffff",
+              "matched_rounds": 8,
+              "project_ms_median": 7.836786098778248,
+              "project_ms_range": [
+                7.552124559879303,
+                9.029201231896877
+              ],
+              "exact_ms_median": 1.33797200396657,
+              "exact_ms_range": [
+                1.1564111337065697,
+                1.4777164906263351
+              ],
+              "paired_ratio_median": 5.856466141483601,
+              "paired_ratio_range": [
+                5.1106721808851905,
+                7.807950795973542
+              ]
+            }
+          ],
+          "group_round_project_ms_median": 41.02839017286897,
+          "group_round_project_ms_range": [
+            40.0064280256629,
+            44.46184262633324
+          ],
+          "group_round_exact_ms_median": 5.802259314805269,
+          "group_round_exact_ms_range": [
+            5.28162345290184,
+            6.766928359866142
+          ],
+          "paired_ratio_median": 7.108037390591154,
+          "paired_ratio_range": [
+            6.382853596727373,
+            7.924025145033592
+          ],
+          "paired_rounds": 8,
+          "per_cell_paired_ratio_median": 6.147525378568009,
+          "oracle_cells": 1,
+          "oracle_matched": 1
+        }
+      ],
+      "correctness_cohorts": [
+        {
+          "cohort": "w14_coverage_out_le07",
+          "class": "coverage_out",
+          "cells": 2,
+          "matched": 2,
+          "rows": [
+            {
+              "type": "correctness",
+              "cohort": "w14_coverage_out_le07",
+              "class": "coverage_out",
+              "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+              "cell": "883022b591fffff",
+              "project": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "exactextract": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "project_ms": 0.03717932850122452,
+              "exact_ms": 1.6656136140227318,
+              "compare": {
+                "count_equal": true,
+                "coverage_sum_equal": true,
+                "weighted_sum_equal": true,
+                "mean_equal": true,
+                "matched": true,
+                "count_delta": 0,
+                "coverage_sum_delta": 0.0,
+                "weighted_sum_delta": 0.0
+              },
+              "expected_zero": true,
+              "matched": true,
+              "timed": false
+            },
+            {
+              "type": "correctness",
+              "cohort": "w14_coverage_out_le07",
+              "class": "coverage_out",
+              "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+              "cell": "873021423ffffff",
+              "project": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "exactextract": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "project_ms": 0.028250738978385925,
+              "exact_ms": 0.8008852601051331,
+              "compare": {
+                "count_equal": true,
+                "coverage_sum_equal": true,
+                "weighted_sum_equal": true,
+                "mean_equal": true,
+                "matched": true,
+                "count_delta": 0,
+                "coverage_sum_delta": 0.0,
+                "weighted_sum_delta": 0.0
+              },
+              "expected_zero": true,
+              "matched": true,
+              "timed": false
+            }
+          ]
+        },
+        {
+          "cohort": "w14_zero_le07",
+          "class": "zero",
+          "cells": 2,
+          "matched": 2,
+          "rows": [
+            {
+              "type": "correctness",
+              "cohort": "w14_zero_le07",
+              "class": "zero",
+              "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+              "cell": "8830207531fffff",
+              "project": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "exactextract": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "project_ms": 10.559485293924809,
+              "exact_ms": 2.058146521449089,
+              "compare": {
+                "count_equal": true,
+                "coverage_sum_equal": true,
+                "weighted_sum_equal": true,
+                "mean_equal": true,
+                "matched": true,
+                "count_delta": 0,
+                "coverage_sum_delta": 0.0,
+                "weighted_sum_delta": 0.0
+              },
+              "expected_zero": true,
+              "matched": true,
+              "timed": false
+            },
+            {
+              "type": "correctness",
+              "cohort": "w14_zero_le07",
+              "class": "zero",
+              "asset": "LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+              "cell": "883020b199fffff",
+              "project": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "exactextract": {
+                "touched": 0,
+                "coverage_sum": 0.0,
+                "weighted_sum": 0.0,
+                "mean": null
+              },
+              "project_ms": 12.999114580452442,
+              "exact_ms": 1.7488813027739525,
+              "compare": {
+                "count_equal": true,
+                "coverage_sum_equal": true,
+                "weighted_sum_equal": true,
+                "mean_equal": true,
+                "matched": true,
+                "count_delta": 0,
+                "coverage_sum_delta": 0.0,
+                "weighted_sum_delta": 0.0
+              },
+              "expected_zero": true,
+              "matched": true,
+              "timed": false
+            }
+          ]
+        }
+      ],
+      "done": {
+        "type": "done",
+        "pairs": 80,
+        "oracle": 3,
+        "correctness": 4,
+        "errors": 0
+      },
+      "complete": true,
+      "timing_comparable": true,
+      "observed_order_counts": {
+        "('project', 'exactextract')": 40,
+        "('exactextract', 'project')": 40
+      },
+      "observed_rounds_per_cell": 1,
+      "observed_cells_per_group": {
+        "w14_sparse_disjoint": 3,
+        "w14_overlap_nested": 3,
+        "w14_high_mask": 4
+      }
+    }
+  ],
+  "coordinator_ms": 3263.6852879077196,
+  "complete": true,
+  "matched": true,
+  "oracle_matched": true,
+  "correctness_matched": true,
+  "timing_comparable": true,
+  "replay": "/usr/bin/python3 /home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_exactextract_matched.py run --manifest /home/liyajun/projects/cube_research/dggs_adaptive_access/manifests/v15/exactextract_matched_e32_20261207T124640Z.json --out /home/liyajun/projects/cube_research/dggs_adaptive_access/results/v15/raw/exactextract_matched_e32_20261207T124640Z/measurements --exactextract-site /tmp/e27_exactextract/site",
+  "observed_order_note": "Each performance cell has 4 project-first and 4 exactextract-first timed rounds; observed counts are appended by the coordinator post-processing without altering timing values."
+}

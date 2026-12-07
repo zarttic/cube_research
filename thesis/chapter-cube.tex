@@ -1,0 +1,768 @@
+\chapter{基于离散全球格网的遥感时空数据立方体构建与访问优化}
+\label{chap:cube}
+
+\section{基于离散全球格网的数据立方体构建}
+\label{sec:cube-construction}
+
+遥感时空数据立方体面向同一区域内不同时间和观测变量的联合访问。观测数据通常以场景或产品文件保存，其投影、像元分辨率、覆盖范围和有效性掩膜随数据来源与处理过程变化。地球观测数据立方体为管理长期观测与按时空条件检索提供了基础\citep{lewis2017agdc}。本章研究如何利用离散全球格网系统（Discrete Global Grid System，DGGS）建立统一的空间维，在保留原生影像的条件下将多时相、多变量观测组织为可检索、可读取和可计算的逻辑立方体。
+
+将源数据预先重采样为 DGGS 像元，是另一种组织方式。Béjar 等先将影像对齐到 rHEALPix 格网，再用 Open Data Cube 按规则数组处理，转换后的像元与格网单元一一对应\citep{bejar2023dggs}。本章关注不同的输出语义：格网标识用于找到原生资产与窗口，不要求改写源影像或生成同一分辨率的像元阵列。
+
+构建这样的立方体需要协调两套空间划分。用户使用离散格网单元确定分析范围，影像按原生网格定位像元，并按物理分块存储。同一格网单元可能与多景影像相交，其边界在不同原生布局中对应不同的像元坐标。另一方面，严格对齐的影像可共享这组坐标与边界权重，像元值和有效性仍由具体影像决定。本章据此将格网单元、原生空间布局和资产分别登记，把格网与布局之间的映射作为连接逻辑立方体与原生影像的依据。
+
+图~\ref{fig:cube-overview}给出了构建与访问之间的关系。构建阶段将资产按严格空间布局归组，建立格网到布局、布局到时相与变量的关联。查询阶段将格网或感兴趣区（Area of Interest，AOI）、时相和变量转换为资产位置、波段及原生窗口，并生成可执行计划。本章将这一过程称为数据定位。计划交付后，工作节点从各自的本地影像读取并计算。对同一批原生像元，定位过程可单独测量，因此可以比较立方体组织、索引和计划表示各自改变了哪些工作。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small,
+      layer/.style={draw,thin,minimum height=12mm,text width=34mm,align=center},
+      edge/.style={-{Latex[length=2mm]},thin}]
+    \node[layer] (assets) at (0,0) {原生遥感影像\\像元、掩膜、分块};
+    \node[layer] (layout) at (4.6,0) {共享空间布局\\投影、仿射、尺寸};
+    \node[layer] (cube) at (9.2,0) {逻辑立方体\\DGGS、时相、变量};
+    \node[layer] (execute) at (0,-2.05) {原生像元读算\\逐窗或逐块、聚合};
+    \node[layer,fill=blue!6] (plan) at (4.6,-2.05) {数据定位结果\\资产、波段、窗口};
+    \node[layer] (query) at (9.2,-2.05) {切片查询\\空间、时间、变量};
+    \draw[edge] (assets) -- node[above,font=\footnotesize]{登记} (layout);
+    \draw[edge] (layout) -- node[above,font=\footnotesize]{索引} (cube);
+    \draw[edge] (cube) -- node[right,font=\footnotesize]{提供空间与观测关联} (query);
+    \draw[edge] (query) -- (plan);
+    \draw[edge] (plan) -- node[below,font=\footnotesize]{下发} (execute);
+    \draw[edge] (assets) -- node[right,font=\footnotesize]{提供源数据} (execute);
+  \end{tikzpicture}
+  \caption{DGGS 遥感时空数据立方体的构建、定位与本地读算}
+  \label{fig:cube-overview}
+\end{figure}
+
+\subsection{格网、时相与变量定义观测切片}
+
+定义遥感时空数据立方体为
+\begin{equation}
+  \mathcal{D}=(\mathcal{A},\mathcal{L},\mathcal{B},\mathcal{R},\mathcal{F}) ,
+  \label{eq:cube}
+\end{equation}
+其中，$\mathcal{A}$ 为资产版本集合，$\mathcal{L}$ 为空间布局集合，$\mathcal{B}$ 为物理分块描述集合，$\mathcal{R}$ 为空间选择集合，$\mathcal{F}$ 为已计算的分区统计集合，后文称为统计事实。资产版本 $a$ 记录逻辑资产标识、内容版本、时间 $t_a$、变量 $v_a$、波段及数据地址。时间可表示观测时相或产品对应的时间范围。$\ell(a)\in\mathcal{L}$ 和 $b(a)\in\mathcal{B}$ 分别指明资产的空间布局和物理分块。
+
+逻辑立方体的空间维用带层级的 DGGS 单元或查询区域表示。时间和变量构成另外两个维度。对离散格网单元 $g$、时相 $t$ 和变量 $v$，定义一个逻辑单元所关联的资产集合
+\begin{equation}
+ \mathcal{C}(g,t,v)=\{a\in\mathcal A\mid t_a=t,\ v_a=v,\
+     \operatorname{geom}(g)\cap\operatorname{extent}(\ell(a))\ne\varnothing\}.
+ \label{eq:cube-cell}
+\end{equation}
+以归一化植被指数（Normalized Difference Vegetation Index，NDVI）与地表反照率（Albedo）为例，查询固定 $g$ 和 $t$ 后可以选择一个或多个变量，式~\eqref{eq:cube-cell}按变量关联实际存在的观测。单元可能缺测，也可能关联多景重叠影像。立方体保留这些资产及其版本，查询按指定的统计规则或像元规则输出。若应用需要将重叠影像合成一个值，应定义相应合成规则，并将该规则纳入结果版本。
+
+在式~\eqref{eq:cube-cell}中，覆盖相交描述目录层面的观测候选。即使存在候选影像，区域内也可能没有有效像元。例如，场景外部、无数据区和按产品规则屏蔽的像元均可能使统计面积为零。目录层的缺测和读取后的无有效值由不同阶段产生。对包含时间范围的产品，区间筛选根据该产品约定解释时间端点，再恢复其对应的观测。式中以离散时相表示观测关系。
+
+空间布局描述像元坐标到地理坐标的映射。用下式确定第 $r$ 行、第 $c$ 列像元角点的位置。
+\begin{equation}
+  \begin{bmatrix}x\\y\end{bmatrix}
+  =
+  \begin{bmatrix}a_{11}&a_{12}\\ a_{21}&a_{22}\end{bmatrix}
+  \begin{bmatrix}c\\r\end{bmatrix}
+  +
+  \begin{bmatrix}o_x\\o_y\end{bmatrix}.
+  \label{eq:affine}
+\end{equation}
+系统用坐标参考系、完整仿射变换、行列数共同识别空间布局。相同大小和分辨率的影像可能具有不同原点。即使其外包矩形相近，也只有上述参数满足布局等价条件时，才能共享像元索引和窗口。构建阶段保留源元数据中的完整数值精度，并通过原生窗口对照检查已有目录标识之间的映射。
+
+物理分块描述波段组织、块形状和存放位置。两张空间布局相同的影像如果采用不同块形状，可以共享区域对应的像元坐标、读出窗口及覆盖权重，各自根据物理分块生成读取任务。资产版本进一步区分同一位置的像元值和有效性掩膜。相同空间布局的资产可以在不同日期有不同云掩膜，也可以存放不同变量。因此，同布局资产共用几何关系时，仍须按各自的有效性规则计算统计结果。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{逻辑数据立方体的主要记录及其依赖关系}
+  \label{tab:cube-entities}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.18\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}X@{}}
+    \toprule
+    记录 & 主标识 & 主要内容 \\
+    \midrule
+    空间布局 & 坐标参考系、仿射变换、行列数 & 影像覆盖范围及索引到地理坐标的映射 \\
+    物理分块 & 资产与后端的分块描述 & 波段组织、块形状和块地址解析信息 \\
+    影像资产 & 逻辑资产标识与内容版本 & 时相、变量、布局、存放位置及有效性定义 \\
+    空间映射 & 布局与区域几何版本 & 原生像元窗口与相交权重 \\
+    统计事实 & 资产版本、区域版本与统计规则 & 有效像元数、有效面积、加权和等状态 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+表~\ref{tab:cube-entities}给出了主要记录的依赖关系。统计规则包括波段选择、有效性判定和统计量定义。原型实验固定使用单波段和同一套统计规则，按资产标识、内容哈希、格网或区域版本及规则标识查找事实。若后续引入重投影、质量标记解释或新的统计量，应相应更新其规则版本。通过这组依赖，目录可以区分几何可重用范围与统计结果可重用范围。
+
+\subsection{格网编码固定，原生像元映射随布局变化}
+
+离散全球格网为不同时相与传感器提供可重复引用的空间标识。一个格网查询键可表示为 $g=(d,h,c,\eta)$。其中 $d$ 为格网方案，$h$ 为层级，$c$ 为该方案下的单元编码，$\eta$ 为边界生成与投影规则的版本。同一编码只能在相应格网方案和层级下解释。目录保留原始编码，把不同格网的单元几何统一传给查询规划器。任意 AOI 使用自身几何与版本标识，可经同一查询接口访问立方体。
+
+DGGS 的层级关系用于导航和候选检索。索引可在设定层级准备覆盖信息，再为混合层级请求查找候选范围。H3 的索引层级与实际几何包含关系存在差异，S2 在球面上细分四边形单元，rHEALPix 按自身投影构建多级格网\citep{h3indexing,s2cells,gibb2016rhealpix}。基于层级生成候选时，索引覆盖须包含所有可能相交的布局。若编码层级关系不足以保证该条件，可按请求单元的实际边界生成保守覆盖。最终用单元边界核查布局相交关系，并按该边界计算像元权重。由此，同一个层级字段可支撑各格网的导航方式，而空间裁切仍遵循各自的几何定义。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small, axis/.style={-{Latex[length=2mm]},thin}]
+    \node[inner sep=0pt] at (3.25,1.75)
+      {\includegraphics[width=65mm]{figures/sunburst-temporal-stack.png}};
+    \node[anchor=north,font=\footnotesize] at (3.25,-.10) {多时相影像及其上层格网示意};
+    \draw[axis] (6.50,1.76) -- node[above=5mm,font=\footnotesize]{选定 $g$} (7.38,1.76);
+    \begin{scope}[shift={(8.40,0)}]
+      \fill[black!10] (0,1.7) rectangle (3.4,2.4);
+      \fill[blue!12] (0,1.0) rectangle (1.7,1.7);
+      \draw[thin] (0,1.0) rectangle (5.1,2.4);
+      \draw[thin] (0,1.7) -- (5.1,1.7);
+      \draw[thin] (1.7,1.0) -- (1.7,2.4) (3.4,1.0) -- (3.4,2.4);
+      \node at (.85,2.05) {已有观测};
+      \node at (2.55,2.05) {已有观测};
+      \node at (4.25,2.05) {待登记};
+      \node at (.85,1.35) {新增变量};
+      \node at (2.55,1.35) {缺测};
+      \node at (4.25,1.35) {待登记};
+      \node[anchor=east] at (-.04,2.05) {\footnotesize NDVI};
+      \node[anchor=east] at (-.04,1.35) {\footnotesize Albedo};
+      \foreach \x/\t in {.85/1,2.55/2,4.25/3} \node at (\x,.74) {$t_{\t}$};
+      \draw[axis] (0,.41) -- node[below]{时相} (5.1,.41);
+      \node[anchor=south] at (2.55,2.62) {固定格网单元后的变量与时相切片};
+    \end{scope}
+  \end{tikzpicture}
+  \caption{由 DGGS 单元定位遥感时空数据立方体的切片示例（左图为生成示意）}
+  \label{fig:grid-slice}
+\end{figure}
+
+图~\ref{fig:grid-slice}左侧用多时相影像叠层说明稳定的逻辑空间标识。右侧固定单元 $g$，沿时相轴可查询已有的 NDVI 序列，沿变量轴可为同一时相加入反照率。图中 $t_2$ 的反照率缺测，切片只关联实际存在的资产。日后登记 $t_3$ 的观测时，查询仍使用同一个 $g$。该格网单元能否沿用 $t_1$ 的映射，取决于新资产的空间布局。
+
+图~\ref{fig:native-layouts}在两幅图中固定同一 DGGS 单元 $g$ 及边界点 $P$。左侧的 NDVI 与 Albedo 在原生坐标中对齐，可以共用相交像元位置和面积权重。右侧的像元原点在两个方向各平移半个像元，点 $P$ 落入了地理覆盖范围不同的像元。边界在该像元内截出的区域随之改变，因此新布局需要重新确定原生窗口与覆盖权重。两套不同 DGGS 的单元也可能在同一布局中产生重叠窗口，仍需按各自的边界确定权重。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small,x=9mm,y=9mm,
+      grid boundary/.style={draw=blue!55!black,line width=1.05pt},
+      selected pixel/.style={draw=orange!42!black,fill=orange!27,line width=.9pt},
+      reference point/.style={circle,fill=black,inner sep=1.25pt}]
+    \foreach \origin/\offset/\labeltext in {
+      0/0/{（a）NDVI 与 Albedo 共用像元原点},
+      8/.5/{（b）新时相原点沿两轴各移半个像元}} {
+      \begin{scope}[xshift=\origin*9mm]
+        \begin{scope}
+          \clip (0,0) rectangle (6,4);
+          \node[inner sep=0pt,opacity=.19] at (3,2)
+            {\includegraphics[height=36mm]{figures/sunburst-native-texture.png}};
+          \foreach \i in {0,...,6}
+            \draw[black!55,thin] ({\i+\offset},0) -- ++(0,4);
+          \foreach \j in {0,...,4}
+            \draw[black!55,thin] (0,{\j+\offset}) -- ++(6,0);
+          \path[selected pixel] ({1+\offset},{2+\offset}) rectangle
+            ({2+\offset},{3+\offset});
+          \draw[grid boundary] (1.05,2) -- (1.90,3.30) -- (4,3.30) --
+            (4.85,2) -- (4,.7) -- (1.90,.7) -- cycle;
+        \end{scope}
+        \draw[black!40,thin] (0,0) rectangle (6,4);
+        \path (1.05,2) -- node[pos=.625,reference point,label={[font=\scriptsize]left:$P$}] {}
+          (1.90,3.30);
+        \node[fill=white,inner sep=1.5pt] at (3,2) {$g$};
+        \node[anchor=south,font=\footnotesize] at (3,4.07) {\labeltext};
+      \end{scope}
+    }
+    \node[reference point,label={[font=\scriptsize]below right:$O_1$}] at (0,0) {};
+    \draw[densely dashed,black!55] (8,0) -- (8.5,0) -- (8.5,.5);
+    \node[reference point,label={[font=\scriptsize]below right:$O_1$}] at (8,0) {};
+    \draw[-{Latex[length=2mm]},line width=.85pt] (8,0) -- (8.5,.5);
+    \node[reference point,label={[font=\scriptsize]above right:$O_2$}] at (8.5,.5) {};
+    \draw[grid boundary] (2.5,-.87) -- (3.1,-.87);
+    \node[anchor=west,font=\footnotesize] at (3.22,-.87) {同一格网边界};
+    \path[selected pixel] (8,-1.03) rectangle (8.34,-.71);
+    \node[anchor=west,font=\footnotesize] at (8.48,-.87) {包含边界点 $P$ 的像元};
+  \end{tikzpicture}
+  \caption{同一格网单元在对齐和偏移的原生像元布局上的覆盖（底纹为生成示意）}
+  \label{fig:native-layouts}
+\end{figure}
+
+\subsection{从资产登记到可共享的格网窗口}
+
+构建从影像资产登记开始。首先读取数据位置、坐标参考系、仿射变换、行列数、波段和无效值定义，然后补齐采集时间、产品变量及内容版本。目录独立登记资产与布局，并根据布局等价条件关联已有记录。物理后端在这一阶段提供块形状和读取接口，其描述不进入空间布局等价判定。登记后的布局覆盖范围可供空间索引使用，也可用于确定后续空间选择是否与资产相交。
+
+图~\ref{fig:construction}给出资产登记时的分支。新布局需登记其覆盖范围，以便建立候选关系。已有布局只需增加新的资产关联，已经生成的窗口仍然有效。构建过程将这两种情况显式区分，使新增时相不必导致整个数据立方体重新组织。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small,
+      stage/.style={draw,thin,align=center,minimum height=10mm,text width=34mm},
+      edge/.style={-{Latex[length=2mm]},thin}]
+    \node[stage] (meta) at (0,0) {读取源资产元数据};
+    \node[stage] (key) at (4.7,0) {计算原生布局键};
+    \node[stage] (catalog) at (9.4,0) {匹配布局目录};
+    \node[stage] (known) at (4.7,-1.7) {引用已有布局\\沿用已有格网窗口};
+    \node[stage] (fresh) at (9.4,-1.7) {登记新布局及其覆盖\\生成或按需构建窗口};
+    \node[stage] (asset) at (0,-1.7) {登记资产与版本\\更新时相和变量关联};
+    \draw[edge] (meta) -- (key);
+    \draw[edge] (key) -- (catalog);
+    \draw[edge] (catalog.south) -- node[right,font=\footnotesize]{新布局} (fresh.north);
+    \draw[edge] (catalog.south west) -- (known.north east);
+    \node[font=\footnotesize] at (6.28,-.85) {已有布局};
+    \draw[edge] (known) -- (asset);
+    \draw[edge] (fresh.south) -- ++(0,-.32) -| (asset.south);
+  \end{tikzpicture}
+  \caption{影像资产登记、布局匹配及增量维护流程}
+  \label{fig:construction}
+\end{figure}
+
+对一个区域 $r\in\mathcal{R}$，先将其边界转换至布局 $\ell$ 所用坐标参考系，再由布局的仿射逆变换计算包含相交像元的保守窗口 $W_{\ell,r}$。坐标投影可能改变区域边界形状，窗口构建需要考虑投影后边界并与有效影像范围裁剪。一个窗口可以包含区域边界外的像元，像元是否参与统计仍由覆盖范围决定。若区域与布局没有覆盖交集，则保留相应的缺测状态，查询不产生该资产的像元读取任务。
+
+为支持面积加权统计，在布局的原生投影坐标系中定义像元 $p$ 与区域 $r$ 的交叠比例
+\begin{equation}
+  w_{\ell,r,p} =
+  \frac{\left|\operatorname{poly}_{\ell}(p)\cap \operatorname{geom}_{\ell}(r)\right|}
+       {\left|\operatorname{poly}_{\ell}(p)\right|},\qquad 0\le w_{\ell,r,p}\le 1 .
+  \label{eq:pixel-coverage}
+\end{equation}
+这里的面积是该布局原生投影坐标系中的面积。本文实验中的遥感影像采用米制投影。原型按像元中心判定内部像元，对可能跨越区域边界的像元计算分数相交。校验路径将区域与窗口内每个像元多边形逐一相交，由此独立检查优化实现的覆盖权重。区域边界的精度与格网定义、投影以及边界近似有关。比较不同策略时固定同一边界约定，不将格网转换产生的差异计入执行优化。
+
+同一空间布局下，跨时相和跨变量资产可在登记后共享窗口和几何权重。在既有映射表中，应按布局、格网方案、层级和区域版本查找。首次出现的区域可按需计算，常用格网也可在构建阶段预先登记窗口。预建的几何映射增加目录占用，按需生成则增加首次搜索和计算的延迟，二者的适用条件由查询分布和布局共享规模决定。
+
+\subsection{为几何映射和统计结果建立独立的版本依赖}
+
+记 $k_R(r)$ 为区域的带版本标识，$k_A(a)$ 为逻辑资产与内容版本，$\gamma$ 为窗口和权重的生成规则。几何映射与统计事实分别用下式中的 $K_G$ 和 $K_F$ 确定。
+\begin{equation}
+  K_G=(\ell(a),k_R(r),\gamma),\qquad
+  K_F=(k_A(a),k_R(r),\sigma).
+  \label{eq:reuse-keys}
+\end{equation}
+其中，$\sigma$ 标识所用波段、有效性判定、几何口径及统计定义。资产版本应覆盖影响统计的像元值、空间参考和掩膜。原型在同一批实验中固定几何规则和波段，将空间参考和变换读自对应资产，以内容哈希区分资产版本，并为可编辑区域保留几何版本。式~\eqref{eq:reuse-keys}表达了两类复用的条件。两个资产的 $K_G$ 相同意味着它们可共用坐标和权重。只有 $K_F$ 也相同时，已计算的统计状态才可命中。
+
+设资产 $a$ 的格网窗口数为 $M_a$，布局 $\ell$ 的共享窗口数为 $M_\ell$。逐资产组织的窗口关联数量为 $\sum_{a\in\mathcal{A}}M_a$。共享组织改为保存 $\sum_{\ell\in\mathcal{L}}M_\ell$ 条几何关联及资产对布局的引用。在查询区域集合和覆盖条件完全相同的情况下，同布局资产数量越多，窗口元数据的减少越明显。实际存储体积还受排序、行组大小和压缩算法影响，本章分别记录关联数与写入文件大小。
+
+新增资产的维护流程取决于其空间布局是否已存在。已有布局和目标区域映射均存在时，只需登记新资产，建立其时间和变量关联，并在首次请求时读取该版本对应像元。布局变化时需登记新布局及其空间映射。为防止使用旧结果，模型规定内容替换应使旧事实失效，范围修订应按新几何版本重建对应窗口与权重；其他范围和未改变的布局仍可复用。这是物化视图依赖追踪在遥感空间映射中的应用\citep{gupta1993views}。现行原型是否满足这些条件，由第~\ref{sec:version-publication}节的分布式试验单独验证。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{立方体切片发生变化时两类状态的复用条件}
+  \label{tab:reuse-conditions}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}XX@{}}
+    \toprule
+    对切片或资产的操作 & 原生窗口与权重 & 已发布统计 \\
+    \midrule
+    扩展变量或时相，布局已有 & 新资产可复用同一区域与布局的映射 & 原有组合仍可命中，新组合首次计算 \\
+    扩展变量或时相，布局新建 & 新布局对应的映射首次生成 & 原有组合仍可命中，新组合首次计算 \\
+    订正某一影像，布局相同 & 订正前后的几何映射可共用 & 订正资产使用新版本，其余组合仍可命中 \\
+    修改某个查询区域的边界 & 修改区域使用新映射，其他区域沿用原键 & 修改区域重新计算，其他区域沿用原键 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+资产登记、映射构建和统计发布处于不同阶段。查询按选定的资产与区域版本解释统计。研究执行器用资产内容哈希和区域版本判定复用。在持久化目录中，替换登记后，已经开始的旧任务仍可能返回，因此还需要在提交事务内确认版本。第~\ref{sec:version-publication}节分别检验现有目录的迟到写入及隔离数据库中的事务校验。
+
+表~\ref{tab:reuse-conditions}说明了立方体演化如何转化为局部执行任务。对于新增反照率的查询，原有观测与新增观测在同一切片中，但应沿不同路径取得结果。查询规划首先确定哪些区域与资产构成有效组合，再用这两类键决定需要安排的工作。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+    node distance=7mm and 10mm,
+    stage/.style={draw,rectangle,thin,align=center,minimum height=10mm,text width=30mm,font=\small},
+    link/.style={-{Latex[length=2mm]},thin}
+  ]
+    \node[stage] (input) {格网单元或 AOI\\时相、变量};
+    \node[stage,right=of input] (query) {目录与布局索引\\匹配资产版本};
+    \node[stage,right=of query] (state) {查询规划\\匹配已有统计};
+    \node[stage,below=of state] (worker) {计算节点\\读取并累积};
+    \node[stage,left=of worker] (window) {布局映射\\原生窗口及权重};
+    \node[stage,left=of window] (raster) {影像后端\\原生像元与掩膜};
+    \node[stage,below=of worker] (output) {协调节点\\汇总和输出};
+    \draw[link] (input) -- (query);
+    \draw[link] (query) -- (state);
+    \draw[link] (state) -- node[right,font=\footnotesize]{未命中} (worker);
+    \draw[link] (window) -- (worker);
+    \draw[link] (raster.south) -- ++(0,-5mm) -| (worker.south west);
+    \draw[link] (worker) -- (output);
+    \draw[link] (state.east) -- ++(8mm,0) |- node[pos=.27,right,font=\footnotesize]{命中} (output.east);
+  \end{tikzpicture}
+  \caption{基于共享空间布局的数据组织与查询执行流程}
+  \label{fig:cube-flow}
+\end{figure}
+
+图~\ref{fig:cube-flow}展示了上述构建结果与查询执行的关系。空间布局产生可共享的几何映射，资产保留原生像元和有效性规则，统计事实保存已经完成的聚合结果。这三个层次贯通目录筛选、读取和计算，使新增时相或变量可以沿已有数据组织结构进入查询计划。
+
+\section{基于空间布局的格网索引与多维查询规划}
+\label{sec:cube-query}
+
+\subsection{空间候选与时间变量联合筛选}
+
+将查询表示为 $q=(R_q,T_q,V_q,\sigma_q)$。$R_q$ 为有序的空间选择，$T_q$ 和 $V_q$ 分别为时间与变量约束，$\sigma_q$ 为输出定义。空间约束先查找与区域几何相交的布局集合 $\mathcal{L}_q(r)$。对任意 AOI，可用空间树在布局覆盖几何上筛选，并按精确相交确定候选。格网输入也可用格网到布局的倒排关联检索，或采用基于格网层级的区间覆盖压缩候选。候选确定后，依据区域与布局的几何关系核查结果。
+
+格网索引以布局覆盖作为登记对象。同一布局下追加时相或变量时，已有空间索引条目仍可使用，只需更新该布局内的资产关联。固定层倒排直接保存格网编码到布局的关联。层级压缩以较粗粒度单元表示能够合并的覆盖。区间方法则在编码空间中用半开区间归并覆盖候选，将查询单元转为相应的编码范围，再检索与之重叠的布局区间。索引匹配后仍需判定真实几何相交，确保表示变化不改变逻辑切片中的资产集合。区间长度、候选过滤量和输出计划的恢复开销共同影响查询时间。
+
+在每个命中的布局内，时间与变量联合筛选实际资产。使用 $\mathcal{A}(\ell,T_q,V_q)$ 表示布局 $\ell$ 下满足时相和变量约束的资产版本集合，则逻辑请求集合可写为
+\begin{equation}
+  \mathcal{E}(q)=
+  \{(r,a)\mid r\in R_q,\ \ell(a)\in\mathcal{L}_q(r),\
+      a\in\mathcal{A}(\ell(a),T_q,V_q)\}.
+  \label{eq:query-logical}
+\end{equation}
+时间和变量约束作用在实际资产记录上。某一布局在一月份拥有 NDVI、在二月份拥有反照率，并不意味着一月份存在反照率。联合筛选保持这些缺测事实。布局索引返回候选后，还需保留区域与资产之间的对应关系，使不同请求的顺序、重叠资产和缺测可以按查询接口的语义恢复。
+
+设 $\mathcal{P}(q)=\{(\ell(a),r)\mid(r,a)\in\mathcal{E}(q)\}$。对已有布局和固定几何规则，$(\ell,r)$ 唯一确定原生窗口。同一布局上扩展时相与变量时，$\mathcal E(q)$ 可能增长，$\mathcal P(q)$ 仍可保持不变。通过先定位并去重 $\mathcal P(q)$，系统可以在展平资产访问记录前完成窗口定位。若需要从持久目录取回已登记窗口，可每个键发起一次查询，也可一次提交全部键并在本地恢复对应次序。缺少目录项时，仍按布局和区域边界推导窗口。覆盖外或未匹配的时相具有各自的返回状态。第~\ref{sec:location-service}节分别测量正式逐窗路径、只读批量查窗和窗口缺失对照。
+
+图~\ref{fig:layout-search}以两个格网和两个布局说明两级关联。布局 $\ell_1$ 同时覆盖 $g_1$ 和 $g_2$，但只登记了两个时相的 NDVI。查询 $g_1$ 的反照率时，空间索引仍可返回 $\ell_1$，资产筛选则在该布局上返回空集合。$\ell_2$ 在 $g_2$ 上具有对应观测，因此保留此组合并生成原生访问任务。多维查询的精确性由两级约束共同保证。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small,
+      box/.style={draw,thin,align=center,minimum height=8mm,text width=23mm},
+      edge/.style={-{Latex[length=1.8mm]},thin}]
+    \node at (0,.75) {格网单元};
+    \node at (4,.75) {空间布局};
+    \node at (8.75,.75) {实际资产};
+    \node[box] (g1) at (0,0) {$g_1$};
+    \node[box] (g2) at (0,-1.12) {$g_2$};
+    \node[box] (l1) at (4,0) {$\ell_1$};
+    \node[box] (l2) at (4,-1.12) {$\ell_2$};
+    \node[box,text width=37mm] (a1) at (8.75,0) {$(t_1,\mathrm{NDVI})$\\$(t_2,\mathrm{NDVI})$};
+    \node[box,text width=37mm] (a2) at (8.75,-1.12) {$(t_2,\mathrm{Albedo})$};
+    \draw[edge] (g1) -- (l1);
+    \draw[edge] (g2) -- (l2);
+    \draw[edge] (g2.east) -- (l1.west);
+    \draw[edge] (l1) -- (a1);
+    \draw[edge] (l2) -- (a2);
+    \node[anchor=north] at (2,-1.77) {覆盖相交};
+    \node[anchor=north] at (6.4,-1.77) {时相与变量联合筛选};
+  \end{tikzpicture}
+  \caption{从离散格网到空间布局及实际资产的两级查询关系}
+  \label{fig:layout-search}
+\end{figure}
+
+\subsection{分组计划与统计命中判定}
+
+平面计划可为每个 $(r,a)$ 显式保存资产标识、窗口和读取参数。同一布局上，多个资产对应同一窗口，此时平面计划重复保存几何部分。分组计划用布局组织共享窗口，同时保存实际存在的资产版本与查询需求。如果并非该布局的所有资产都覆盖所有请求的时间和变量，则仅为有效组合生成读取任务。对展开后的逻辑请求检查资产顺序、缺测和窗口坐标，可以验证分组计划与平面请求语义一致。
+
+以规划阶段的几何记录数为例，若 $m$ 个格网在同一布局中各匹配 $n$ 个资产，逐对展开需要保存 $mn$ 个窗口引用，分组后可以共用 $m$ 组窗口及其权重，并保留 $n$ 条资产记录。若存在缺测或部分重叠，计划还需保留有效组合及请求顺序。该方法使几何记录可复用，而协调器在规划中仍可区分相同空间位置上不同版本的观测。后续实验单独度量计划表示的影响，再度量复用机制改变实际读算工作后的收益。
+
+在生成读任务之前，协调节点批量检索 $\mathcal{E}(q)$ 所需的统计事实。定义
+\begin{equation}
+  H_q=\{(r,a)\in\mathcal E(q)\mid
+  F(r,a,\sigma_q)\ \text{在当前版本下已发布}\},\qquad
+  U_q=\mathcal E(q)\setminus H_q .
+  \label{eq:hit-miss}
+\end{equation}
+其中 $H_q$ 为已命中的统计，$U_q$ 为待计算请求。全命中时直接返回已发布统计。部分命中时，协调节点将未完成的组合分配给持有相应资产的工作节点，再对照查询需求合并结果。若查询要求原生像元，则依据相应窗口返回源数据，统计事实不参与像元重构。
+
+几何映射命中与统计命中可以独立发生。新增反照率变量初次加入查询时，该变量此前没有对应统计。然而，如果反照率与既有 NDVI 资产具有相同空间布局，就能使用已有区域权重。另一方面，追加的新场景也可能采用新的空间布局，此时旧时相的统计仍然有效，而新增资产需要单独生成几何映射。由此可见，布局共享在未命中的统计计算中发挥作用。只考虑已有统计或只考虑几何复用，无法同时利用两类可重用状态。
+
+\subsection{执行代价与路径选择}
+
+查询代价可分解为目录查询、工作节点调度、读取与解码、几何准备、统计累积及结果写回。记 $U_{q,j}$ 为工作节点 $j$ 上的未命中请求，$G_{q,j}$ 为其中尚无窗口与权重映射的组合，$I_{q,j}$ 为选择的读取任务。在两个工作节点并行执行且同时启动的条件下，可写出用于分析的近似式
+\begin{equation}
+  \begin{aligned}
+  \widehat T(q)
+    &= T_\mathrm{catalog}(q)+T_\mathrm{dispatch}(U_q)\\
+    &\quad +\max_j \bigl[\widehat T_\mathrm{geometry}(G_{q,j})
+                 +\widehat T_\mathrm{read}(I_{q,j})
+                 +\widehat T_\mathrm{compute}(U_{q,j})\bigr]\\
+    &\quad +T_\mathrm{merge}(q)+T_\mathrm{publish}(U_q).
+  \end{aligned}
+  \label{eq:cost}
+\end{equation}
+该式用于划分开销并识别测量对象。正式服务和实验执行器的调度策略可能不同，式~\eqref{eq:cost}不等同于现场测得的结果。实际计量将协调节点查询、工作节点运行和写回分开记录。读取策略以访问的唯一块数、窗口重复触及次数、块读放大及内存预算为判断依据。
+
+若 $U_q$ 为空，执行路径可省去影像读取与工作节点计算。若 $U_q$ 中的资产版本较少，且每个窗口稀疏分布，逐窗口共享打开句柄通常具有较低的转交和组装开销。若同一资产内多个窗口覆盖同一数据块，可考虑块级读取并在块内合并计算。这里的共享范围限定于同一物理资产版本，空间位置相同的跨时相资产不共享解码出的像元值。分组计划应将这种资产级区分传递至工作节点，以避免误用影像内容。
+
+\section{原生影像的块感知读取与统计计算}
+\label{sec:cube-exec}
+
+\subsection{按照物理分块组织读取}
+
+对资产版本 $a$，由其物理分块描述 $b(a)$ 将原生窗口映射为数据块集合 $B_a(W_{\ell,r})$。设 $U_{q,a}$ 为该资产待计算的空间选择。式~\eqref{eq:block-count}分别计算窗口触及块总数 $n_a$ 与去重后的块数 $u_a$。
+\begin{equation}
+  n_a=\sum_{r\in U_{q,a}} |B_a(W_{\ell,r})|,\qquad
+  u_a=\left|\bigcup_{r\in U_{q,a}} B_a(W_{\ell,r})\right|.
+  \label{eq:block-count}
+\end{equation}
+若 $u_a>0$，$n_a/u_a$ 可表征窗口层面的块重复触及程度。该比值没有反映底层缓存命中。即使多个窗口反复触及同一块，实际解码也可能已由读取库内的缓存合并。若按块读取，系统还需估计整块返回量与窗口像元总量之间的比例。小窗口稀疏分布时，整块传给上层的像元数可能远大于统计所需像元数。
+
+逐窗口方式对每个资产保持一个打开句柄，按区域读取窗口并累积统计。块流式方式对同一资产的未命中窗口建立块到区域的反向关联，逐块读取值和有效性掩膜，只将区域与该块交集所对应的像元送入统计。两个方式共享同一套原生窗口和区域几何权重。在块流式方式中，结果依旧按区域索引保存，避免为每个区域缓冲完整窗口。初始诊断使用窗口块触及、唯一块数和估计返回像元数决定是否触发该方式。实验将固定按块作为独立对照，以区分减少读取调用和降低请求总耗时两个结果。
+
+图~\ref{fig:block-window}中两个窗口都触及块 $B_2$。逐窗执行分别请求两个窗口，读取库可以在内部缓存共用块。逐块执行显式为 $B_2$ 建立到两个区域的关联，从一次块读取中分别取出两组相交像元。窗口外的像元仍随整块返回到应用，因此整块请求的开销还取决于窗口在块中的覆盖比例。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small,x=1cm,y=1cm,
+      edge/.style={-{Latex[length=2mm]},thin}]
+    \fill[black!12] (1.7,0) rectangle (3.4,1.8);
+    \draw[thin] (0,0) rectangle (5.1,1.8);
+    \draw[thin] (1.7,0) -- (1.7,1.8) (3.4,0) -- (3.4,1.8);
+    \foreach \x/\k in {.85/1,2.55/2,4.25/3}
+      \node[anchor=north] at (\x,-.1) {$B_{\k}$};
+    \draw[very thick] (.55,.65) rectangle (2.9,1.55);
+    \draw[very thick,densely dashed] (2.24,.25) rectangle (4.54,1.17);
+    \node[fill=white,inner sep=1.5pt] at (1.0,1.1) {$W_1$};
+    \node[fill=white,inner sep=1.5pt] at (4.05,.72) {$W_2$};
+    \node[draw,thin,minimum width=24mm,minimum height=7mm] (shared) at (7.4,.9) {读取 $B_2$};
+    \node[anchor=west] (out1) at (9.2,1.45) {$B_2\cap W_1$};
+    \node[anchor=west] (out2) at (9.2,.35) {$B_2\cap W_2$};
+    \draw[edge] (shared.east) -- (out1.west);
+    \draw[edge] (shared.east) -- (out2.west);
+  \end{tikzpicture}
+  \caption{重叠窗口访问物理块及其块内读算关系}
+  \label{fig:block-window}
+\end{figure}
+
+栅格和矢量连接可按栅格顺序执行，以减少重复扫描\citep{singla2020raptor}。块优先执行与这类方法具有相近的数据访问原则。本章的执行流程还要处理同布局资产间的几何共享与资产版本变动引起的部分重算。空间布局与物理块描述分开维护，使读取器可根据具体资产选择访问路径。云优化 GeoTIFF（Cloud Optimized GeoTIFF，COG）以瓦片组织原生像元\citep{gdalcog}。Zarr 支持数组分块与分片，此处用于组织时间、变量和空间维度\citep{zarrsharding}。两种组织都应向上层返回与源布局一致的窗口数据和有效性掩膜。
+
+\subsection{分区统计的状态与合并}
+
+设 $x_{a,p}$ 为资产版本 $a$ 中像元 $p$ 的值，$\mu_{a,p}\in\{0,1\}$ 为该像元的有效性指示，$A_{\ell,p}$ 为原生投影坐标系中的像元面积。对每个区域--资产请求，定义状态
+\begin{equation}
+ \begin{split}
+  N(r,a)&=\sum_{p\in W_{\ell,r}}\mu_{a,p}\,
+     \mathbf{1}[w_{\ell,r,p}>0],\\
+  V(r,a)&=\sum_{p\in W_{\ell,r}}\mu_{a,p}\,w_{\ell,r,p}\,A_{\ell,p},\\
+  S(r,a)&=\sum_{\substack{p\in W_{\ell,r}\\ \mu_{a,p}=1}}
+      w_{\ell,r,p}\,A_{\ell,p}\,x_{a,p}.
+ \end{split}
+ \label{eq:accums}
+\end{equation}
+其中 $N$ 为有效像元数，$V$ 为有效覆盖面积，$S$ 为面积加权和。若 $V>0$，加权均值为 $S/V$。若 $V=0$，系统保留无有效面积状态。实现和核验采用固定覆盖容差，以避免数值舍入导致边界触点被当作有效面积。对同一规则与同一请求，$(N,V,S)$ 可在不相交的像元子集上分别计算，再按分量相加。块流式执行可以在块内更新此状态，协调器也可以在收到完整状态后计算均值。
+
+面积交叠权重也用于依据矢量范围对已有规则栅格做空间汇总\citep{schwarzwald2024xagg}。本章用布局和区域几何标识查找这类权重，并将其纳入统计未命中后的执行步骤。用于确定 $\mu_{a,p}$ 的无效值标记、质量掩膜与有限值检查仍按资产版本处理，避免让一张影像中的云遮挡或缺口影响其他时相。实现可使用像元面积归一后的中间状态，按布局的像元面积换算，统计语义保持一致。
+
+将源数据块限定为互不相交的像元集合时，块内状态的合并与逐窗状态等价。该等价性来自式~\eqref{eq:accums}对像元贡献的有限和。若请求区域彼此重叠，同一像元可贡献给多个区域，每个区域独立更新其状态。若同一个区域包含跨越多个物理块的像元，工作节点按块划分坐标范围，在该区域的计算中只计入每个像元一次。浮点求和顺序改变时允许预先规定的数值容差。需要保留输出像元顺序的任务则按请求顺序恢复，并单独验证像元及掩膜内容。
+
+\subsection{联合复用执行与结果发布}
+
+联合复用针对的是一系列带有共同时间、变量或区域条件的查询。以先查询 NDVI、再增加反照率为例，已读取过的 NDVI 时相若资产版本未变，可由目录返回其统计状态。对于同布局的反照率，虽然需要实际读取像元，但能跳过已存在的几何窗口和权重构建。工作节点计算新增状态后返回给协调节点，协调节点将它们与旧统计合并，再写入本次新增的事实。其处理步骤见表~\ref{tab:execute-steps}。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{联合复用的查询执行步骤}
+  \label{tab:execute-steps}
+  \begin{tabularx}{\textwidth}{@{}p{0.12\textwidth}p{0.22\textwidth}X@{}}
+    \toprule
+    步骤 & 执行位置 & 处理内容 \\
+    \midrule
+    1 & 协调节点 & 根据空间、时间和变量约束选择资产版本，确定有序的统计请求集合。 \\
+    2 & 协调节点 & 依据资产与区域版本批量查询统计，记录已命中状态并分发未命中组合。 \\
+    3 & 工作节点 & 查询同布局的原生窗口与权重，现场生成尚未构建的映射。 \\
+    4 & 工作节点 & 按资产读取像元及其有效性掩膜，逐窗或逐块累积统计。 \\
+    5 & 协调节点 & 合并已发布结果与新状态，写入新事实并按请求顺序生成响应。 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+当协调节点为请求固定资产与区域版本，且各环节均按式~\eqref{eq:reuse-keys}检查依赖时，命中状态与重算结果可直接合并。不匹配的历史事实必须排除；未命中部分从所选版本读取像元，应用式~\eqref{eq:pixel-coverage}与式~\eqref{eq:accums}。式~\eqref{eq:hit-miss}的划分覆盖全部逻辑请求。这是复用的正确性条件，不等于现行服务已在每个环节实现版本检查。
+
+工作节点首次生成的窗口和权重可用于后续查询；研究执行器记录按节点保留的权重数组及实际占用，并可用资产元数据复核布局。查询已发布的统计可不启动影像读取。在新布局、范围变化或冷启动条件下，未命中请求回到现场计算，额外工作主要来自键构造和目录访问。
+
+\section{三节点原型与实验设计}
+\label{sec:cube-eval}
+
+\subsection{协调节点定位与工作节点就地读算}
+
+系统由一个协调节点和两个工作节点组成，如图~\ref{fig:three-nodes}所示。协调节点维护查询入口，访问 PostgreSQL 目录，根据格网、时相和变量生成原生窗口计划。计划中的资产位置和工作节点归属来自登记记录。需要获取像元或计算统计时，工作节点从各自的本地 COG 执行。正式定位接口可直接返回计划，支持逐资产展开和按布局分组两种表示。正式接口的定位验证采用 H3，S2、rHEALPix 和任意 AOI 的对照使用研究目录与适配器。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[font=\small,
+      box/.style={draw,thin,align=center,minimum height=10mm,text width=31mm},
+      edge/.style={-{Latex[length=2mm]},thin}]
+    \node[box] (api) at (0,0) {用户请求\\格网、时相、变量};
+    \node[box,fill=blue!6] (coord) at (4.65,0) {.16 协调节点\\定位资产与窗口};
+    \node[box] (worker1) at (9.5,.9) {.13 工作节点\\本地像元读算};
+    \node[box] (worker2) at (9.5,-.9) {.14 工作节点\\本地像元读算};
+    \node[box] (database) at (4.65,-1.7) {PostgreSQL 目录\\布局、资产与窗口};
+    \draw[edge] (api.18) -- (coord.162);
+    \draw[edge] (coord.198) -- node[below,font=\footnotesize]{返回计划} (api.342);
+    \draw[{Latex[length=2mm]}-{Latex[length=2mm]},thin] (coord) -- (database);
+    \draw[edge] (coord.east) -- (worker1.west);
+    \draw[edge] (coord.east) -- (worker2.west);
+  \end{tikzpicture}
+  \caption{三节点原型的数据定位接口与本地读算路径}
+  \label{fig:three-nodes}
+\end{figure}
+
+正式定位、研究算法对照和读算消融采用各自的计时边界。正式定位向已部署接口发出 HTTP 请求，在客户端接收完整计划时截止，另记响应字节与解析时间。研究算法对照在协调节点读取冻结后的影像元数据，在同一轮中为同一请求生成资产和窗口，包含边界解释及输出构造。阶段诊断在只读连接上回放同一版本的规划代码，记录窗口查询和其他目录操作。读算消融使用常驻工作节点和 PostgreSQL 实验会话，在取得完整统计后结束。三种计时分别说明接口表现、组织方法的效果和执行阶段的成本。
+
+\subsection{数据集、对照组与指标}
+
+D2 目录含 213 个真实 Landsat 产品资产，覆盖 Landsat 7、Landsat 8 和两个 UTM 投影，变量为 NDVI、反照率与表层土壤粒度指数（Topsoil Grain Size Index，TGSI）。按投影、仿射变换和尺寸识别出 61 套严格布局。D0-M 和 D0-L 分别含 3\,744 和 14\,976 个合成资产，共 36 和 144 套严格布局。另用一万和十万资产合成目录比较索引规模。正式定位使用已经登记的四种连续变量产品，每个请求选择一种产品，空间与时间约束在同一个请求中生效。
+
+图~\ref{fig:location-spatial-example}由 D2 的布局元数据和冻结格网边界绘制。左图显示研究目录中两套 UTM 投影下的影像覆盖，可见同一区域可能落入多套布局。右图放大一个共同地理位置，展示三种格网各自的边界。查询定位时先用实际格网边界选择布局，再按该布局的投影和原点获得像元窗口。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.98\textwidth]{location-spatial-example.pdf}
+  \caption{真实 D2 目录的布局覆盖及同一地理位置的多格网示例}
+  \label{fig:location-spatial-example}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{实验问题、计时边界与基线}
+  \label{tab:evaluation-design}
+  \begin{tabularx}{\textwidth}{@{}p{0.20\textwidth}p{0.27\textwidth}X@{}}
+    \toprule
+    问题 & 主要指标 & 对照与核验 \\
+    \midrule
+    布局共享是否减少定位成本 & 窗口记录、推导次数、定位延迟 & 资产扫描、资产空间树、布局扫描、布局空间树，统一返回逐资产窗口 \\
+    新时相如何增量构建 & 登记、首查、窗口生成数 & 固定最终目录，比较已有基态追加与空目录重建 \\
+    格网索引如何影响规模和延迟 & 索引字节、构建时间、三种输出的查询时间 & 布局空间树、固定层倒排、层级压缩、区间索引，与独立扫描结果比较 \\
+    计划与窗口目录如何影响正式定位 & HTTP P50/P95、网络响应体字节、目录往返、缺失时重算代价 & 比较计划表示、目录读取方式及三种窗口命中状态 \\
+    工作节点的读算效果与结果有效性 & 完整统计延迟、应用逻辑与物理读取量、版本失效 & 读取与复用消融，正常替换、迟到写入及重启核验 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+共同的正确性约束是对冻结的输入恢复同一资产关联与原生窗口。定位对照按资产、区域、波段以及窗口坐标校验。正式接口还比较工作节点、缺测和块汇总。独立目录扫描用空间相交、实际时相及变量筛选核对格网索引。统计实验使用逐像元与区域相交的参考路径，核验有效像元数、面积和加权和。内部参考核对的面积及加权和使用相对容差 $10^{-8}$ 和绝对容差 $10^{-7}$。旧批次外部对照要求有效触碰像元整数计数完全相等，覆盖分数和与分数加权和按相对与绝对容差各 $10^{-6}$ 核验，均值按相对 $10^{-6}$、绝对 $10^{-9}$ 核验；同边界首算对照要求整数计数相等，均值与两个和均按相对与绝对容差各 $10^{-6}$ 核验。
+
+布局共享每条查询重复三次，逐轮轮换方法。四种索引在各目录取 16 条独立查询，覆盖 AOI、混合层级、连续及散布格网，每条查询和每种方法重复三次。正式定位对每类输入和每种计划表示计五轮。以同一请求第 $i$ 轮的基线耗时 $t_i^B$ 和目标方法耗时 $t_i^M$ 计算配对中位加速比。
+\begin{equation}
+  s_{\mathrm{pair}}
+    =\operatorname{median}_i\!\left(t_i^B/t_i^M\right).
+  \label{eq:pair-speedup}
+\end{equation}
+分位数按各批次定义计算。正式接口统计全部请求样本，规模索引试验先对每条查询重复计时取中位数，再按查询类型汇总。目录和源影像可以由不同后端提供，故另行比较在线关系目录、列式快照及栅格格式。数组引擎中的物理分块与更新方式会影响具体的读写成本\citep{papadopoulos2016tiledb}。
+
+\section{数据组织、定位与访问结果}
+\label{sec:cube-results}
+
+\subsection{共享空间布局对窗口规模和定位时间的影响}
+
+窗口登记以布局为单位时，新增时相和变量只要沿用相同的像元坐标关系，就可以共用对应的格网窗口。表~\ref{tab:window-storage}使用相同字段、压缩算法及行组大小比较两种组织。真实 D2 的窗口表由 21.05 MiB 降至 6.16 MiB，减少约 70.7\%。表中体积包含窗口映射，影像文件与共用资产属性各自独立保存。对布局与原生窗口另有 288 次抽检。个别边界处的差异通过 H3 点归属进行复核，并保留对照所用的边界口径。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{格网到原生窗口的关联数量及存储体积}
+  \label{tab:window-storage}
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    目录 & 逐资产关联数 & 共享关联数 & 逐资产（MiB） & 共享布局（MiB） \\
+    \midrule
+    D0-M & 5\,038\,488 & 48\,447 & 26.30 & 0.38 \\
+    D0-L & 18\,728\,736 & 180\,084 & 90.41 & 1.37 \\
+    D2   & 2\,404\,209 & 685\,508 & 21.05 & 6.16 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+仅比较窗口体积还无法判断查询是否更快。实验让四种方法统一输出逐资产原生窗口，并核对每个区域和资产的匹配关系与坐标。三套目录的 90 个查询、1\,080 次执行均得到一致的输出。选用同样采用空间树的逐资产方式作为对照，可以在同一空间查询机制内检验布局复用。图~\ref{fig:layout-location-results}给出逐轮配对的中位数。真实 D2 在 H3、S2、rHEALPix、AOI 输入下分别为 1.95、1.50、1.19 和 1.91 倍，窗口推导次数减少约 65.1\%--68.7\%。在两套合成目录中，同一布局关联更多资产，推导次数减少 97.9\%--98.4\%，完整查询的加速比也更高。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.98\textwidth]{location-layout-sharing.pdf}
+  \caption{布局空间树相对资产空间树的配对定位加速及原生窗口推导减少比例}
+  \label{fig:layout-location-results}
+\end{figure}
+
+布局共享减少的是与原生坐标关系有关的重复工作。解析格网边界、检索候选以及输出逐资产窗口仍有开销。D2 的 rHEALPix 对照中边界生成耗时较长，减少窗口推导对完整定位用时的作用较小。各格网按各自边界及固定输入进行比较，结果描述组织方式在不同空间输入中的作用。
+
+\subsection{格网索引的响应开销与增量维护}
+
+四组索引试验合计 768 项正确性核验通过，覆盖唯一资产、逐格关联、分组原生窗口三种输出。表~\ref{tab:index-tradeoff}给出格网输入的分组计划 P50。十万资产 S2 目录中，区间索引的独有字节从标准层级压缩的 13.59 MB 降为 2.90 MB，约减少 79\%，对应 P50 由 9.76 ms 增至 12.53 ms。空间树和固定层倒排在该负载中的 P50 分别为 9.47 ms 和 9.49 ms。区间检索还需将匹配范围恢复为逐格布局关联，在线开销受候选及输出规模影响。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{不同目录和格网下分组窗口计划的查询中位数}
+  \label{tab:index-tradeoff}
+  \begin{tabularx}{\textwidth}{@{}Xrrrr@{}}
+    \toprule
+    目录 & 布局空间树（ms） & 固定层倒排（ms） & 层级压缩（ms） & 区间索引（ms） \\
+    \midrule
+    D2 H3 r8 & 35.30 & 34.26 & 36.08 & 37.01 \\
+    D2 S2 L11 & 16.48 & 16.55 & 16.91 & 16.91 \\
+    S2 L14 一万资产 & 5.91 & 5.91 & 6.50 & 6.46 \\
+    S2 L14 十万资产 & 9.47 & 9.49 & 9.76 & 12.53 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+对任意 AOI，直接相交的布局空间树在四组中的分组计划 P50 为 0.51--0.68 ms。表~\ref{tab:index-build}把公共覆盖构建与各方法的后续构建分开列出。D2 的 H3 r8 在本轮构建公共覆盖约需 924 s，该开销发生在离线阶段。历史 S2 批次曾发现覆盖候选漏掉三项关联，复验使用保守覆盖和一致的精确过滤口径。当前正式路径使用布局空间树和相应的 H3 窗口。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{格网覆盖与各索引的离线构建用时}
+  \label{tab:index-build}
+  \begin{tabularx}{\textwidth}{@{}Xrrrr@{}}
+    \toprule
+    目录 & 公共覆盖（s） & 固定层倒排（s） & 层级压缩（s） & 区间索引（s） \\
+    \midrule
+    D2 H3 r8 & 924.42 & 30.31 & 3.05 & 0.79 \\
+    D2 S2 L11 & 2.52 & 0.89 & 0.33 & 0.06 \\
+    S2 L14 一万资产 & 12.95 & 7.04 & 4.54 & 0.20 \\
+    S2 L14 十万资产 & 97.95 & 51.55 & 35.00 & 1.51 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+时相追加实验覆盖四套目录，共 256 项独立谓词核验。表~\ref{tab:append-layouts}给出五轮的目录维护中位数。真实 D2 新增 60 个资产，9 个共用已有严格布局，其余新增资产涉及 14 套新布局。合成目录的追加资产均共用已有布局，其中十万资产目录的增量更新仍需约 2.67 s。该试验计量目录中时间与变量关联的更新，新布局覆盖、窗口构建和影像登记另行计量。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{留出时相恢复后的布局复用及目录维护开销}
+  \label{tab:append-layouts}
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    目录 & 新增资产 & 沿用已有布局 & 新增布局 & 增量（ms） & 重建（ms） \\
+    \midrule
+    D0-M & 144 & 144 & 0 & 115.06 & 412.99 \\
+    D0-L & 576 & 576 & 0 & 455.19 & 1\,135.30 \\
+    D2 & 60 & 9 & 14 & 20.98 & 44.08 \\
+    合成十万资产 & 3\,828 & 3\,828 & 0 & 2\,674.98 & 3\,406.80 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{空间映射增量构建与三节点验证}
+
+在冻结的 49 个 H3 格网上，从 153 条真实 Landsat 资产出发，分别追加 9 条同布局资产和涉及 14 套新布局的 51 条资产。两路均与全量重建得到相同目录和展开计划。仅计内存构建，同布局和新布局的逐轮配对中位加速为 14.17 倍和 4.24 倍；加上同轮的规划用时后为 8.50 倍和 3.69 倍。两组追加资产数量不同，不能把耗时差全部归于布局。合成目录的等量对照控制了这一因素：从 D0-L 的 12\,800 条资产各追加 64 条，已有布局沿用所有窗口，16 套新布局补建 64 个窗口，增量构建中位数分别为 360.62 ms 和 424.86 ms。完整年度追加达到 14\,976 条资产时，构建加规划的配对中位加速为 1.81 倍。即使无需生成新窗口，时相与变量目录仍有开销。
+
+三节点 HTTP 对照从相同的 153 条真实资产基态各追加 9 条，覆盖 52 个 H3 格网和三变量。同布局组沿用已有窗口，新布局组为 3 套新布局补建 21 个窗口。两台隔离 worker 读取原位置 COG，协调器与 worker 使用部署代码，三套目录位于协调节点的私有 PostgreSQL，worker HTTP 及数据库通信通过 SSH 转发。该环境不是在线服务的原数据库拓扑。每场景五轮交替配对，20 次运行的最终目录和展开计划均一致；第一轮两路抽样统计一致，含有效、空及覆盖外结果。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{隔离三节点等量追加，增量／全量重建}
+  \label{tab:formal-incremental-build}
+  \begin{tabularx}{\textwidth}{@{}Xrrrrr@{}}
+    \toprule
+    追加 & 新建窗口 & 登记（s） & 首次规划（s） & 合计（s） & 配对加速 \\
+    \midrule
+    同布局 & 0 / 312 & 1.32 / 25.13 & 1.02 / 3.51 & 2.35 / 29.29 & 11.98 \\
+    新布局 & 21 / 333 & 1.41 / 25.13 & 1.28 / 4.05 & 2.71 / 29.13 & 10.54 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+表~\ref{tab:formal-incremental-build}分开计各切片登记与三个产品的首查。每轮以 162 条切片的重建登记加首查耗时除以 9 条切片的增量登记加首查耗时；增量组不计已存在基态的建立。首查为三个产品依次返回完整规划响应体的耗时之和，不含客户端 JSON 解析、结果核验或抽样统计。五轮配对中，同布局、新布局的中位数分别为 11.98 倍、10.54 倍，观测范围为 11.58--14.06 倍、9.71--12.13 倍（不是置信区间）。按每轮登记的批耗时除以登记条数折算，同布局增量与重建的每切片登记中位数分别为 146.6 ms 和 155.1 ms，新布局为 156.5 ms 和 155.1 ms；9 条与 162 条的登记次数相差 18 倍。复跑不清除文件页缓存；结果不代表单条登记、冷启动或线上稳态延迟。
+
+需要区分逻辑设计与部署实现：部署引擎的 \texttt{\_layout\_id} 把仿射参数舍入到 9 位小数，并将 blockWidth/blockHeight 纳入标识，而本章的逻辑严格布局只由坐标参考系、完整仿射和行列数确定。E26 冻结记录核对每个已登记标识没有把不同的观测布局合并为同一标识，但不验证不同物理分块形状之间可以共享窗口，也不改变前述逻辑定义。
+
+\subsection{正式接口定位、计划表示与窗口查找}
+\label{sec:location-service}
+
+正式接口的 160 次响应均与逐条恢复的只读规划一致。空间维从 8 个格网扩大至 64 个格网后，布局窗口目录需要增加键查找。固定 8 个格而只扩展时相时，多个时相可共用已经定位的窗口。表~\ref{tab:formal-location}显示，64 格乘 12 时相的分组计划把响应体从约 230.34 kB 降至 7.31 kB，HTTP 中位延迟为 327.33 ms。在独立回放同一规划代码的该组请求中，逐窗查库中位数为 266.77 ms。平面和分组计划使用相同的窗口定位机制，因此响应体缩小对整体定位延迟的作用有限。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{正式接口两种计划表示的定位延迟和响应体}
+  \label{tab:formal-location}
+  \begin{tabularx}{\textwidth}{@{}Xrrrr@{}}
+    \toprule
+    请求 & 平面 P50/P95（ms） & 分组 P50/P95（ms） & 平面（kB） & 分组（kB） \\
+    \midrule
+    8 格$\times$2 时相  & 64.14 / 67.99 & 65.26 / 67.77 & 5.07 & 1.38 \\
+    8 格$\times$25 时相 & 71.86 / 73.87 & 71.20 / 72.68 & 60.21 & 7.66 \\
+    64 格$\times$12 时相 & 337.36 / 385.39 & 327.33 / 338.42 & 230.34 & 7.31 \\
+    重复与覆盖外 & 64.64 / 68.76 & 64.91 / 73.11 & 15.35 & 3.17 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+表~\ref{tab:formal-location}的 P95 按每种请求形态和计划表示由四个产品各五轮共 20 条样本计算，是固定请求的描述性尾部，不代表生产 SLA。响应字节为客户端收到的完整 HTTP 响应体，与工作节点读取的应用逻辑字节及可观测物理读字节分列；三者不能互相换算。分组计划主要减少响应体：宽空间请求的每轮响应体中位比为 31.53 倍，延迟配对中位比为 1.027 倍（范围 0.989--1.371 倍），另外三种形态的延迟配对中位均在 0.993--1.014 倍。因此结果支持响应体缩减，不支持普遍的 HTTP 加速。
+
+为测量目录往返的影响，在现有目录上用相同的分组规划代码回放冻结输入。批量方法读取同一窗口表，再按布局和格网键恢复计划。表~\ref{tab:batch-location}中的 96 次执行均与参考一致。该对照只读使用正式目录，未改变该接口的窗口读取方式。正式 HTTP 结果由表~\ref{tab:formal-location}给出。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{逐窗查询与批量取回的只读规划对照}
+  \label{tab:batch-location}
+  \begin{tabularx}{.95\textwidth}{@{}Xrrrr@{}}
+    \toprule
+    请求 & 逐窗次数 & 批量次数 & 逐窗 P50（ms） & 批量 P50（ms） \\
+    \midrule
+    8 格$\times$2 时相 & 8 & 1 & 37.81 & 20.18 \\
+    8 格$\times$25 时相 & 8 & 1 & 41.71 & 23.22 \\
+    64 格$\times$12 时相 & 64 & 1 & 202.67 & 40.97 \\
+    重复与覆盖外 & 8 & 1 & 37.75 & 20.70 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+当登记表缺少窗口时，还要在当前位置推导原生窗口。图~\ref{fig:window-location-results}的窗口状态对照保留逐条查库。用原规划器模拟窗口缺失，将写回截获在内存中，并校验重新构造的窗口与已登记结果一致。宽空间请求中，0、32、64 个窗口需要推导时，规划 P50 分别为 315.82、354.54、400.11 ms。另有 120 次状态对照全部一致。与批量目录查询相比，这组试验针对几何推导，计时不包括数据库写回，组内比较反映相应开销。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.98\textwidth]{location-window-behavior.pdf}
+  \caption{批量查窗与窗口缺失处理的定位延迟。两图对应独立的只读对照}
+  \label{fig:window-location-results}
+\end{figure}
+
+窗口持久化不必然降低定位延迟。在隔离三节点上，对相同资产、格网和输出，比较已有窗口逐键查询与不查窗口表、每请求直接推导且不写回。基态和新布局追加后各五轮配对，20 次结果一致且逐键查询在每轮均慢于直接推导。另做三路六轮配对，每状态 6 次，共 36 次同输出执行；每状态六轮针对同一固定空间请求，不是六个独立地理样本。一个逻辑负载组为同一空间和目录状态下三个产品顺序完成的 \texttt{/v1/query/plan} HTTP 请求；计时为三个响应体依次收完的耗时之和，不含客户端 JSON 解析、登记和像元读取计算。首次批查含缺窗推导与写入，重复查询不再建窗。批量查窗将三产品合计的窗口 SQL 调用从 936 或 999 次降到 3 次，该计数只覆盖窗口 SQL，不代表全部规划工作。基态重复按需与批查的 P50 为 908.03 和 319.86 ms，追加后为 938.86 和 396.28 ms；逐轮配对中位加速分别为 2.78 倍（观测范围 2.40--3.15 倍）和 2.44 倍（2.31--3.05 倍）。基态首次建窗批查需要 3.07 s，以重复批查和按需的中位数估算约五组相同查询才能持平；这是估算而非实测交叉，且只有一次建窗观测。追加后的首查为 0.49 s，以原有 312 条窗口已建立为前提。绝对用时仅适用于本批隔离拓扑、固定输入和现场缓存状态，不能外推至请求变化的负载。
+
+\subsection{本地读取与统计执行验证}
+
+计划确定资产和窗口后，96 次本地读取主对照及 36 次块流式诊断均通过统计校验。表~\ref{tab:read-baselines}给出四种基线在 D2 重叠窗口负载的用时与开销。在固定块流式诊断中，.13 的应用读取调用从 192 次降至 32 次，逻辑返回量从 1.49 增至 35.16 MB，总耗时约从 1\,036 ms 变为 1\,041 ms。几何准备占该类逐窗任务的 88\%--90\%，块流式减少应用调用后，本批总耗时未下降。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{D2 重叠窗口负载的本地读取基线}
+  \label{tab:read-baselines}
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    读取方式 & \shortstack{.13 用时\\（ms）} & \shortstack{.14 用时\\（ms）}
+      & \shortstack{.13 返回量\\（MB）} & \shortstack{.13 峰值 RSS\\（MiB）} \\
+    \midrule
+    全图读取 & 2\,784.2 & 2\,723.8 & 608.52 & 705.5 \\
+    逐窗重开 & 1\,663.9 & 1\,427.8 & 1.49 & 121.6 \\
+    逐窗共享句柄 & 1\,043.0 & 1\,025.2 & 1.49 & 133.9 \\
+    外包窗口 & 1\,317.3 & 1\,227.1 & 112.13 & 269.8 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+在两台工作节点用 exactextract 0.3.0 对照原生 NDVI 的分数面积统计\citep{exactextract}。有效触碰像元整数计数须完全相等；exactextract 的默认 \texttt{count} 指覆盖分数和。E27 的覆盖分数和与加权和采用相对、绝对容差各 $10^{-6}$，均值相对容差为 $10^{-6}$、绝对容差为 $10^{-9}$。891 条配对含三次重复，跨场景去重后为 288 个资产--格网组合，其中 56 个有有效值，来自三份 NDVI COG 中的两份；另有 11 个逐像元相交样本通过。本批两路计时边界和几何复用方式不同，仅作数值验证与分段诊断，不作首算性能比较。
+
+E32 从同一已投影多边形和同一已打开 COG 起算。两路共用预热流程并各自重算覆盖，将准备、读取、归约与四字段输出计时，不含开文件、投影、预热与核验。六个节点--负载组各八轮，160 次配对的整数计数全部相等，三个浮点字段均满足相对、绝对容差各 $10^{-6}$；6 个逐像元抽核和 6 个空或覆盖外对照也通过。20 个节点内非空资产--格网组合跨节点去重后为 16 个，来自三份不同内容的 COG。两节点共享一份影像且部分地理范围重合，不能把重复轮次或节点副本当作独立地域样本。
+
+每轮组耗时为 3 或 4 个多边形分别计算的耗时之和，不是库级批处理。按 .13 稀疏、父子格重叠、高掩膜及 .14 同序，项目/外部组耗时中位数依次为 22.76/3.86、31.77/4.31、39.68/5.73、23.79/4.25、33.26/4.74、40.10/6.13 ms。逐轮将项目组耗时除以 exactextract 组耗时后，各组比值中位数的范围为 5.53--7.39，全部组--轮的观测范围为 4.97--8.41。两路均值的最大绝对差为 $5.94\times10^{-11}$。本批在文件和 GDAL 缓存未清除、无覆盖权重复用的条件下，exactextract 首算更快；不能外推至冷盘、正式 API 或状态复用路径。
+
+四路复用消融在两个真实 Landsat 样本上共进行 280 次执行，逐像元核验通过。读取路径相同，并逐轮取只复用几何、只复用统计中的较快者作为基线。结果列于表~\ref{tab:reuse-evaluation}。同布局新增变量和内容替换能同时利用几何与统计的既有状态。新增影像使用新布局时，旧统计可用，新的空间映射仍要构建。首次请求没有可复用状态，主样本比全量重算的中位数高约 4.5\%。这些时间描述执行阶段，计入请求读算、协调与写回。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{读算执行的联合复用消融，每场景五轮配对}
+  \label{tab:reuse-evaluation}
+  \begin{tabularx}{.95\textwidth}{@{}Xrrr@{}}
+    \toprule
+    真实场景 & 主样本加速 & 留出样本加速 & 可复用条件 \\
+    \midrule
+    同布局新增反照率 & 1.77 & 1.44 & 旧统计与同布局几何 \\
+    同布局替换内容   & 1.76 & 1.46 & 未替换统计与同布局几何 \\
+    追加时相 & 1.01 & 1.61 & 新布局或混合布局 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+正式统计接口另在 D0-M 和 D2 上通过 60 次请求。双工作节点 D2 的全量重算、读取已发布结果和仅计算新增时相分别为 397.3、45.2 和 221.3 ms，工作节点读取调用为 92、0 和 22 次。它说明定位后可以选择不同的统计执行路径。正式多变量请求也可以取回已发布统计，宽查询的统计目录查询及行转换占用明显。正式计划响应大小见表~\ref{tab:formal-location}，已有统计返回对应另一种输出对象。
+
+\subsection{版本发布、目录与部署边界}
+\label{sec:version-publication}
+
+版本失效涉及计算开始至写回间的状态变化。隔离目录回放中，旧切片或范围任务可以覆盖较新的结果；在发布事务中锁定登记行并比较摘要可拒绝迟到结果。目录正常重启后再次核对了当前切片摘要及统计值。进一步在隔离三节点上，让两台 worker 返回旧任务结果，在协调器写入前暂停并提交 HTTP 替换。40 次试验中，现行路径的 20 次旧发布均可见；10 次切片替换的旧统计与当前版本统计不同。事务挡住 20 次旧请求并允许随后 20 次当前版本发布。范围组通过显式同步工作节点只验证事务拦截，不等价于同 ID 编辑的数值验收。
+
+用三种裁剪比例对照同 ID 更改与以新 ID 登记同一几何：编辑只登记至协调器时，六次查询均因工作节点已有同 ID 的旧范围而拒绝。将相同的新范围显式同步至两台 worker 后，六次同 ID 查询仍返回旧值，而新 ID 得到不同统计。例如某格的有效像元从 599 降为 251，同 ID 仍返回 599。现行工作节点权重缓存未包含范围摘要，因此协调器的发布校验不能代替工作节点的几何失效。本文不把同 ID 编辑的分布式数值正确性视为已完成能力。
+
+正式部署的 COG 和 PostgreSQL 分别管理像元和目录。表~\ref{tab:catalog-performance}给出关系目录与列式目录的对照。列式快照的广域批查和存储体积较小，PostgreSQL 的点查和区域过滤延迟较低。两者采用不同的连接与写入路径，追加时间反映该批次中各自的会话或文件操作。栅格小窗口对照在本地存储上展开。同布局双时相双变量的 48 窗读取中，256 分块 COG 与分片 Zarr v3 分别约为 79.67 和 2\,580.05 ms，检查窗口的像元和掩膜哈希一致。文件组织和读取库影响本地访问时间，定位结果仍由相同空间布局和坐标规则决定。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{十万记录目录的定位查询与维护对照}
+  \label{tab:catalog-performance}
+  \begin{tabularx}{.9\textwidth}{@{}Xrr@{}}
+    \toprule
+    指标 & PostgreSQL & DuckDB/Parquet \\
+    \midrule
+    点查 P50/P95（ms） & 1.79 / 4.98 & 5.69 / 6.89 \\
+    区域过滤 P50/P95（ms） & 3.45 / 4.57 & 12.13 / 13.81 \\
+    广域批查 P50/P95（ms） & 248.45 / 350.33 & 54.26 / 68.36 \\
+    追加操作用时（ms） & 116.59 & 10.28 \\
+    含新增记录的目录大小（B） & 10\,272\,768 & 377\,956 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{讨论}
+\label{sec:cube-discussion}
+
+\subsection{空间组织与定位代价}
+
+将格网编码解释为边界后，可以先将空间关系定位到共享布局，再通过实际的时相与变量关联定位资产。窗口索引的体积收益来自消除重复映射，定位的时间收益取决于消除的映射计算在整个请求中的占比。真实 D2、合成目录与 rHEALPix 的对照呈现了不同的比例。接口中还存在目录往返和结果构造，因而同一分组计划可以同时减少存储和响应大小，却仍有较高的端到端定位延迟。
+
+统一的定位计划为本地访问提供了明确边界。原生窗口、波段与资产归属一旦确定，工作节点便可按资产分别处理物理分块和有效性掩膜。共同空间布局决定能否沿用几何，资产和区域版本决定能否沿用已有统计。两种关联共同约束变更的影响范围。数据定位实验度量前者从组织到计划的效果，读算与版本试验检验后者在增量场景中的正确性和收益。
+
+\subsection{适用条件}
+
+正式定位对照覆盖在线 H3 接口，其他格网来自研究对照。真实数据来自 Landsat 7/8，跨传感器叠加应重新识别严格布局。索引体积按各方法独有数据统计。批量窗口对照分为只读回放与隔离三节点 HTTP 试验，事务校验和等量新增也在隔离环境执行，不据此宣称在线部署已启用这些优化或具备崩溃恢复能力。
+
+\section{本章小结}
+\label{sec:cube-summary}
+
+本章以格网、时相和变量定义观测切片，以严格空间布局关联原生资产和窗口。共享布局使真实 D2 的窗口表缩减约 70.7\%，布局空间树相对资产空间树的定位配对中位加速为 1.19--1.95 倍。等量追加的隔离三节点实验得到与全量重建相同的目录和计划，因子化减小了在线响应体。逐窗查询抵消了持久窗口的收益，改用批查后在隔离对照中快于相同输出的按需推导。分数面积统计与独立工具在整数计数上完全一致，聚合量在预设容差内一致。同边界首算复测显示 exactextract 在本批软件栈和固定输入上更快，配对组中位比为 5.53--7.39 倍；该负结果不外推到其他软件栈、传感器或正式 API。条件状态复用收益仍按四路复用消融单独报告。双工作节点竞争实验量化了发布拦截，并区分了协调器版本校验与范围权重失效的边界。

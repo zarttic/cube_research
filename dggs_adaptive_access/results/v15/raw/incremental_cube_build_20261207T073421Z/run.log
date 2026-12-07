@@ -1,0 +1,2 @@
+existing_layout 14.17x {'correct': True, 'full_reads': 6, 'incremental_reads': 3, 'prior_hits': 3, 'valid_pixels': 1653, 'incoming_valid_pixels': 12}
+new_layout 4.24x {'correct': True, 'full_reads': 6, 'incremental_reads': 3, 'prior_hits': 3, 'valid_pixels': 3381, 'incoming_valid_pixels': 1740}

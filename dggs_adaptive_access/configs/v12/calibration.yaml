@@ -1,0 +1,104 @@
+seed: 20261201
+data:
+  cog_dir: data/cog
+  inventory_dir: data/inventory
+  grid_dir: data/grid
+  queries_dir: manifests/v12/calibration
+  tile_dir: data/grid/tiles
+  aoi_file: data/inventory/aoi.geojson
+  aoi_inset: 0.12
+  nodata_patch: true
+  scenes:
+    cols: 3
+    rows: 3
+    width: 2048
+    height: 2048
+    pixel: 30
+    overlap: 256
+    crs: EPSG:32652
+    origin:
+    - 500000
+    - 5000000
+    textures:
+    - gradient
+    - noise
+    - constant
+    - gradient
+    - noise
+    - gradient
+    - constant
+    - noise
+    - gradient
+  years:
+  - 2000
+  - 2001
+  - 2002
+  - 2003
+  - 2004
+  - 2005
+  - 2006
+  - 2007
+  - 2008
+  - 2009
+  - 2010
+  - 2011
+  - 2012
+  - 2013
+  - 2014
+  - 2015
+  - 2016
+  - 2017
+  - 2018
+  - 2019
+  - 2020
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  variables:
+  - NDVI
+  - TGSI
+  - Albedo
+  - Desertification
+cog:
+  blocksize: 512
+  compression: DEFLATE
+grid:
+  system: h3
+  resolution: 8
+query:
+  scenarios:
+  - continuous
+  - clustered
+  - scattered
+  - repeated
+  sizes:
+  - 10
+  - 50
+  - 100
+  - 500
+  - 1000
+  independent_batches: 2
+  calibration_fraction: 0.5
+  pixel_rule: center
+execution:
+  methods:
+  - B3
+  - B5
+  - B6
+  - Ours
+  - OursV2
+  threads: 1
+  memory_budget_mib: 256
+  gdal_cache_mib: 32
+  cache_mode: process_cold_fadvise
+  drop_page_cache: true
+  repeats: 3
+  calibration_repeats: 2
+  b11_k: 8
+  b5_ratio: 1.25
+  ours_margin_ms: 1.0
+  ours_max_read_amp: 2.0
+output:
+  root: results/v12/calibration

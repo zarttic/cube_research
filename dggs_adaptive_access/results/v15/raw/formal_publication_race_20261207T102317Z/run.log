@@ -1,0 +1,7 @@
+usage: profile_formal_publication_race.py [-h] --pg-bin PG_BIN --manifest
+                                          MANIFEST --out OUT [--rounds ROUNDS]
+                                          [--slices SLICES] [--cells CELLS]
+                                          [--scenarios SCENARIOS]
+                                          [--arms ARMS] [--cases CASES]
+                                          [--timeout TIMEOUT]
+profile_formal_publication_race.py: error: the following arguments are required: --pg-bin

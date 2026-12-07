@@ -1,0 +1,922 @@
+{
+  "storage_run_sha256": "f37ddd8fb8db66b247d15dbbd6efe4b8828863d9a99dd0318178a88a03f277b2",
+  "api": "http://127.0.0.1:8101",
+  "cases": [
+    {
+      "dataset": "D0_M",
+      "placement": "w13",
+      "case": "native",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D0_M-w13",
+        "cells": [
+          "8830049449fffff",
+          "8830222299fffff",
+          "88302225adfffff",
+          "8830222ca7fffff",
+          "8830222ee9fffff",
+          "883022358dfffff",
+          "883022371dfffff",
+          "883022a0c1fffff",
+          "883022a295fffff",
+          "883022ac57fffff",
+          "883022adebfffff",
+          "883022b509fffff"
+        ],
+        "periods": [
+          "2000",
+          "2008",
+          "2016",
+          "2025"
+        ]
+      },
+      "flat_sha256": "0c7aeba9dabced2b0aa6c518636db879006ed5acb77dd71d696707c4e891d66d",
+      "requests": 96,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_fbd897ee404044a99888a88b0ea9bb40",
+          "wall_ms": 641.7883634567261,
+          "facts": 96,
+          "workers": {
+            "http://127.0.0.1:18201": 96
+          },
+          "stats": {
+            "totalMs": 157.04530000220984,
+            "planMs": 2.602640073746443,
+            "readMs": 122.72668280638754,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_de29a89e20f643a38fac7730b22b093c",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 157.04530000220984,
+                    "planMs": 2.602640073746443,
+                    "readMs": 122.72668280638754,
+                    "openCalls": 8.0,
+                    "readCalls": 32.0,
+                    "pixelsRead": 8388608.0,
+                    "requiredBlocks": 32.0,
+                    "plannedBlocks": 32.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "c7fcb3b3b24082eafcf11ea75b4242684ff44edcb9937c10f9f092237c31b0f2",
+      "median_wall_ms": 641.7883634567261
+    },
+    {
+      "dataset": "D0_M",
+      "placement": "w13",
+      "case": "mixed",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D0_M-w13",
+        "cells": [
+          "873004944ffffff",
+          "8830049449fffff",
+          "8830222299fffff",
+          "88302225adfffff"
+        ],
+        "periods": [
+          "2000",
+          "2008",
+          "2016",
+          "2025"
+        ]
+      },
+      "flat_sha256": "5471467aef2f5cde8fb3199928702c6913c58d6b1761c73af3e57cea1da33913",
+      "requests": 32,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_c41e3614cf16403b8a3764cd93da35f3",
+          "wall_ms": 495.19368447363377,
+          "facts": 32,
+          "workers": {
+            "http://127.0.0.1:18201": 32
+          },
+          "stats": {
+            "totalMs": 70.18560997676104,
+            "planMs": 0.8468790911138058,
+            "readMs": 40.26107024401426,
+            "openCalls": 8.0,
+            "readCalls": 16.0,
+            "pixelsRead": 4194304.0,
+            "requiredBlocks": 16.0,
+            "plannedBlocks": 16.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_3825cdef00384b7ea8f54280dad7317d",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 70.18560997676104,
+                    "planMs": 0.8468790911138058,
+                    "readMs": 40.26107024401426,
+                    "openCalls": 8.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "771d3d9e9eb586b4cb261e9facc307ccb09e2203b594f3471493e481705b7dbf",
+      "median_wall_ms": 495.19368447363377
+    },
+    {
+      "dataset": "D0_M",
+      "placement": "w13_w14",
+      "case": "native",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D0_M-w13_w14",
+        "cells": [
+          "8830049449fffff",
+          "8830222299fffff",
+          "88302225adfffff",
+          "8830222ca7fffff",
+          "8830222ee9fffff",
+          "883022358dfffff",
+          "883022371dfffff",
+          "883022a0c1fffff",
+          "883022a295fffff",
+          "883022ac57fffff",
+          "883022adebfffff",
+          "883022b509fffff"
+        ],
+        "periods": [
+          "2000",
+          "2008",
+          "2016",
+          "2025"
+        ]
+      },
+      "flat_sha256": "84176d05e58986452ecc51f0675a073f9c907614316f712a3a36378914dcf127",
+      "requests": 96,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_43e00d5844f14539a0612b544fc34c34",
+          "wall_ms": 692.0134797692299,
+          "facts": 96,
+          "workers": {
+            "http://127.0.0.1:18201": 48,
+            "http://127.0.0.1:18202": 48
+          },
+          "stats": {
+            "totalMs": 145.6062818178907,
+            "planMs": 2.5498635368421674,
+            "readMs": 96.36518207844347,
+            "openCalls": 8.0,
+            "readCalls": 32.0,
+            "pixelsRead": 8388608.0,
+            "requiredBlocks": 32.0,
+            "plannedBlocks": 32.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_e17cc2bc8d0d41f08430d14989d6a449",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 85.37930401507765,
+                    "planMs": 1.2159199686720967,
+                    "readMs": 63.627992174588144,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_8463a68b5b0d4b51aeeb7cfe97247a6d",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 60.22697780281305,
+                    "planMs": 1.3339435681700706,
+                    "readMs": 32.737189903855324,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 4194304.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "ef57312a593f24315f5467b42942da46f07d17d8263c2624b14e4db4886a961d",
+      "median_wall_ms": 692.0134797692299
+    },
+    {
+      "dataset": "D0_M",
+      "placement": "w13_w14",
+      "case": "mixed",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D0_M-w13_w14",
+        "cells": [
+          "873004944ffffff",
+          "8830049449fffff",
+          "8830222299fffff",
+          "88302225adfffff"
+        ],
+        "periods": [
+          "2000",
+          "2008",
+          "2016",
+          "2025"
+        ]
+      },
+      "flat_sha256": "3ec64c0b4f7c142d3279f3f5eca43df9c9c0b55e3952734e3121ba0cb7aa96b3",
+      "requests": 32,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_5744baf8239741d684c3e8e29f152aed",
+          "wall_ms": 662.7249643206596,
+          "facts": 32,
+          "workers": {
+            "http://127.0.0.1:18201": 16,
+            "http://127.0.0.1:18202": 16
+          },
+          "stats": {
+            "totalMs": 90.06867941934615,
+            "planMs": 0.9786369046196342,
+            "readMs": 46.13838286604732,
+            "openCalls": 8.0,
+            "readCalls": 16.0,
+            "pixelsRead": 4194304.0,
+            "requiredBlocks": 16.0,
+            "plannedBlocks": 16.0,
+            "chosen": [
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ],
+              [
+                [
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_33d05e4609ef473f84847ee362c9b1b9",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 53.934130002744496,
+                    "planMs": 0.4912180593237281,
+                    "readMs": 32.69167093094438,
+                    "openCalls": 4.0,
+                    "readCalls": 8.0,
+                    "pixelsRead": 2097152.0,
+                    "requiredBlocks": 8.0,
+                    "plannedBlocks": 8.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_a25889fc02224bf39d68c4741f39110f",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 36.13454941660166,
+                    "planMs": 0.48741884529590607,
+                    "readMs": 13.44671193510294,
+                    "openCalls": 4.0,
+                    "readCalls": 8.0,
+                    "pixelsRead": 2097152.0,
+                    "requiredBlocks": 8.0,
+                    "plannedBlocks": 8.0,
+                    "chosen": [
+                      [
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "a88df07289613bbb707022ae8e1d1740623a39051de412f6e93e27c94668cf03",
+      "median_wall_ms": 662.7249643206596
+    },
+    {
+      "dataset": "D2",
+      "placement": "w13",
+      "case": "native",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D2-w13",
+        "cells": [
+          "8830201041fffff",
+          "8830202d51fffff",
+          "88302065a7fffff",
+          "8830207535fffff",
+          "8830208759fffff",
+          "883020b199fffff",
+          "8830214239fffff",
+          "8830215a97fffff",
+          "883022b591fffff",
+          "8830252917fffff",
+          "8830256029fffff",
+          "8830257109fffff"
+        ],
+        "periods": [
+          "2018",
+          "2019",
+          "2020",
+          "2021"
+        ]
+      },
+      "flat_sha256": "4836826f3ecb47c3cf409b82e60499b2503c16011a575b04e08426a95eca9116",
+      "requests": 96,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_ee391b13c0b648e29f941b2fd1bd652e",
+          "wall_ms": 558.9087679982185,
+          "facts": 96,
+          "workers": {
+            "http://127.0.0.1:18201": 96
+          },
+          "stats": {
+            "totalMs": 163.82546594832093,
+            "planMs": 3.843361046165228,
+            "readMs": 131.57794380094856,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_dcd20935813443b5bd48d52ef85a7c20",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 163.82546594832093,
+                    "planMs": 3.843361046165228,
+                    "readMs": 131.57794380094856,
+                    "openCalls": 8.0,
+                    "readCalls": 92.0,
+                    "pixelsRead": 5311860.0,
+                    "requiredBlocks": 104.0,
+                    "plannedBlocks": 104.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "a581e217bf21016be0cf5656cac54c82676a3c204849077adf8ff01c9d43e008",
+      "median_wall_ms": 558.9087679982185
+    },
+    {
+      "dataset": "D2",
+      "placement": "w13",
+      "case": "mixed",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D2-w13",
+        "cells": [
+          "873020104ffffff",
+          "8830201041fffff",
+          "8830202d51fffff",
+          "88302065a7fffff"
+        ],
+        "periods": [
+          "2018",
+          "2019",
+          "2020",
+          "2021"
+        ]
+      },
+      "flat_sha256": "86c98603d734b10256a38c5e34a7fdee8e5705d3d6268b38e6566973f5b9c03c",
+      "requests": 32,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_51bdbc4d2486486a91ae5c96ff317f91",
+          "wall_ms": 825.1273557543755,
+          "facts": 32,
+          "workers": {
+            "http://127.0.0.1:18201": 32
+          },
+          "stats": {
+            "totalMs": 87.73391507565975,
+            "planMs": 1.4764040242880583,
+            "readMs": 56.84505798853934,
+            "openCalls": 8.0,
+            "readCalls": 30.0,
+            "pixelsRead": 1624056.0,
+            "requiredBlocks": 30.0,
+            "plannedBlocks": 30.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_d15e57a70fec40f6ac3926365421d330",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 87.73391507565975,
+                    "planMs": 1.4764040242880583,
+                    "readMs": 56.84505798853934,
+                    "openCalls": 8.0,
+                    "readCalls": 30.0,
+                    "pixelsRead": 1624056.0,
+                    "requiredBlocks": 30.0,
+                    "plannedBlocks": 30.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "1b934fb3e13601d26009e3877bcdb10f45354ebd8a7d30810ff423a90821db21",
+      "median_wall_ms": 825.1273557543755
+    },
+    {
+      "dataset": "D2",
+      "placement": "w13_w14",
+      "case": "native",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D2-w13_w14",
+        "cells": [
+          "8830201041fffff",
+          "8830202d51fffff",
+          "88302065a7fffff",
+          "8830207535fffff",
+          "8830208759fffff",
+          "883020b199fffff",
+          "8830214239fffff",
+          "8830215a97fffff",
+          "883022b591fffff",
+          "8830252917fffff",
+          "8830256029fffff",
+          "8830257109fffff"
+        ],
+        "periods": [
+          "2018",
+          "2019",
+          "2020",
+          "2021"
+        ]
+      },
+      "flat_sha256": "8f3e1421996e6f53c16ea8fe61e0a86a2a21636aa58284a8f725b9a623779f85",
+      "requests": 96,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_f42846d0cbf14dcab58d8aa0443cb7ab",
+          "wall_ms": 782.4398167431355,
+          "facts": 96,
+          "workers": {
+            "http://127.0.0.1:18201": 48,
+            "http://127.0.0.1:18202": 48
+          },
+          "stats": {
+            "totalMs": 198.59460520092398,
+            "planMs": 4.311694414354861,
+            "readMs": 146.06989466119558,
+            "openCalls": 8.0,
+            "readCalls": 92.0,
+            "pixelsRead": 5311860.0,
+            "requiredBlocks": 104.0,
+            "plannedBlocks": 104.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_d5e486ac421443d59035215ccea830fe",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 93.2882750639692,
+                    "planMs": 2.0325860241428018,
+                    "readMs": 69.98008687514812,
+                    "openCalls": 4.0,
+                    "readCalls": 48.0,
+                    "pixelsRead": 46032.0,
+                    "requiredBlocks": 58.0,
+                    "plannedBlocks": 58.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_bc040f939b0c476c87870c130feb37e8",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 105.30633013695478,
+                    "planMs": 2.279108390212059,
+                    "readMs": 76.08980778604746,
+                    "openCalls": 4.0,
+                    "readCalls": 44.0,
+                    "pixelsRead": 5265828.0,
+                    "requiredBlocks": 46.0,
+                    "plannedBlocks": 46.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "c2a2f73deab5cfb1d422df0918f968330db76b2da1a7b621321e36e8f0bdae0f",
+      "median_wall_ms": 782.4398167431355
+    },
+    {
+      "dataset": "D2",
+      "placement": "w13_w14",
+      "case": "mixed",
+      "query": {
+        "productId": "exp-storage-20261204T055212Z-D2-w13_w14",
+        "cells": [
+          "873020104ffffff",
+          "8830201041fffff",
+          "8830202d51fffff",
+          "88302065a7fffff"
+        ],
+        "periods": [
+          "2018",
+          "2019",
+          "2020",
+          "2021"
+        ]
+      },
+      "flat_sha256": "0a90b3135af8b0ac1389d9ee7e84f7e849cf0730e12199297cf1adcc0bad580e",
+      "requests": 32,
+      "runs": [
+        {
+          "repeat": 0,
+          "id": "run_3f786974200c4943964cf8f4d0420af6",
+          "wall_ms": 766.8746337294579,
+          "facts": 32,
+          "workers": {
+            "http://127.0.0.1:18201": 16,
+            "http://127.0.0.1:18202": 16
+          },
+          "stats": {
+            "totalMs": 98.15340093337,
+            "planMs": 1.3280657585710287,
+            "readMs": 53.939390811137855,
+            "openCalls": 8.0,
+            "readCalls": 30.0,
+            "pixelsRead": 1624056.0,
+            "requiredBlocks": 30.0,
+            "plannedBlocks": 30.0,
+            "chosen": [
+              [
+                [
+                  "window:independent",
+                  "window:independent",
+                  "window:independent",
+                  "window:independent"
+                ]
+              ],
+              [
+                [
+                  "window:independent",
+                  "block:block-dedup",
+                  "window:independent",
+                  "block:block-dedup"
+                ]
+              ]
+            ],
+            "remoteRuns": [
+              {
+                "worker": "http://127.0.0.1:18201",
+                "run": {
+                  "id": "run_fb9133987ab049e4b7874ef51a4c1a0e",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 53.203779039904475,
+                    "planMs": 0.5409910809248686,
+                    "readMs": 32.139482791535556,
+                    "openCalls": 4.0,
+                    "readCalls": 16.0,
+                    "pixelsRead": 34128.0,
+                    "requiredBlocks": 16.0,
+                    "plannedBlocks": 16.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "window:independent",
+                        "window:independent",
+                        "window:independent"
+                      ]
+                    ]
+                  }
+                }
+              },
+              {
+                "worker": "http://127.0.0.1:18202",
+                "run": {
+                  "id": "run_e2809ab5c14d4ba595f229e3f4c40615",
+                  "status": "SUCCEEDED",
+                  "stats": {
+                    "totalMs": 44.94962189346552,
+                    "planMs": 0.7870746776461601,
+                    "readMs": 21.7999080196023,
+                    "openCalls": 4.0,
+                    "readCalls": 14.0,
+                    "pixelsRead": 1589928.0,
+                    "requiredBlocks": 14.0,
+                    "plannedBlocks": 14.0,
+                    "chosen": [
+                      [
+                        "window:independent",
+                        "block:block-dedup",
+                        "window:independent",
+                        "block:block-dedup"
+                      ]
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fact_sha256": "00e2201aae59e3e5daae20954e2166eeb425ada9e9468a34f61a1e7a1ae0b5ee",
+      "median_wall_ms": 766.8746337294579
+    }
+  ],
+  "health": {
+    "http://127.0.0.1:8101": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sand_platform/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 14,
+        "slices": 177,
+        "layouts": 16,
+        "scopes": 2,
+        "windows": 1144,
+        "facts": 64445,
+        "workerSlices": 36
+      }
+    },
+    "http://127.0.0.1:18201": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 5,
+        "slices": 26,
+        "layouts": 11,
+        "scopes": 0,
+        "windows": 132,
+        "facts": 312,
+        "workerSlices": 0
+      },
+      "node": "w13",
+      "host": "slave01"
+    },
+    "http://127.0.0.1:18202": {
+      "ok": true,
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "method": "OursV2",
+      "limits": {
+        "maxCells": 512,
+        "maxRequests": 20000
+      },
+      "counts": {
+        "products": 3,
+        "slices": 10,
+        "layouts": 7,
+        "scopes": 0,
+        "windows": 85,
+        "facts": 121,
+        "workerSlices": 0
+      },
+      "node": "w14",
+      "host": "slave02"
+    }
+  }
+}

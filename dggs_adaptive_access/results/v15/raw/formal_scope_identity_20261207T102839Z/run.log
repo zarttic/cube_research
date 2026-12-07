@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_formal_scope_identity.py", line 109, in <module>
+    main()
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_formal_scope_identity.py", line 84, in main
+    replaced, replaced_ms = facts(client, fixture, original_id)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/profile_formal_scope_identity.py", line 37, in facts
+    data, elapsed, _ = call(client, "/v1/cells/stats", payload)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liyajun/projects/cube_research/dggs_adaptive_access/scripts/formal_cube_experiment.py", line 70, in call
+    raise RuntimeError(f"{path} HTTP {response.status_code}: {body.get('code')} {body.get('message')}")
+RuntimeError: /v1/cells/stats HTTP 409: CUBE_SCOPE_CONFLICT 范围 e28_scope_9ffd56250fbd 已存在且几何不同；请使用新的范围 ID。

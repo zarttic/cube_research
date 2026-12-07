@@ -1,0 +1,30 @@
+\documentclass[UTF8,zihao=-4,fontset=none,a4paper,oneside,openany]{ctexbook}
+\usepackage[left=3.10cm,right=2.60cm,top=2.75cm,bottom=2.60cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,setspace}
+\usepackage[font=small,labelsep=quad]{caption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\setCJKmainfont[AutoFakeBold=2]{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{2em}
+\onehalfspacing
+\pagestyle{plain}
+\ctexset{
+  chapter={format=\centering\sffamily\bfseries\zihao{-2},beforeskip=0pt,afterskip=22pt},
+  section={format=\sffamily\bfseries\zihao{4}},
+  subsection={format=\sffamily\bfseries\zihao{-4}}
+}
+\hypersetup{pdftitle={基于离散全球格网的遥感时空数据立方体构建与访问优化}}
+\begin{document}
+\setcounter{chapter}{2}% 独立预览示例，合并总论文后由学校模板编号。
+\input{chapter-cube}
+\IfFileExists{gbt7714-numeric.bst}
+  {\bibliographystyle{gbt7714-numeric}}
+  {\bibliographystyle{gbt7714-numerical}}
+{\raggedright\bibliography{references}}
+\end{document}

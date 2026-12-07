@@ -1,8 +1,0 @@
-{"type": "manifest", "postgresql": "14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)", "catalog_sha256": "17c7093a351527aa0c00378e1d181b59efd6e35431205456f72900a305464cf6", "source_sha256": "c78fc37de02ba68e73639a098925c4505cb7ebde5c3b0831572988a8e656f568", "fixture": "synthetic field values, real CubeCatalog methods"}
-{"case": "reopen", "correct": true, "values": {"8830201041fffff": 0.25, "8830201043fffff": 0.75}}
-{"case": "sequential_slice_replace", "correct": true, "values": {"8830201041fffff": 0.45, "8830201043fffff": 0.55}}
-{"case": "late_slice_publication", "correct": false, "previous_content": "v1", "active_content": "v2", "expected": [0.45, 0.55], "observed": {"8830201041fffff": 0.25, "8830201043fffff": 0.75}}
-{"case": "sequential_scope_replace", "correct": true, "values": {"8830201041fffff": 0.35, "8830201043fffff": 0.65}}
-{"case": "late_scope_publication", "correct": false, "previous_scope": "a42a6b016e51e052d73a10964e422e33bdae12daf72406371c241057087d4688", "active_scope": "9d43a170f966f93eb2a479de20b1929285affe0f11911df7025809aecc833cae", "expected": [0.35, 0.65], "observed": {"8830201041fffff": 0.45, "8830201043fffff": 0.55}}
-{"case": "transaction_rollback", "correct": true, "values": {"8830201041fffff": 0.45, "8830201043fffff": 0.55}}
-{"case": "concurrent_distinct_cells", "correct": true, "wall_ms": 22.590195760130882, "values": {"8830201041fffff": 0.3, "8830201043fffff": 0.6}}

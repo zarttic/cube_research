@@ -1,14 +1,22 @@
-# DGGS 遥感时空数据立方体
+# DGGS 遥感数据立方体：单机基线
 
-本项目以离散全球格网（DGGS）组织多时相、多变量遥感观测。格网和空间布局关联原生像元，查询经候选筛选、分组规划、窗口或数据块读取，最终返回原生像元或分区统计。
+`main` 保留最小可复现链路：生成合成 COG → 建立资产清单与 H3 到原生窗口的关系 → 生成工作负载 → 校准并比较窗口读取策略。格网仅用于定位，不重采样像元。基准用同一批窗口和掩膜验证各方法的输出，再比较耗时、读调用和估计解码量。
 
-| 要找什么 | 从哪里开始 |
-|---|---|
-| 五项研究成果、技术路线与尚待验证的问题 | [研究路线](docs/研究路线.md) |
-| 实验怎么做、结果怎样、能写到论文什么程度 | [实验记录](docs/实验记录.md) |
-| 正式三节点配置、测试和批次复现 | [复现与运行](docs/复现与运行.md) |
-| 工程接口、实验代码及历史报告 | [研究工程](dggs_adaptive_access/README.md) · [归档索引](dggs_adaptive_access/reports/README.md) |
-| 硕士论文核心章节 | [论文目录说明](thesis/README.md) · [PDF 预览](thesis/chapter-preview.pdf) |
-| 工作和归档约定 | [AGENTS.md](AGENTS.md) |
+本分支无需真实影像、数据库、SSH 或线上服务。论文、E01–E32、v14/v15 扩展和正式部署证据位于 `research/thesis`，同级工作树为 `../cube_research-thesis`。原工作区和历史初始快照保存在 `snapshot/original`。本分支不包含实验归档，不应拿冒烟输出替代论文数字。
 
-正式服务由 `.16` 协调、`.13/.14` 执行。正式存储目前使用 COG 和 PostgreSQL，研究对照覆盖其他目录及影像后端。后续结果从 [实验记录](docs/实验记录.md) 追加。历史计划、阶段报告和冻结清单从 [归档索引](dggs_adaptive_access/reports/README.md) 查阅。
+## 快速复现
+
+需要 Python 3.11 或以上。从仓库根目录执行：
+
+```bash
+cd dggs_adaptive_access
+python3 -m venv .venv
+.venv/bin/python -m pip install -e . pytest
+.venv/bin/python -m pytest -q -p no:cacheprovider
+bash scripts/run_pilot.sh configs/smoke.yaml
+```
+
+[smoke.yaml](dggs_adaptive_access/configs/smoke.yaml) 只生成四份小栅格并跑两种工作负载。完整原单机配置为 [pilot.yaml](dggs_adaptive_access/configs/pilot.yaml)，会生成 936 份 COG，运行与存储开销明显更高。运行产物写入本工作树的 `dggs_adaptive_access/data/`、`results/` 和 `reports/`，不会进入 Git。
+
+- [研究实现](dggs_adaptive_access/src/dggs_aa/) · [测试](dggs_adaptive_access/tests/)
+- `dggs-aa --help` 列出本分支的单机命令；`prepare`、`calibrate`、`benchmark`、`summary` 也可分别运行。

@@ -1,0 +1,55 @@
+seed: 20261201
+
+data:
+  cog_dir: data/smoke/cog
+  inventory_dir: data/smoke/inventory
+  grid_dir: data/smoke/grid
+  queries_dir: data/smoke/queries
+  tile_dir: data/smoke/grid/tiles
+  aoi_file: data/smoke/inventory/aoi.geojson
+  aoi_inset: 0.12
+  nodata_patch: true
+  scenes:
+    cols: 2
+    rows: 1
+    width: 256
+    height: 256
+    pixel: 30
+    overlap: 32
+    crs: EPSG:32652
+    origin: [500000, 5000000]
+    textures: [gradient, noise]
+  years: [2000, 2001]
+  variables: [NDVI]
+
+cog:
+  blocksize: 128
+  compression: DEFLATE
+
+grid:
+  system: h3
+  resolution: 8
+
+query:
+  scenarios: [continuous, repeated]
+  sizes: [8]
+  independent_batches: 2
+  calibration_fraction: 0.5
+  pixel_rule: center
+
+execution:
+  methods: [B0, B10, B3, B4, B11, B5, B6, Ours]
+  threads: 1
+  memory_budget_mib: 256
+  gdal_cache_mib: 32
+  cache_mode: warm
+  drop_page_cache: false
+  repeats: 1
+  calibration_repeats: 1
+  b11_k: 8
+  b5_ratio: 1.25
+  ours_margin_ms: 1.0
+  ours_max_read_amp: 2.0
+
+output:
+  root: results/smoke

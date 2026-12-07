@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "<string>", line 116, in <module>
-  File "<string>", line 44, in choose_valid_cell
-ValueError: LC08_L2SP_119030_20210810_02_T2_Albedo: no valid H3 sample cell found

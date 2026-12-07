@@ -1,1 +1,0 @@
-{"kind": "manifest", "manifest_sha256": "0bc848200dd32d3b214bc7ffe6623c6627d997b79bd9e7780d570d0024e96fa8", "source_sha256": "d790ba6eb58d238e6d60df2adef7bf8d870d431001b11099d7c599f41be0fce6", "postgres": "initdb (PostgreSQL) 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)", "workers": {"10.136.1.13": "http://127.0.0.1:44295", "10.136.1.14": "http://127.0.0.1:60421"}}

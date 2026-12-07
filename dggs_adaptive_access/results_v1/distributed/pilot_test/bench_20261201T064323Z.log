@@ -1,8 +1,0 @@
-start 20261201T064323Z node=inspur-PR2510R methods=['B3', 'B6', 'Ours'] queries=2
-continuous_n50_b1 rep0 B6 remote=6u 6292229B ok=True
-continuous_n50_b1 rep0 Ours remote=10u 317210B ok=True
-continuous_n50_b1 rep0 B3 remote=50u 187124B ok=True
-clustered_n10_b1 rep0 B3 remote=10u 37635B ok=True
-clustered_n10_b1 rep0 B6 remote=3u 3146290B ok=True
-clustered_n10_b1 rep0 Ours remote=2u 281175B ok=True
-done rows=6

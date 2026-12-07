@@ -1,7 +1,0 @@
-Looking in indexes: https://mirrors.aliyun.com/pypi/simple
-Collecting s2sphere
-  Downloading https://mirrors.aliyun.com/pypi/packages/49/fc/be2251ac7ee75e725027b107ab14d161d829aaac22362f75eaabc859bfba/s2sphere-0.2.5-py2.py3-none-any.whl (23 kB)
-Collecting future>=0.15 (from s2sphere)
-  Downloading https://mirrors.aliyun.com/pypi/packages/da/71/ae30dadffc90b9006d77af76b393cb9dfbfc9629f339fc1574a1c52e6806/future-1.0.0-py3-none-any.whl (491 kB)
-Installing collected packages: future, s2sphere
-Successfully installed future-1.0.0 s2sphere-0.2.5

@@ -7,7 +7,7 @@
 | `OUTLINE.md` | 期刊稿提纲、题目候选、一句话贡献、主张账本、图表计划、审稿风险 | 草案（PROVISIONAL） |
 | `POSITIONING.md` | 与 gdalcubes / ODC / DGGS 路线的定位段与公平对照协议 | 草案，外部系统能力待核实 |
 | `stats/paired_ci.py` | 从冻结 JSONL 重算配对效应量、自助 CI、符号检验 | 可执行 |
-| `stats/paired_ci.csv` | 40 行完整统计（9 个实验/条件族） | 已生成 |
+| `stats/paired_ci.csv` | 40 行完整统计（8 个实验族） | 已生成 |
 | `stats/PAIRED_CI.md` | 同一结果的可读表与解释边界 | 已生成 |
 | `stats/PAPER_TABLE.md` | 论文主表（T2）候选，含与正文的一致性核验 | 已生成 |
 | `stats/provenance.json` | 输入 SHA256、脚本 SHA256、Python/numpy 版本、随机种子 | 已生成 |

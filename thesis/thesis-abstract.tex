@@ -1,0 +1,23 @@
+\chapter{摘要}
+
+多时相、多变量遥感影像通常按场景存放。将影像统一重采样到同一格网便于数组运算，但会改变后续查询所用的采样单元。对于需要原生像元和有效性掩膜的查询，如何在不改写源影像的条件下建立统一空间索引，并避免在影像追加和重复查询时重建相同的窗口，是本文研究的问题。
+
+本文将离散全球格网用作遥感时空数据立方体的逻辑空间维，将原生空间布局、物理分块和资产版本分别组织。严格对齐的影像共享格网到原生窗口的映射；查询联合筛选布局、时相和变量，并按布局输出分组读取计划。工作节点从原生影像计算分数面积统计。几何权重和统计结果分别按各自的版本依赖复用，并以事务内版本检查防止过期结果写入。
+
+实验使用真实 Landsat 产品与合成目录，分别评估窗口组织、计划定位、像元统计和版本更新。在真实 Landsat 目录中，相比逐资产组织，同字段窗口表的体积降低约 70.7\%。在隔离三节点上，从 153 条资产的基态等量追加 9 条资产时，两类布局场景的最终目录和展开计划均与重建一致；相对重登全部 162 条切片，同布局和新布局追加的登记加首查配对中位加速分别为 11.98 倍和 10.54 倍。在另一个隔离 HTTP 对照中，逐窗查库慢于同输出的按需推导；对已建窗的重复查询，批量查窗在两种目录状态下的配对中位加速分别为 2.78 倍和 2.44 倍。同起止边界且不复用权重的 NDVI 小窗对照中，160 次计时配对的统计结果通过等价性校验，六组中本原型耗时除以 exactextract 耗时的配对中位数为 5.53--7.39。版本替换试验验证了隔离发布校验对迟到结果的拦截，也暴露出现行同标识范围更新的传播和缓存失效问题。
+
+结果表明，保留原生影像的收益主要来自共享空间映射、减少目录往返和有条件地复用已有统计，而非加速每次首次计算。这些收益应按布局重合度、窗口查找方式、资产与范围版本，以及实际部署条件分别判断。
+
+\noindent\textbf{关键词：}离散全球格网；遥感数据立方体；原生像元；查询规划；分区统计
+
+\chapter{Abstract}
+
+Multitemporal, multivariable remote sensing imagery is commonly stored as separate scenes. Resampling scenes onto a common grid simplifies array operations but changes the sampling units available to subsequent queries. This thesis investigates how to provide a common spatial reference for queries that require native pixels and validity masks, while avoiding redundant window construction during asset ingestion and repeated access.
+
+The proposed approach uses a discrete global grid system as the logical spatial dimension of a remote sensing data cube. It represents native spatial layouts, physical blocks, and asset versions separately. Strictly aligned assets share the mapping from grid regions to native raster windows. Query planning combines spatial, temporal, and variable predicates and groups read requests by layout. Workers compute fractional-area zonal statistics from the native rasters. Geometry weights and statistics have distinct reuse conditions, and a transactional version check is designed to prevent stale results from being published.
+
+The evaluation uses real Landsat products and synthetic catalogs. For the real Landsat catalog, the shared window table was approximately 70.7\% smaller than the corresponding per-asset table. In an isolated three-node experiment, adding nine assets to a catalog of 153 produced the same final catalog and expanded plans as a full rebuild. For existing-layout and new-layout additions, the paired median speedups for registration plus initial planning were $11.98\times$ and $10.54\times$ relative to re-registering all 162 slices. In a separate isolated HTTP comparison, individual window lookups were slower than on-demand derivation with equivalent plans. For repeated queries with stored windows, batching yielded paired median speedups of $2.78\times$ and $2.44\times$ in the two catalog states. With matched timing boundaries in small NDVI windows and no weight reuse, the two implementations returned equivalent statistics in all 160 timed pairs; the groupwise median ratios of the prototype's time to exactextract's time ranged from 5.53 to 7.39. Version-replacement trials confirmed that an isolated publication check blocked late results and identified propagation and cache invalidation problems when a region was edited under the same identifier.
+
+The observed benefits come from shared spatial mappings, fewer catalog round trips, and conditional reuse of existing statistics, rather than a faster initial calculation in every case. The results are conditional on layout overlap, lookup strategy, asset and region versions, and the evaluation environment.
+
+\noindent\textbf{Keywords:} discrete global grid system; remote sensing data cube; native pixels; query planning; zonal statistics

@@ -30,3 +30,6 @@ __pycache__/
 /thesis/*.out
 /thesis/*.synctex.gz
 /thesis/*.toc
+/thesis/*.xdv
+/thesis/*.lof
+/thesis/*.lot

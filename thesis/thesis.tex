@@ -1,0 +1,33 @@
+\documentclass[UTF8,zihao=-4,fontset=none,a4paper,oneside,openany]{ctexbook}
+\input{thesis-preamble}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+  \centering
+  \vspace*{.22\textheight}
+  {\zihao{-2}\sffamily 硕士学位论文\par}
+  \vspace{2.8em}
+  {\zihao{2}\sffamily\bfseries \thesistitle\par}
+  \vspace{1.6em}
+  {\large \thesisenglishtitle\par}
+\end{titlepage}
+\frontmatter
+\hypersetup{pageanchor=true}
+
+\input{thesis-abstract}
+\tableofcontents
+\listoffigures
+\listoftables
+
+\mainmatter
+\input{chapter-introduction}
+\input{chapter-background}
+\input{chapter-cube}
+\input{chapter-evaluation}
+\input{chapter-conclusion}
+
+\appendix
+\input{appendix-reproduction}
+\backmatter
+\thesisreferences
+\end{document}

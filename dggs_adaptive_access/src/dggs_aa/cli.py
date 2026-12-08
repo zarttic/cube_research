@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 from .core import ensure_dir, load_config, read_json, save_assets_csv
@@ -128,6 +129,30 @@ def cmd_prepare(args) -> None:
     cmd_queries(args)
 
 
+def cmd_cube(args) -> None:
+    from .cube import Cube, assets_from_manifest
+
+    if args.command in {"cube-build", "cube-append"}:
+        assets = list(assets_from_manifest(args.manifest))
+        if args.command == "cube-build":
+            cells = read_json(args.manifest)["cells"]
+            with Cube.create(args.db, cells, mode=args.mode) as cube:
+                result = cube.append(assets)
+        else:
+            with Cube.open(args.db) as cube:
+                result = cube.append(assets)
+    else:
+        query = (args.cells, args.years, args.variables)
+        with Cube.open(args.db) as cube:
+            if args.output == "stats":
+                result = cube.stats(*query, reuse=args.reuse)
+            elif args.output == "factored":
+                result = cube.factor_plan(*query)
+            else:
+                result = cube.plan(*query, lookup=args.lookup)
+    print(json.dumps(result, ensure_ascii=False, allow_nan=False))
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="dggs_aa")
     ap.add_argument("--config", default="configs/pilot.yaml")
@@ -178,6 +203,22 @@ def main(argv: list[str] | None = None) -> None:
     p.set_defaults(func=cmd_physical)
 
     sub.add_parser("summary", parents=[common]).set_defaults(func=cmd_summary)
+
+    for command in ("cube-build", "cube-append", "cube-query"):
+        p = sub.add_parser(command)
+        p.add_argument("--db", type=Path, required=True)
+        p.set_defaults(func=cmd_cube)
+        if command == "cube-query":
+            p.add_argument("--cells", nargs="+", required=True)
+            p.add_argument("--years", nargs="+", type=int, required=True)
+            p.add_argument("--variables", nargs="+", required=True)
+            p.add_argument("--output", choices=("expanded", "factored", "stats"), default="expanded")
+            p.add_argument("--lookup", choices=("batch", "points"), default="batch")
+            p.add_argument("--reuse", action="store_true", help="reuse or persist immutable statistics (stats only)")
+        else:
+            p.add_argument("--manifest", type=Path, required=True)
+            if command == "cube-build":
+                p.add_argument("--mode", choices=("flat", "shared"), default="shared")
 
     args = ap.parse_args(argv)
     args.func(args)

@@ -1,0 +1,426 @@
+{
+  "one": {
+    "serial": {
+      "milliseconds": {
+        "wall_ms": 120.249307,
+        "plan_ms": 1.3517130000000002,
+        "dispatch_ms": 118.7550445,
+        "merge_ms": 0.13469
+      },
+      "paired_vs_serial": 1.0,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 61.94975692778826,
+          "open_ms": 15.753072686493397,
+          "read_ms": 32.79470559209585,
+          "reduce_ms": 0.28939777985215187,
+          "rpc_ms": 63.4005315,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 418.0,
+          "response_bytes": 501.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 53.47073741722852,
+          "open_ms": 19.96762549970299,
+          "read_ms": 22.13606657460332,
+          "reduce_ms": 0.2942498540505767,
+          "rpc_ms": 55.118741,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 379.0,
+          "response_bytes": 486.5
+        }
+      }
+    },
+    "parallel": {
+      "milliseconds": {
+        "wall_ms": 65.7026575,
+        "plan_ms": 1.428101,
+        "dispatch_ms": 64.0821425,
+        "merge_ms": 0.130862
+      },
+      "paired_vs_serial": 1.8613082159270071,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 61.80321704596281,
+          "open_ms": 17.256985418498516,
+          "read_ms": 32.69575070589781,
+          "reduce_ms": 0.2973428927361965,
+          "rpc_ms": 63.572143999999994,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 418.0,
+          "response_bytes": 502.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 51.706761529203504,
+          "open_ms": 17.37190259154886,
+          "read_ms": 23.12034001806751,
+          "reduce_ms": 0.29344961512833834,
+          "rpc_ms": 53.196540999999996,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 379.0,
+          "response_bytes": 487.5
+        }
+      }
+    },
+    "batch": {
+      "milliseconds": {
+        "wall_ms": 62.5342675,
+        "plan_ms": 1.0117444999999998,
+        "dispatch_ms": 61.369592999999995,
+        "merge_ms": 0.136237
+      },
+      "paired_vs_serial": 2.0328626261031943,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 58.80744708701968,
+          "open_ms": 15.905150212347507,
+          "read_ms": 32.134194392710924,
+          "reduce_ms": 0.2972758375108242,
+          "rpc_ms": 60.245900000000006,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 418.0,
+          "response_bytes": 500.5
+        },
+        "10.136.1.13": {
+          "wall_ms": 53.890513023361564,
+          "open_ms": 19.144201010931283,
+          "read_ms": 22.81350106932223,
+          "reduce_ms": 0.29260781593620777,
+          "rpc_ms": 55.5965275,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 379.0,
+          "response_bytes": 487.0
+        }
+      }
+    },
+    "grouped": {
+      "milliseconds": {
+        "wall_ms": 63.09716,
+        "plan_ms": 0.9884625,
+        "dispatch_ms": 61.982397,
+        "merge_ms": 0.1338105
+      },
+      "paired_vs_serial": 1.9684862573484427,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 60.075507033616304,
+          "open_ms": 15.202920883893967,
+          "read_ms": 31.367944087833166,
+          "reduce_ms": 0.30770571902394295,
+          "rpc_ms": 61.555454,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 416.0,
+          "response_bytes": 502.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 52.88561648922041,
+          "open_ms": 19.477595575153828,
+          "read_ms": 21.860959997866303,
+          "reduce_ms": 0.29234745306894183,
+          "rpc_ms": 54.641674,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 377.0,
+          "response_bytes": 487.0
+        }
+      }
+    },
+    "factored": {
+      "milliseconds": {
+        "wall_ms": 62.4345835,
+        "plan_ms": 0.521954,
+        "dispatch_ms": 61.6456055,
+        "merge_ms": 0.2230525
+      },
+      "paired_vs_serial": 1.9711130348672903,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 59.76710794493556,
+          "open_ms": 14.398482162505388,
+          "read_ms": 34.13383336737752,
+          "reduce_ms": 0.30210288241505623,
+          "rpc_ms": 61.163015,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 224.0,
+          "response_bytes": 501.5
+        },
+        "10.136.1.13": {
+          "wall_ms": 51.61405599210411,
+          "open_ms": 18.73497193446383,
+          "read_ms": 22.422710375394672,
+          "reduce_ms": 0.291858974378556,
+          "rpc_ms": 53.1805655,
+          "opens": 6.0,
+          "reads": 6.0,
+          "hits": 0.0,
+          "request_bytes": 185.0,
+          "response_bytes": 486.5
+        }
+      }
+    },
+    "warm": {
+      "milliseconds": {
+        "wall_ms": 2.2840975,
+        "plan_ms": 0.514524,
+        "dispatch_ms": 1.5884785,
+        "merge_ms": 0.175581
+      },
+      "paired_vs_serial": 54.13642013212372,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 0.013612210750579834,
+          "open_ms": 0.0,
+          "read_ms": 0.0,
+          "reduce_ms": 0.0,
+          "rpc_ms": 0.951232,
+          "opens": 0.0,
+          "reads": 0.0,
+          "hits": 6.0,
+          "request_bytes": 223.0,
+          "response_bytes": 460.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 0.018160033505409956,
+          "open_ms": 0.0,
+          "read_ms": 0.0,
+          "reduce_ms": 0.0,
+          "rpc_ms": 1.0810255,
+          "opens": 0.0,
+          "reads": 0.0,
+          "hits": 6.0,
+          "request_bytes": 184.0,
+          "response_bytes": 445.0
+        }
+      }
+    }
+  },
+  "six": {
+    "serial": {
+      "milliseconds": {
+        "wall_ms": 250.632809,
+        "plan_ms": 5.880832,
+        "dispatch_ms": 244.6787,
+        "merge_ms": 0.4213715
+      },
+      "paired_vs_serial": 1.0,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 124.08686708658934,
+          "open_ms": 15.437526628375053,
+          "read_ms": 89.49125837534666,
+          "reduce_ms": 1.7448174767196178,
+          "rpc_ms": 126.660083,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2275.0,
+          "response_bytes": 2227.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 117.02779598999768,
+          "open_ms": 19.935444928705692,
+          "read_ms": 79.74846509750932,
+          "reduce_ms": 1.5655695460736752,
+          "rpc_ms": 119.03276650000001,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2041.0,
+          "response_bytes": 2136.5
+        }
+      }
+    },
+    "parallel": {
+      "milliseconds": {
+        "wall_ms": 136.24921,
+        "plan_ms": 6.973262500000001,
+        "dispatch_ms": 129.34958,
+        "merge_ms": 0.372301
+      },
+      "paired_vs_serial": 1.8569801298030844,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 125.40897959843278,
+          "open_ms": 15.79016400501132,
+          "read_ms": 89.87182285636663,
+          "reduce_ms": 1.6119033098220825,
+          "rpc_ms": 127.59723,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2275.0,
+          "response_bytes": 2227.5
+        },
+        "10.136.1.13": {
+          "wall_ms": 113.42824657913297,
+          "open_ms": 19.281168468296528,
+          "read_ms": 76.53080602176487,
+          "reduce_ms": 1.5618129982613027,
+          "rpc_ms": 115.697491,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2041.0,
+          "response_bytes": 2136.5
+        }
+      }
+    },
+    "batch": {
+      "milliseconds": {
+        "wall_ms": 134.2462505,
+        "plan_ms": 2.455914,
+        "dispatch_ms": 131.7300505,
+        "merge_ms": 0.37133499999999997
+      },
+      "paired_vs_serial": 1.910982931078629,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 124.67477191239595,
+          "open_ms": 14.229410327970982,
+          "read_ms": 93.06560596451163,
+          "reduce_ms": 1.6754199750721455,
+          "rpc_ms": 126.6974495,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2275.0,
+          "response_bytes": 2227.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 120.49008352914825,
+          "open_ms": 19.678799086250365,
+          "read_ms": 84.24462622497231,
+          "reduce_ms": 1.5298189828172326,
+          "rpc_ms": 122.30758399999999,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2041.0,
+          "response_bytes": 2137.0
+        }
+      }
+    },
+    "grouped": {
+      "milliseconds": {
+        "wall_ms": 129.73344300000002,
+        "plan_ms": 2.1986115,
+        "dispatch_ms": 126.81270749999999,
+        "merge_ms": 0.40940200000000004
+      },
+      "paired_vs_serial": 1.9782696487217346,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 124.64930908754468,
+          "open_ms": 15.093961730599403,
+          "read_ms": 92.07122214138508,
+          "reduce_ms": 1.6407943330705166,
+          "rpc_ms": 126.299572,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2273.0,
+          "response_bytes": 2227.5
+        },
+        "10.136.1.13": {
+          "wall_ms": 113.44445100985467,
+          "open_ms": 18.95374752348289,
+          "read_ms": 76.46949717309326,
+          "reduce_ms": 1.5666164690628648,
+          "rpc_ms": 115.636435,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 2039.0,
+          "response_bytes": 2137.5
+        }
+      }
+    },
+    "factored": {
+      "milliseconds": {
+        "wall_ms": 130.2196545,
+        "plan_ms": 0.512428,
+        "dispatch_ms": 129.119306,
+        "merge_ms": 0.576837
+      },
+      "paired_vs_serial": 1.9243164612055619,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 121.92075932398438,
+          "open_ms": 13.708445709198713,
+          "read_ms": 88.4107407182455,
+          "reduce_ms": 1.6280114650726318,
+          "rpc_ms": 123.46954149999999,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 421.0,
+          "response_bytes": 2227.5
+        },
+        "10.136.1.13": {
+          "wall_ms": 120.44113251613453,
+          "open_ms": 19.893570453859866,
+          "read_ms": 81.96626353310421,
+          "reduce_ms": 1.5174148138612509,
+          "rpc_ms": 122.06815449999999,
+          "opens": 6.0,
+          "reads": 36.0,
+          "hits": 0.0,
+          "request_bytes": 382.0,
+          "response_bytes": 2137.0
+        }
+      }
+    },
+    "warm": {
+      "milliseconds": {
+        "wall_ms": 2.667847,
+        "plan_ms": 0.41356400000000004,
+        "dispatch_ms": 1.7870345,
+        "merge_ms": 0.4712535
+      },
+      "paired_vs_serial": 92.29203379539271,
+      "per_worker_median": {
+        "10.136.1.14": {
+          "wall_ms": 0.04700664430856705,
+          "open_ms": 0.0,
+          "read_ms": 0.0,
+          "reduce_ms": 0.0,
+          "rpc_ms": 1.111237,
+          "opens": 0.0,
+          "reads": 0.0,
+          "hits": 36.0,
+          "request_bytes": 420.0,
+          "response_bytes": 2185.0
+        },
+        "10.136.1.13": {
+          "wall_ms": 0.05128502380102873,
+          "open_ms": 0.0,
+          "read_ms": 0.0,
+          "reduce_ms": 0.0,
+          "rpc_ms": 1.197876,
+          "opens": 0.0,
+          "reads": 0.0,
+          "hits": 36.0,
+          "request_bytes": 381.0,
+          "response_bytes": 2095.5
+        }
+      }
+    }
+  }
+}

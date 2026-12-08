@@ -1,0 +1,2419 @@
+{
+  "assets": [
+    {
+      "id": "LC08_L2SP_119032_20200722_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        7881,
+        7751
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_119032_20200722_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          375585.0,
+          4346085.0,
+          608115.0,
+          4582515.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 124249347,
+        "height": 7881,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7751,
+        "year": 2020
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "654de4692d85d19fbe442ca81387b99137d0432a804ab890e875bb22eeaf0b87",
+      "sha256_expected": "654de4692d85d19fbe442ca81387b99137d0432a804ab890e875bb22eeaf0b87",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2020
+    },
+    {
+      "id": "LC08_L2SP_119032_20200722_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        7881,
+        7751
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_119032_20200722_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          375585.0,
+          4346085.0,
+          608115.0,
+          4582515.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 123464390,
+        "height": 7881,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7751,
+        "year": 2020
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "b30e76c371fdb934bee69ee9d5510e137de8db047cf5a6dd8098d3ab0b0bf012",
+      "sha256_expected": "b30e76c371fdb934bee69ee9d5510e137de8db047cf5a6dd8098d3ab0b0bf012",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2020
+    },
+    {
+      "id": "LC08_L2SP_119032_20200722_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        7881,
+        7751
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_119032_20200722_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          375585.0,
+          4346085.0,
+          608115.0,
+          4582515.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 123194985,
+        "height": 7881,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          375585.0,
+          0.0,
+          -30.0,
+          4582515.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7751,
+        "year": 2020
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_119032_20200722_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "51ad40866a0815f7e84369e0eedd809beca2c51335da5dd1e17d80b9adbfb7c5",
+      "sha256_expected": "51ad40866a0815f7e84369e0eedd809beca2c51335da5dd1e17d80b9adbfb7c5",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2020
+    },
+    {
+      "id": "LC08_L2SP_119032_20200807_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        7871,
+        7741
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_119032_20200807_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          376785.0,
+          4346085.0,
+          609015.0,
+          4582215.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 66720716,
+        "height": 7871,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7741,
+        "year": 2020
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "310b071f74f01b8f2b17d942e06940dd79836b41f24bb3153786d607adfc25f6",
+      "sha256_expected": "310b071f74f01b8f2b17d942e06940dd79836b41f24bb3153786d607adfc25f6",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2020
+    },
+    {
+      "id": "LC08_L2SP_119032_20200807_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        7871,
+        7741
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_119032_20200807_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          376785.0,
+          4346085.0,
+          609015.0,
+          4582215.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 65954328,
+        "height": 7871,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7741,
+        "year": 2020
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "842cb586c0f5b56e4bc5507caa0691054eb9c9eaab375b751a2c168477289518",
+      "sha256_expected": "842cb586c0f5b56e4bc5507caa0691054eb9c9eaab375b751a2c168477289518",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2020
+    },
+    {
+      "id": "LC08_L2SP_119032_20200807_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        7871,
+        7741
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_119032_20200807_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          376785.0,
+          4346085.0,
+          609015.0,
+          4582215.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 66058678,
+        "height": 7871,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          376785.0,
+          0.0,
+          -30.0,
+          4582215.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7741,
+        "year": 2020
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_119032_20200807_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "2c78d751932cbaff4aded695489c734205d4dd62a57dc742b20954089bce8399",
+      "sha256_expected": "2c78d751932cbaff4aded695489c734205d4dd62a57dc742b20954089bce8399",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2020
+    },
+    {
+      "id": "LC08_L2SP_120032_20180809_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7841
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20180809_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243885.0,
+          4346085.0,
+          479115.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 140534055,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7841,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "5e9851085108db0f06f0b4b20aedba68ba15bca836fdb937e84b1a112c36bfc7",
+      "sha256_expected": "5e9851085108db0f06f0b4b20aedba68ba15bca836fdb937e84b1a112c36bfc7",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_120032_20180809_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7841
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20180809_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243885.0,
+          4346085.0,
+          479115.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 134443409,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7841,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "81037b1e09d5818379906f1d3fca87d35a80afdb1190993cbe2eb307d75e66f2",
+      "sha256_expected": "81037b1e09d5818379906f1d3fca87d35a80afdb1190993cbe2eb307d75e66f2",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_120032_20180809_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7841
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20180809_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243885.0,
+          4346085.0,
+          479115.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 133916388,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243885.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7841,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20180809_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "3fd38932752c8852b25b1604682717f56ca80c9b9acec3022e628835b2c1fb67",
+      "sha256_expected": "3fd38932752c8852b25b1604682717f56ca80c9b9acec3022e628835b2c1fb67",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_120032_20180825_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7831
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20180825_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243585.0,
+          4346085.0,
+          478515.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 136876022,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7831,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "774ed094adba70538119423665d8536b1e864360995b860e34fc3444b862c730",
+      "sha256_expected": "774ed094adba70538119423665d8536b1e864360995b860e34fc3444b862c730",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_120032_20180825_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7831
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20180825_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243585.0,
+          4346085.0,
+          478515.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 130470264,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7831,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "6e0fdabb1ac0fcaa2cb2a1ef4f835cb9a1e8bd3f1ceabfb648e7b3b68aac47ff",
+      "sha256_expected": "6e0fdabb1ac0fcaa2cb2a1ef4f835cb9a1e8bd3f1ceabfb648e7b3b68aac47ff",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_120032_20180825_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7831
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20180825_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243585.0,
+          4346085.0,
+          478515.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 129272035,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7831,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20180825_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "b5b49511c188f767348973aef1101f0de240906e044bf5271993af7c73868a52",
+      "sha256_expected": "b5b49511c188f767348973aef1101f0de240906e044bf5271993af7c73868a52",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121031_20180816_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7921
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20180816_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          393015.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 123777616,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7921,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "55b44d2c85addb85cfa541869a6a5f926ed77101c12585ab6a88f316ad36b13f",
+      "sha256_expected": "55b44d2c85addb85cfa541869a6a5f926ed77101c12585ab6a88f316ad36b13f",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121031_20180816_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7921
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20180816_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          393015.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 122900913,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7921,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "7a7c236179bb6b60b694047152a0949d0ddd1eda2ad00685c69941357ea42be5",
+      "sha256_expected": "7a7c236179bb6b60b694047152a0949d0ddd1eda2ad00685c69941357ea42be5",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121031_20180816_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7921
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20180816_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          393015.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 122624463,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7921,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20180816_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "957b8e7c297f0270927a783ee7a509ff3626828e1b2d2afef1c2d8de645df0c4",
+      "sha256_expected": "957b8e7c297f0270927a783ee7a509ff3626828e1b2d2afef1c2d8de645df0c4",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121031_20190819_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7911
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20190819_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          392715.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 95785518,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7911,
+        "year": 2019
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "7104fc202daa9ae148d206986fae2a354e80a643d9020629332458c1464b03f0",
+      "sha256_expected": "7104fc202daa9ae148d206986fae2a354e80a643d9020629332458c1464b03f0",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2019
+    },
+    {
+      "id": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7911
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20190819_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          392715.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 95391807,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7911,
+        "year": 2019
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "820f4d65274b6b90cb64aa5df4c6f47ac6d81ca614a3e228b7b00cd1c12b2bed",
+      "sha256_expected": "820f4d65274b6b90cb64aa5df4c6f47ac6d81ca614a3e228b7b00cd1c12b2bed",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2019
+    },
+    {
+      "id": "LC08_L2SP_121031_20190819_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7911
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20190819_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          392715.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 95620092,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7911,
+        "year": 2019
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20190819_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "27aeb1df39282fec609fa87f7cfdcf221ce83e01e1b95d0c580e75366bf31f09",
+      "sha256_expected": "27aeb1df39282fec609fa87f7cfdcf221ce83e01e1b95d0c580e75366bf31f09",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2019
+    },
+    {
+      "id": "LC08_L2SP_121032_20180816_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20180816_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625785.0,
+          4352085.0,
+          853515.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 129287551,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7591,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "6d3d5106bbc7f3a97995962bbad216b80578731e965776224e87b3f05896a686",
+      "sha256_expected": "6d3d5106bbc7f3a97995962bbad216b80578731e965776224e87b3f05896a686",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121032_20180816_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20180816_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625785.0,
+          4352085.0,
+          853515.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 127853740,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7591,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "7837d92deef42e9b93dfbad844481651e2eb346e5c5ccf63d4bbff2ed3fff3a0",
+      "sha256_expected": "7837d92deef42e9b93dfbad844481651e2eb346e5c5ccf63d4bbff2ed3fff3a0",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121032_20180816_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20180816_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625785.0,
+          4352085.0,
+          853515.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 127220004,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625785.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7591,
+        "year": 2018
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20180816_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "b082c2baa1e9668e3fef93490f17611c526741ef0589c9a75b3a63480b20e3be",
+      "sha256_expected": "b082c2baa1e9668e3fef93490f17611c526741ef0589c9a75b3a63480b20e3be",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2018
+    },
+    {
+      "id": "LC08_L2SP_121032_20210808_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20210808_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625185.0,
+          4352085.0,
+          852915.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 85403811,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20210808_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7591,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20210808_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "5773d06f660e0df6c0799734eca577c3610c81efe4c1c103a82a1f77b453273b",
+      "sha256_expected": "5773d06f660e0df6c0799734eca577c3610c81efe4c1c103a82a1f77b453273b",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121032_20210808_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20210808_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625185.0,
+          4352085.0,
+          852915.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 82811192,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20210808_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7591,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20210808_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "74970b956ffa2f0b496b3b6c9969f3eb301686784e2ca13e33c9180b41d09e91",
+      "sha256_expected": "74970b956ffa2f0b496b3b6c9969f3eb301686784e2ca13e33c9180b41d09e91",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121032_20210808_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20210808_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625185.0,
+          4352085.0,
+          852915.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 81354667,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20210808_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7591,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20210808_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "234c5bc8c5a1008bcd0e386247579aba65cbcea63fb8fe4340f8d3b22f675110",
+      "sha256_expected": "234c5bc8c5a1008bcd0e386247579aba65cbcea63fb8fe4340f8d3b22f675110",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121032_20210824_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20210824_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625185.0,
+          4352085.0,
+          852915.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 48758103,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20210824_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7591,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20210824_02_T1_Albedo.tif",
+      "phase": "base",
+      "sha256": "466c9bc4cb902cb4a78d29f78575db318ea3d4549d5ef70adc8b4d396a74c5a2",
+      "sha256_expected": "466c9bc4cb902cb4a78d29f78575db318ea3d4549d5ef70adc8b4d396a74c5a2",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121032_20210824_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20210824_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625185.0,
+          4352085.0,
+          852915.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 47622532,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20210824_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7591,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20210824_02_T1_NDVI.tif",
+      "phase": "base",
+      "sha256": "699a8f01a5f56b12d7564bc0b7d52dd1b3967c409bfcaf03ad411f634bb8c629",
+      "sha256_expected": "699a8f01a5f56b12d7564bc0b7d52dd1b3967c409bfcaf03ad411f634bb8c629",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121032_20210824_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        7721,
+        7591
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121032_20210824_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          625185.0,
+          4352085.0,
+          852915.0,
+          4583715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 47812584,
+        "height": 7721,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          625185.0,
+          0.0,
+          -30.0,
+          4583715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121032_20210824_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7591,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121032_20210824_02_T1_TGSI.tif",
+      "phase": "base",
+      "sha256": "0133afa64a44c486093599e7b7d456656f139ce8ed963c07932056098250bbd3",
+      "sha256_expected": "0133afa64a44c486093599e7b7d456656f139ce8ed963c07932056098250bbd3",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_120032_20190812_02_T2_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7831
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20190812_02_T2_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243585.0,
+          4346085.0,
+          478515.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 71162954,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7831,
+        "year": 2019
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_Albedo.tif",
+      "phase": "same",
+      "sha256": "d42739a1ef4dd1cb4cce5cddfaf87e5abf23f90844aaa4e8ef88ce203af2b8ee",
+      "sha256_expected": "d42739a1ef4dd1cb4cce5cddfaf87e5abf23f90844aaa4e8ef88ce203af2b8ee",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2019
+    },
+    {
+      "id": "LC08_L2SP_120032_20190812_02_T2_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7831
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20190812_02_T2_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243585.0,
+          4346085.0,
+          478515.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 74492532,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7831,
+        "year": 2019
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_NDVI.tif",
+      "phase": "same",
+      "sha256": "10042dcf2574c849fd202a39d71943fb924b4fb800269582778fa1133e0e2935",
+      "sha256_expected": "10042dcf2574c849fd202a39d71943fb924b4fb800269582778fa1133e0e2935",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2019
+    },
+    {
+      "id": "LC08_L2SP_120032_20190812_02_T2_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        7961,
+        7831
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_120032_20190812_02_T2_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          243585.0,
+          4346085.0,
+          478515.0,
+          4584915.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 72392017,
+        "height": 7961,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          243585.0,
+          0.0,
+          -30.0,
+          4584915.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7831,
+        "year": 2019
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_120032_20190812_02_T2_TGSI.tif",
+      "phase": "same",
+      "sha256": "fbcb8843e2422ca9d36c25c3e82b5bf6da34c5868aae4502bbbb1145420b1e7b",
+      "sha256_expected": "fbcb8843e2422ca9d36c25c3e82b5bf6da34c5868aae4502bbbb1145420b1e7b",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2019
+    },
+    {
+      "id": "LC08_L2SP_121031_20210723_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7911
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20210723_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          392715.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 96052999,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 7911,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_Albedo.tif",
+      "phase": "same",
+      "sha256": "1314bb31634ad0e53f0383f9be91f906ed575f6ab5115d98109282026be2b4d2",
+      "sha256_expected": "1314bb31634ad0e53f0383f9be91f906ed575f6ab5115d98109282026be2b4d2",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121031_20210723_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7911
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20210723_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          392715.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 97144096,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 7911,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_NDVI.tif",
+      "phase": "same",
+      "sha256": "b8ba5c845b91663d18115dd70ae2611fa1d91dd46ae8c74ad2270d44f88471aa",
+      "sha256_expected": "b8ba5c845b91663d18115dd70ae2611fa1d91dd46ae8c74ad2270d44f88471aa",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2021
+    },
+    {
+      "id": "LC08_L2SP_121031_20210723_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        8031,
+        7911
+      ],
+      "metadata": {
+        "asset_id": "LC08_L2SP_121031_20210723_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          155385.0,
+          4505685.0,
+          392715.0,
+          4746615.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 96507843,
+        "height": 8031,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          155385.0,
+          0.0,
+          -30.0,
+          4746615.0
+        ],
+        "uri": "data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 7911,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LC08_L2SP_121031_20210723_02_T1_TGSI.tif",
+      "phase": "same",
+      "sha256": "a880bd6a6396e747bf6d2bf20dfdc48b9bdb62769ada9b38d495c9f1144e03c8",
+      "sha256_expected": "a880bd6a6396e747bf6d2bf20dfdc48b9bdb62769ada9b38d495c9f1144e03c8",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2021
+    },
+    {
+      "id": "LE07_L2SP_119031_20210717_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        7191,
+        8231
+      ],
+      "metadata": {
+        "asset_id": "LE07_L2SP_119031_20210717_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          392085.0,
+          4518285.0,
+          639015.0,
+          4734015.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 58945344,
+        "height": 7191,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        "uri": "data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 8231,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_Albedo.tif",
+      "phase": "new",
+      "sha256": "574ada735e9c9ae4ee32117dd3d5504e7162dd30f456d0a2568e941e6d3a7618",
+      "sha256_expected": "574ada735e9c9ae4ee32117dd3d5504e7162dd30f456d0a2568e941e6d3a7618",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2021
+    },
+    {
+      "id": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        7191,
+        8231
+      ],
+      "metadata": {
+        "asset_id": "LE07_L2SP_119031_20210717_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          392085.0,
+          4518285.0,
+          639015.0,
+          4734015.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 57700068,
+        "height": 7191,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        "uri": "data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 8231,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_NDVI.tif",
+      "phase": "new",
+      "sha256": "9920e299b7116d688bad8af1b4a0781d52324fc1f551fa06f3c3f81b237e3a65",
+      "sha256_expected": "9920e299b7116d688bad8af1b4a0781d52324fc1f551fa06f3c3f81b237e3a65",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2021
+    },
+    {
+      "id": "LE07_L2SP_119031_20210717_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32651
+        ],
+        [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        7191,
+        8231
+      ],
+      "metadata": {
+        "asset_id": "LE07_L2SP_119031_20210717_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          392085.0,
+          4518285.0,
+          639015.0,
+          4734015.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32651",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 57663726,
+        "height": 7191,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          392085.0,
+          0.0,
+          -30.0,
+          4734015.0
+        ],
+        "uri": "data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 8231,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LE07_L2SP_119031_20210717_02_T1_TGSI.tif",
+      "phase": "new",
+      "sha256": "2f41d816998ae0326be9c5dc157daaae6e664e03fa29a3eaa13ae46e18877a84",
+      "sha256_expected": "2f41d816998ae0326be9c5dc157daaae6e664e03fa29a3eaa13ae46e18877a84",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2021
+    },
+    {
+      "id": "LE07_L2SP_122030_20210807_02_T1_Albedo",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          542985.0,
+          0.0,
+          -30.0,
+          4892715.0
+        ],
+        7101,
+        8141
+      ],
+      "metadata": {
+        "asset_id": "LE07_L2SP_122030_20210807_02_T1_Albedo",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          542985.0,
+          4679685.0,
+          787215.0,
+          4892715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 99176168,
+        "height": 7101,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          542985.0,
+          0.0,
+          -30.0,
+          4892715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LE07_L2SP_122030_20210807_02_T1_Albedo.tif",
+        "variable": "Albedo",
+        "width": 8141,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LE07_L2SP_122030_20210807_02_T1_Albedo.tif",
+      "phase": "new",
+      "sha256": "a9ef74873118efd3334e7b041569529b5f701d34a3e661f02f8b6bd52d24ab63",
+      "sha256_expected": "a9ef74873118efd3334e7b041569529b5f701d34a3e661f02f8b6bd52d24ab63",
+      "sha256_ok": true,
+      "variable": "Albedo",
+      "year": 2021
+    },
+    {
+      "id": "LE07_L2SP_122030_20210807_02_T1_NDVI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          542985.0,
+          0.0,
+          -30.0,
+          4892715.0
+        ],
+        7101,
+        8141
+      ],
+      "metadata": {
+        "asset_id": "LE07_L2SP_122030_20210807_02_T1_NDVI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          542985.0,
+          4679685.0,
+          787215.0,
+          4892715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 100395004,
+        "height": 7101,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          542985.0,
+          0.0,
+          -30.0,
+          4892715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LE07_L2SP_122030_20210807_02_T1_NDVI.tif",
+        "variable": "NDVI",
+        "width": 8141,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LE07_L2SP_122030_20210807_02_T1_NDVI.tif",
+      "phase": "new",
+      "sha256": "bae27eb101d8a25d18b58ec7cf7cd499f7b143f3316cff3996f8bdb5d0f0ca40",
+      "sha256_expected": "bae27eb101d8a25d18b58ec7cf7cd499f7b143f3316cff3996f8bdb5d0f0ca40",
+      "sha256_ok": true,
+      "variable": "NDVI",
+      "year": 2021
+    },
+    {
+      "id": "LE07_L2SP_122030_20210807_02_T1_TGSI",
+      "layout": [
+        [
+          "EPSG",
+          32650
+        ],
+        [
+          30.0,
+          0.0,
+          542985.0,
+          0.0,
+          -30.0,
+          4892715.0
+        ],
+        7101,
+        8141
+      ],
+      "metadata": {
+        "asset_id": "LE07_L2SP_122030_20210807_02_T1_TGSI",
+        "block_height": 512,
+        "block_width": 512,
+        "bounds": [
+          542985.0,
+          4679685.0,
+          787215.0,
+          4892715.0
+        ],
+        "compression": "deflate",
+        "count": 1,
+        "crs": "EPSG:32650",
+        "driver": "GTiff",
+        "dtype": "float32",
+        "file_size": 98260066,
+        "height": 7101,
+        "itemsize": 4,
+        "nodata": -9999.0,
+        "scene": "",
+        "texture": "",
+        "transform": [
+          30.0,
+          0.0,
+          542985.0,
+          0.0,
+          -30.0,
+          4892715.0
+        ],
+        "uri": "data/real_v14/D2/cog/LE07_L2SP_122030_20210807_02_T1_TGSI.tif",
+        "variable": "TGSI",
+        "width": 8141,
+        "year": 2021
+      },
+      "path": "data/real_v14/D2/cog/LE07_L2SP_122030_20210807_02_T1_TGSI.tif",
+      "phase": "new",
+      "sha256": "7cd926ee8be3e8a55e2522df9e828e4af70568f68b73ef037667838672e77707",
+      "sha256_expected": "7cd926ee8be3e8a55e2522df9e828e4af70568f68b73ef037667838672e77707",
+      "sha256_ok": true,
+      "variable": "TGSI",
+      "year": 2021
+    }
+  ],
+  "cells": [
+    "8830230161fffff",
+    "8830230163fffff",
+    "8830230167fffff",
+    "8830231881fffff",
+    "8830231889fffff",
+    "88302318c3fffff",
+    "883025d8a5fffff",
+    "883025d8adfffff",
+    "883025d999fffff",
+    "883025d99dfffff",
+    "883025d9d3fffff",
+    "883025d9dbfffff",
+    "8830308a6dfffff",
+    "8830309831fffff",
+    "8830309833fffff",
+    "8830309913fffff",
+    "88303099bbfffff",
+    "88303099e9fffff",
+    "883031b281fffff",
+    "883031b283fffff",
+    "883031b287fffff",
+    "883031b289fffff",
+    "883031b28dfffff",
+    "883031b2ddfffff",
+    "88311125a9fffff",
+    "88311125adfffff",
+    "88311125e3fffff",
+    "88311125e5fffff",
+    "88311125e7fffff",
+    "8831112edbfffff",
+    "88311b1029fffff",
+    "88311b1061fffff",
+    "88311b1065fffff",
+    "88311b1067fffff",
+    "88311b106dfffff",
+    "88311b115bfffff",
+    "88754e6499fffff"
+  ],
+  "dataset": "data/real_v14/D2",
+  "declared_manifest_sha256": "bd815020ddf61d5fee528b0b8ea0db0cd946a5abbf223faf7ceb95234959b77f",
+  "equal_addition_sizes": true,
+  "layout_phase_consistent": true,
+  "manifest_sha256": "b41b43f71bb548abf9f2222913f88e516c18c5c4b4bbed791bf75c804f20b9e8",
+  "mock_identity": false,
+  "note": "Metadata is Frozen with asdict(); uri fields are relocatable labels, not private absolute paths. SQLite rows still hold the URIs needed to open the immutable sources.",
+  "probe_cells": [
+    "8830230163fffff",
+    "883025d9d3fffff",
+    "88311b1067fffff",
+    "88754e6499fffff"
+  ],
+  "source_kind": "landsat",
+  "source_set_sha256": "b8d60336cc4f6ab15ee1188330a272c7ce70b928facd05a0900ef4a7a9b6dc3c",
+  "variables": [
+    "Albedo",
+    "NDVI",
+    "TGSI"
+  ],
+  "versions": {
+    "gdal": "3.12.2",
+    "h3": "4.5.1",
+    "numpy": "2.5.5",
+    "pyproj": "3.8.0",
+    "python": "3.12.14",
+    "rasterio": "1.5.2",
+    "shapely": "2.2.0",
+    "sqlite": "3.53.1"
+  },
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021
+  ]
+}

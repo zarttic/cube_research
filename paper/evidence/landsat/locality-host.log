@@ -1,0 +1,1 @@
+[{"cells": 1, "assets": 9, "ordered_over_asset": 0.9996458862378994, "medians": {"ordered": {"ms": 55.476903, "opens": 9, "reads": 9}, "asset": {"ms": 55.968374, "opens": 9, "reads": 9}}}, {"cells": 3, "assets": 9, "ordered_over_asset": 2.277853204770431, "medians": {"ordered": {"ms": 167.466517, "opens": 27, "reads": 27}, "asset": {"ms": 74.073998, "opens": 9, "reads": 27}}}]

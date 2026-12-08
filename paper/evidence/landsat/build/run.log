@@ -1,0 +1,38 @@
+dataset: data/real_v14/D2
+manifest_sha256: b41b43f71bb548abf9f2222913f88e516c18c5c4b4bbed791bf75c804f20b9e8
+versions: {"gdal": "3.12.2", "h3": "4.5.1", "numpy": "2.5.5", "pyproj": "3.8.0", "python": "3.12.14", "rasterio": "1.5.2", "shapely": "2.2.0", "sqlite": "3.53.1"}
+assets: base=27 same=6 new=6
+cells=37 probe_cells=4 years=[2018, 2019, 2020, 2021] variables=['Albedo', 'NDVI', 'TGSI']
+phase base: LC08_L2SP_119032_20200722_02_T1_Albedo, LC08_L2SP_119032_20200722_02_T1_NDVI, LC08_L2SP_119032_20200722_02_T1_TGSI, LC08_L2SP_119032_20200807_02_T1_Albedo, LC08_L2SP_119032_20200807_02_T1_NDVI, LC08_L2SP_119032_20200807_02_T1_TGSI, LC08_L2SP_120032_20180809_02_T1_Albedo, LC08_L2SP_120032_20180809_02_T1_NDVI, LC08_L2SP_120032_20180809_02_T1_TGSI, LC08_L2SP_120032_20180825_02_T1_Albedo, LC08_L2SP_120032_20180825_02_T1_NDVI, LC08_L2SP_120032_20180825_02_T1_TGSI, LC08_L2SP_121031_20180816_02_T1_Albedo, LC08_L2SP_121031_20180816_02_T1_NDVI, LC08_L2SP_121031_20180816_02_T1_TGSI, LC08_L2SP_121031_20190819_02_T1_Albedo, LC08_L2SP_121031_20190819_02_T1_NDVI, LC08_L2SP_121031_20190819_02_T1_TGSI, LC08_L2SP_121032_20180816_02_T1_Albedo, LC08_L2SP_121032_20180816_02_T1_NDVI, LC08_L2SP_121032_20180816_02_T1_TGSI, LC08_L2SP_121032_20210808_02_T1_Albedo, LC08_L2SP_121032_20210808_02_T1_NDVI, LC08_L2SP_121032_20210808_02_T1_TGSI, LC08_L2SP_121032_20210824_02_T1_Albedo, LC08_L2SP_121032_20210824_02_T1_NDVI, LC08_L2SP_121032_20210824_02_T1_TGSI
+phase same: LC08_L2SP_120032_20190812_02_T2_Albedo, LC08_L2SP_120032_20190812_02_T2_NDVI, LC08_L2SP_120032_20190812_02_T2_TGSI, LC08_L2SP_121031_20210723_02_T1_Albedo, LC08_L2SP_121031_20210723_02_T1_NDVI, LC08_L2SP_121031_20210723_02_T1_TGSI
+phase new: LE07_L2SP_119031_20210717_02_T1_Albedo, LE07_L2SP_119031_20210717_02_T1_NDVI, LE07_L2SP_119031_20210717_02_T1_TGSI, LE07_L2SP_122030_20210807_02_T1_Albedo, LE07_L2SP_122030_20210807_02_T1_NDVI, LE07_L2SP_122030_20210807_02_T1_TGSI
+trial 1/5
+base modes: flat, shared
+cases: same, new
+arms: flat/append, flat/rebuild, shared/append, shared/rebuild
+case same: plan=498 missing=300 probe=51 oracle=checked
+case new: plan=498 missing=300 probe=51 oracle=checked
+trial 2/5
+base modes: shared, flat
+cases: new, same
+arms: flat/rebuild, shared/append, shared/rebuild, flat/append
+case new: plan=498 missing=300 probe=51 oracle=checked
+case same: plan=498 missing=300 probe=51 oracle=checked
+trial 3/5
+base modes: flat, shared
+cases: same, new
+arms: shared/append, shared/rebuild, flat/append, flat/rebuild
+case same: plan=498 missing=300 probe=51 oracle=checked
+case new: plan=498 missing=300 probe=51 oracle=checked
+trial 4/5
+base modes: shared, flat
+cases: new, same
+arms: shared/rebuild, flat/append, flat/rebuild, shared/append
+case new: plan=498 missing=300 probe=51 oracle=checked
+case same: plan=498 missing=300 probe=51 oracle=checked
+trial 5/5
+base modes: flat, shared
+cases: same, new
+arms: flat/append, flat/rebuild, shared/append, shared/rebuild
+case same: plan=498 missing=300 probe=51 oracle=checked
+case new: plan=498 missing=300 probe=51 oracle=checked

@@ -1,0 +1,4 @@
+# frozen formal published inputs: 2026-12-08T03:38:21Z
+26f8a55b6723d5e6485352321f6c60a120f511dcce60edaa82eec6ce492ddcd5  dggs_adaptive_access/manifests/v15/formal_published_multivariable_20261205T064116Z.json
+5b44f246f6a8e360cf6827c46afbda04f4df456e0098d3b6c8f9c00bc682cc95  dggs_adaptive_access/scripts/profile_formal_published_multivariable.py
+sha256sum: OK

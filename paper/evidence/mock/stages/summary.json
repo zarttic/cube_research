@@ -1,0 +1,4042 @@
+{
+  "assets": {
+    "counts_by_phase": {
+      "base": 36,
+      "new": 8,
+      "same": 8
+    },
+    "records": [
+      {
+        "id": "s00_2000_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2000_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799756,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2000_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2000_Albedo.tif",
+        "phase": "base",
+        "sha256": "7b7335a19dfbccf45da48f36eb09cefe9bd3566f83e9eece05a8c68abd47e576",
+        "sha256_expected": "7b7335a19dfbccf45da48f36eb09cefe9bd3566f83e9eece05a8c68abd47e576",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2000
+      },
+      {
+        "id": "s00_2000_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2000_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63685,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2000_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2000_Desertification.tif",
+        "phase": "base",
+        "sha256": "ba8a2f94b6b344323e88f28a4046bf9bdf22d5f262f8ce60eb01c453f9359d08",
+        "sha256_expected": "ba8a2f94b6b344323e88f28a4046bf9bdf22d5f262f8ce60eb01c453f9359d08",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2000
+      },
+      {
+        "id": "s00_2000_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2000_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799676,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2000_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2000_NDVI.tif",
+        "phase": "base",
+        "sha256": "8ca5079b3adeddb1b4f8a0e093a3d13c93111afb2288aacd68e439348aaf2127",
+        "sha256_expected": "8ca5079b3adeddb1b4f8a0e093a3d13c93111afb2288aacd68e439348aaf2127",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2000
+      },
+      {
+        "id": "s00_2000_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2000_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799788,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2000_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2000_TGSI.tif",
+        "phase": "base",
+        "sha256": "3125fb123781a8f1183c461b3243ef292b6a185418d8ade42aa5dd13e250ceca",
+        "sha256_expected": "3125fb123781a8f1183c461b3243ef292b6a185418d8ade42aa5dd13e250ceca",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2000
+      },
+      {
+        "id": "s00_2001_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2001_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799739,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2001_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2001_Albedo.tif",
+        "phase": "base",
+        "sha256": "66c3873d6ad1e5cd0953a40260fa9ca82c614e555061358d70241e9a53633b38",
+        "sha256_expected": "66c3873d6ad1e5cd0953a40260fa9ca82c614e555061358d70241e9a53633b38",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2001
+      },
+      {
+        "id": "s00_2001_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2001_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63685,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2001_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2001_Desertification.tif",
+        "phase": "base",
+        "sha256": "693dab48e562c398b8f475f559ead9f7656153b20f1f1cfa5f00cea06bb4da17",
+        "sha256_expected": "693dab48e562c398b8f475f559ead9f7656153b20f1f1cfa5f00cea06bb4da17",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2001
+      },
+      {
+        "id": "s00_2001_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2001_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799735,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2001_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2001_NDVI.tif",
+        "phase": "base",
+        "sha256": "2687844e3f87837096a842cf2713423f2a579a3e6a224f23add1ffbf8f2b94b9",
+        "sha256_expected": "2687844e3f87837096a842cf2713423f2a579a3e6a224f23add1ffbf8f2b94b9",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2001
+      },
+      {
+        "id": "s00_2001_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2001_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799732,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2001_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2001_TGSI.tif",
+        "phase": "base",
+        "sha256": "283e83c78c751ef238d9e5d43d7e06607ff04233a487450339c14cc78cefda0f",
+        "sha256_expected": "283e83c78c751ef238d9e5d43d7e06607ff04233a487450339c14cc78cefda0f",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2001
+      },
+      {
+        "id": "s00_2002_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2002_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799708,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2002_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2002_Albedo.tif",
+        "phase": "base",
+        "sha256": "3209b7989387fbd9b7b99d5471317bcb56298a9fb72a2d11e7530a0d8671e3e0",
+        "sha256_expected": "3209b7989387fbd9b7b99d5471317bcb56298a9fb72a2d11e7530a0d8671e3e0",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2002
+      },
+      {
+        "id": "s00_2002_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2002_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63685,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2002_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2002_Desertification.tif",
+        "phase": "base",
+        "sha256": "fa40ed4dc73e774bd93e7d41fd6296cc5a246c33e7c6168eda827e21282d00ae",
+        "sha256_expected": "fa40ed4dc73e774bd93e7d41fd6296cc5a246c33e7c6168eda827e21282d00ae",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2002
+      },
+      {
+        "id": "s00_2002_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2002_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799750,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2002_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2002_NDVI.tif",
+        "phase": "base",
+        "sha256": "ef146213f1083d54960870d2f47f736a900a1ea23521d6eeb4399b11b88d1b07",
+        "sha256_expected": "ef146213f1083d54960870d2f47f736a900a1ea23521d6eeb4399b11b88d1b07",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2002
+      },
+      {
+        "id": "s00_2002_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s00_2002_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            330785.4611004359,
+            4506774.991585016,
+            392225.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 5799652,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s00",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            330785.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s00_2002_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s00_2002_TGSI.tif",
+        "phase": "base",
+        "sha256": "17ec4c4ce9a22230016f88cd0725f9d51e1c9a15553e570a924f8e18cb1f74b3",
+        "sha256_expected": "17ec4c4ce9a22230016f88cd0725f9d51e1c9a15553e570a924f8e18cb1f74b3",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2002
+      },
+      {
+        "id": "s11_2000_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2000_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519441,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2000_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2000_Albedo.tif",
+        "phase": "base",
+        "sha256": "79c6d553086a14e089d6598f1cbff40a35c33cdbe08c5b5d0a3c1e3d70ccedf5",
+        "sha256_expected": "79c6d553086a14e089d6598f1cbff40a35c33cdbe08c5b5d0a3c1e3d70ccedf5",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2000
+      },
+      {
+        "id": "s11_2000_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2000_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63994,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2000_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2000_Desertification.tif",
+        "phase": "base",
+        "sha256": "6f1d4a2af467bb13d130d2587da8565bc8af778d5a07743c9a36dc1efecc24a1",
+        "sha256_expected": "6f1d4a2af467bb13d130d2587da8565bc8af778d5a07743c9a36dc1efecc24a1",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2000
+      },
+      {
+        "id": "s11_2000_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2000_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519442,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2000_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2000_NDVI.tif",
+        "phase": "base",
+        "sha256": "aef963c7d2f5a55c8d0c4864dafd9eb04bf9a32541ae8bbc2835160db680589a",
+        "sha256_expected": "aef963c7d2f5a55c8d0c4864dafd9eb04bf9a32541ae8bbc2835160db680589a",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2000
+      },
+      {
+        "id": "s11_2000_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2000_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519440,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2000_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2000_TGSI.tif",
+        "phase": "base",
+        "sha256": "047111b5698b38f38aadb035a754248fc341fe06e43cd6b1903e842a1ac9db4c",
+        "sha256_expected": "047111b5698b38f38aadb035a754248fc341fe06e43cd6b1903e842a1ac9db4c",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2000
+      },
+      {
+        "id": "s11_2001_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2001_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519439,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2001_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2001_Albedo.tif",
+        "phase": "base",
+        "sha256": "774b5fff2e2190419fcdd6911f1be33c356f2cd2ecc0a044dead49f6bed8a380",
+        "sha256_expected": "774b5fff2e2190419fcdd6911f1be33c356f2cd2ecc0a044dead49f6bed8a380",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2001
+      },
+      {
+        "id": "s11_2001_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2001_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63993,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2001_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2001_Desertification.tif",
+        "phase": "base",
+        "sha256": "a2435b89c1f636ffd8ae712c12cc899d202c532685d7b9e346cc15de6dbebdb4",
+        "sha256_expected": "a2435b89c1f636ffd8ae712c12cc899d202c532685d7b9e346cc15de6dbebdb4",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2001
+      },
+      {
+        "id": "s11_2001_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2001_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519442,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2001_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2001_NDVI.tif",
+        "phase": "base",
+        "sha256": "8d333bba375b632ef226b48bca638fb34b6e0258d1f174eaa0ee3c4908a22416",
+        "sha256_expected": "8d333bba375b632ef226b48bca638fb34b6e0258d1f174eaa0ee3c4908a22416",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2001
+      },
+      {
+        "id": "s11_2001_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2001_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519438,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2001_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2001_TGSI.tif",
+        "phase": "base",
+        "sha256": "30f5fdb976035997d485c7cd6caa1caecc4a91b80014ffced6f2881ffdf4d10b",
+        "sha256_expected": "30f5fdb976035997d485c7cd6caa1caecc4a91b80014ffced6f2881ffdf4d10b",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2001
+      },
+      {
+        "id": "s11_2002_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2002_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519441,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2002_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2002_Albedo.tif",
+        "phase": "base",
+        "sha256": "10242bd3395990313e2115f86a32e206a5d75ac073e0276882fa55827909ea4c",
+        "sha256_expected": "10242bd3395990313e2115f86a32e206a5d75ac073e0276882fa55827909ea4c",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2002
+      },
+      {
+        "id": "s11_2002_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2002_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63995,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2002_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2002_Desertification.tif",
+        "phase": "base",
+        "sha256": "6ea5301edb60e1d2dfc97fec49e8fcca124e4175591e7a4a15ade9fd5b86188f",
+        "sha256_expected": "6ea5301edb60e1d2dfc97fec49e8fcca124e4175591e7a4a15ade9fd5b86188f",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2002
+      },
+      {
+        "id": "s11_2002_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2002_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519439,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2002_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2002_NDVI.tif",
+        "phase": "base",
+        "sha256": "9d0bdc135051a9be3e5685e29f7753eab66097409217385576f52b5bd745d075",
+        "sha256_expected": "9d0bdc135051a9be3e5685e29f7753eab66097409217385576f52b5bd745d075",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2002
+      },
+      {
+        "id": "s11_2002_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2002_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519446,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2002_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2002_TGSI.tif",
+        "phase": "base",
+        "sha256": "68185d91e71a2761d513b19ad18f3c2da6fbe7bc912edd1f284c94bbacc558c2",
+        "sha256_expected": "68185d91e71a2761d513b19ad18f3c2da6fbe7bc912edd1f284c94bbacc558c2",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2002
+      },
+      {
+        "id": "s22_2000_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2000_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2000_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2000_Albedo.tif",
+        "phase": "base",
+        "sha256": "2ecf32b681903de5c8043e4136fafe5f4a24185b9754197ef1e0555b5d959b27",
+        "sha256_expected": "2ecf32b681903de5c8043e4136fafe5f4a24185b9754197ef1e0555b5d959b27",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2000
+      },
+      {
+        "id": "s22_2000_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2000_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63685,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2000_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2000_Desertification.tif",
+        "phase": "base",
+        "sha256": "159de975abf227f463e71d277df2e47107641564d0a9a4746971f0a15e07c557",
+        "sha256_expected": "159de975abf227f463e71d277df2e47107641564d0a9a4746971f0a15e07c557",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2000
+      },
+      {
+        "id": "s22_2000_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2000_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2000_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2000_NDVI.tif",
+        "phase": "base",
+        "sha256": "2ae799c559869ee5aa8acd6841e16ea113e8003eed31b017395ad895cd0cf804",
+        "sha256_expected": "2ae799c559869ee5aa8acd6841e16ea113e8003eed31b017395ad895cd0cf804",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2000
+      },
+      {
+        "id": "s22_2000_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2000_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2000_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2000
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2000_TGSI.tif",
+        "phase": "base",
+        "sha256": "abc924e0a9839c01fe59654be4a61b43a1b82aa7f7ebd0a05529146629e604ba",
+        "sha256_expected": "abc924e0a9839c01fe59654be4a61b43a1b82aa7f7ebd0a05529146629e604ba",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2000
+      },
+      {
+        "id": "s22_2001_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2001_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2001_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2001_Albedo.tif",
+        "phase": "base",
+        "sha256": "d5ed5055425e77b7a0cfada2c782ab3af8d38ecc660e1e744caa2622f1711a07",
+        "sha256_expected": "d5ed5055425e77b7a0cfada2c782ab3af8d38ecc660e1e744caa2622f1711a07",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2001
+      },
+      {
+        "id": "s22_2001_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2001_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63685,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2001_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2001_Desertification.tif",
+        "phase": "base",
+        "sha256": "4e9bddc9e1fc74c6cdbe6d2fd9de933b8423264fede4386ded32cdd5b96ec5ab",
+        "sha256_expected": "4e9bddc9e1fc74c6cdbe6d2fd9de933b8423264fede4386ded32cdd5b96ec5ab",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2001
+      },
+      {
+        "id": "s22_2001_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2001_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2001_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2001_NDVI.tif",
+        "phase": "base",
+        "sha256": "f62530d88fec1571eb091301ad4a907739907378c95e5f600292e2fd95b1fc0a",
+        "sha256_expected": "f62530d88fec1571eb091301ad4a907739907378c95e5f600292e2fd95b1fc0a",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2001
+      },
+      {
+        "id": "s22_2001_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2001_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2001_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2001
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2001_TGSI.tif",
+        "phase": "base",
+        "sha256": "ab77b2f581989f6a2135075e6b64f6888fcde310211bdfaaa6ee5fcdd43d3749",
+        "sha256_expected": "ab77b2f581989f6a2135075e6b64f6888fcde310211bdfaaa6ee5fcdd43d3749",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2001
+      },
+      {
+        "id": "s22_2002_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2002_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2002_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2002_Albedo.tif",
+        "phase": "base",
+        "sha256": "3923bb438196ef79bb1d45d3eee7d0e119f742c9ce3751e10bdc03a86cfaa7de",
+        "sha256_expected": "3923bb438196ef79bb1d45d3eee7d0e119f742c9ce3751e10bdc03a86cfaa7de",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2002
+      },
+      {
+        "id": "s22_2002_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2002_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63685,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2002_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2002_Desertification.tif",
+        "phase": "base",
+        "sha256": "f6678125f4634e885eba687802e9ebae8998dd129ca4e3a57cdc66cff1561f76",
+        "sha256_expected": "f6678125f4634e885eba687802e9ebae8998dd129ca4e3a57cdc66cff1561f76",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2002
+      },
+      {
+        "id": "s22_2002_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2002_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2002_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2002_NDVI.tif",
+        "phase": "base",
+        "sha256": "48dc8c3177ce7d44ce4363e306262383574aabaf4c5565b6cc4318ffa3c32176",
+        "sha256_expected": "48dc8c3177ce7d44ce4363e306262383574aabaf4c5565b6cc4318ffa3c32176",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2002
+      },
+      {
+        "id": "s22_2002_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s22_2002_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            438305.4611004359,
+            4399254.991585016,
+            499745.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 18152,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": null,
+          "scene": "s22",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            438305.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s22_2002_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2002
+        },
+        "path": "data/cog_v14/D0_M/r00/s22_2002_TGSI.tif",
+        "phase": "base",
+        "sha256": "3702e1b500d2c76ee882867bd53cfd366fbf153087ba57bea17a5f78a3b88f94",
+        "sha256_expected": "3702e1b500d2c76ee882867bd53cfd366fbf153087ba57bea17a5f78a3b88f94",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2002
+      },
+      {
+        "id": "s11_2003_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2003_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519445,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2003_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2003
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2003_Albedo.tif",
+        "phase": "same",
+        "sha256": "b05eb477d138c4da9f3987de47237184f5367f714d3b9ee6eba13411815b837d",
+        "sha256_expected": "b05eb477d138c4da9f3987de47237184f5367f714d3b9ee6eba13411815b837d",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2003
+      },
+      {
+        "id": "s11_2003_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2003_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63994,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2003_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2003
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2003_Desertification.tif",
+        "phase": "same",
+        "sha256": "63263ed74d862d2c2b255094bfb5490bdd79e6b0cec5d1106d05d3034420b642",
+        "sha256_expected": "63263ed74d862d2c2b255094bfb5490bdd79e6b0cec5d1106d05d3034420b642",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2003
+      },
+      {
+        "id": "s11_2003_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2003_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519438,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2003_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2003
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2003_NDVI.tif",
+        "phase": "same",
+        "sha256": "7f57ed903e81149da608eff76f86be91cec9809c534eb50a7cd6b965dee52546",
+        "sha256_expected": "7f57ed903e81149da608eff76f86be91cec9809c534eb50a7cd6b965dee52546",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2003
+      },
+      {
+        "id": "s11_2003_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2003_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519436,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2003_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2003
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2003_TGSI.tif",
+        "phase": "same",
+        "sha256": "23daec9dfac1fb56b257705dd4f5049219499a09c54fead77485e274ce6d5346",
+        "sha256_expected": "23daec9dfac1fb56b257705dd4f5049219499a09c54fead77485e274ce6d5346",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2003
+      },
+      {
+        "id": "s11_2004_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2004_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519436,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2004_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2004
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2004_Albedo.tif",
+        "phase": "same",
+        "sha256": "ce1435abe2df233536af6e059cb85a9f5fc59f5b6bf4cb67638b324c8af46189",
+        "sha256_expected": "ce1435abe2df233536af6e059cb85a9f5fc59f5b6bf4cb67638b324c8af46189",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2004
+      },
+      {
+        "id": "s11_2004_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2004_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63994,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2004_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2004
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2004_Desertification.tif",
+        "phase": "same",
+        "sha256": "1ed3e6afe3ee6e880b9e526d0b60e14b775bf43a9f21797e07e750be50278327",
+        "sha256_expected": "1ed3e6afe3ee6e880b9e526d0b60e14b775bf43a9f21797e07e750be50278327",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2004
+      },
+      {
+        "id": "s11_2004_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2004_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519445,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2004_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2004
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2004_NDVI.tif",
+        "phase": "same",
+        "sha256": "da9193f216ce2a073366f626904b9eece9bfbe63a6272a3165a416e8f159af5a",
+        "sha256_expected": "da9193f216ce2a073366f626904b9eece9bfbe63a6272a3165a416e8f159af5a",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2004
+      },
+      {
+        "id": "s11_2004_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s11_2004_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4453014.991585016,
+            445985.4611004359,
+            4514454.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519443,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s11",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4514454.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s11_2004_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2004
+        },
+        "path": "data/cog_v14/D0_M/r00/s11_2004_TGSI.tif",
+        "phase": "same",
+        "sha256": "8356ec044252f3a9616b90b9ead46e71b9e49cc15e075c8c62666e69e9df36be",
+        "sha256_expected": "8356ec044252f3a9616b90b9ead46e71b9e49cc15e075c8c62666e69e9df36be",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2004
+      },
+      {
+        "id": "s01_2005_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s01_2005_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4506774.991585016,
+            445985.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519440,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s01",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s01_2005_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s01_2005_Albedo.tif",
+        "phase": "new",
+        "sha256": "5371f41b85c7c50e6ba6874111b03583c9db9fffad5c67acbb94b1fd6194dcc9",
+        "sha256_expected": "5371f41b85c7c50e6ba6874111b03583c9db9fffad5c67acbb94b1fd6194dcc9",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2005
+      },
+      {
+        "id": "s01_2005_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s01_2005_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4506774.991585016,
+            445985.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63995,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s01",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s01_2005_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s01_2005_Desertification.tif",
+        "phase": "new",
+        "sha256": "d3fe2ec6ab18b7a020a5d6ab711ea1601f45107b13daec2afc2d6e4491862b9d",
+        "sha256_expected": "d3fe2ec6ab18b7a020a5d6ab711ea1601f45107b13daec2afc2d6e4491862b9d",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2005
+      },
+      {
+        "id": "s01_2005_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s01_2005_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4506774.991585016,
+            445985.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519440,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s01",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s01_2005_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s01_2005_NDVI.tif",
+        "phase": "new",
+        "sha256": "f561b3fa82ea61bc654a3e62511304fd051d993c3ba2584ee45ca0dac31172b0",
+        "sha256_expected": "f561b3fa82ea61bc654a3e62511304fd051d993c3ba2584ee45ca0dac31172b0",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2005
+      },
+      {
+        "id": "s01_2005_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s01_2005_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4506774.991585016,
+            445985.4611004359,
+            4568214.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519442,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s01",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4568214.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s01_2005_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s01_2005_TGSI.tif",
+        "phase": "new",
+        "sha256": "5cce20bfed405a6a6128428c18c60b6e7b2c7a1be93768dc5ff70da148c83795",
+        "sha256_expected": "5cce20bfed405a6a6128428c18c60b6e7b2c7a1be93768dc5ff70da148c83795",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2005
+      },
+      {
+        "id": "s21_2005_Albedo",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s21_2005_Albedo",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4399254.991585016,
+            445985.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519438,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s21",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s21_2005_Albedo.tif",
+          "variable": "Albedo",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s21_2005_Albedo.tif",
+        "phase": "new",
+        "sha256": "20a763f9b41b9cfa9c3bc0b607ae4db298830844ce515cb11c71fcd2ee1c2758",
+        "sha256_expected": "20a763f9b41b9cfa9c3bc0b607ae4db298830844ce515cb11c71fcd2ee1c2758",
+        "sha256_ok": true,
+        "variable": "Albedo",
+        "year": 2005
+      },
+      {
+        "id": "s21_2005_Desertification",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s21_2005_Desertification",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4399254.991585016,
+            445985.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 63994,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s21",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s21_2005_Desertification.tif",
+          "variable": "Desertification",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s21_2005_Desertification.tif",
+        "phase": "new",
+        "sha256": "c5dc5431a1fcba0b0eca8c5ec45392bae625c2dec327e97dd4257b02b975e6b2",
+        "sha256_expected": "c5dc5431a1fcba0b0eca8c5ec45392bae625c2dec327e97dd4257b02b975e6b2",
+        "sha256_ok": true,
+        "variable": "Desertification",
+        "year": 2005
+      },
+      {
+        "id": "s21_2005_NDVI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s21_2005_NDVI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4399254.991585016,
+            445985.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519441,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s21",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s21_2005_NDVI.tif",
+          "variable": "NDVI",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s21_2005_NDVI.tif",
+        "phase": "new",
+        "sha256": "7b4683b9d410d144a1fd45bb1d0b173b34e49b007332a46d4692275d6ae3a430",
+        "sha256_expected": "7b4683b9d410d144a1fd45bb1d0b173b34e49b007332a46d4692275d6ae3a430",
+        "sha256_ok": true,
+        "variable": "NDVI",
+        "year": 2005
+      },
+      {
+        "id": "s21_2005_TGSI",
+        "layout": [
+          "EPSG:32650",
+          [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          2048,
+          2048
+        ],
+        "metadata": {
+          "asset_id": "s21_2005_TGSI",
+          "block_height": 512,
+          "block_width": 512,
+          "bounds": [
+            384545.4611004359,
+            4399254.991585016,
+            445985.4611004359,
+            4460694.991585016
+          ],
+          "compression": "deflate",
+          "count": 1,
+          "crs": "EPSG:32650",
+          "driver": "GTiff",
+          "dtype": "int32",
+          "file_size": 16519437,
+          "height": 2048,
+          "itemsize": 4,
+          "nodata": -1.0,
+          "scene": "s21",
+          "texture": "",
+          "transform": [
+            30.0,
+            0.0,
+            384545.4611004359,
+            0.0,
+            -30.0,
+            4460694.991585016
+          ],
+          "uri": "data/cog_v14/D0_M/r00/s21_2005_TGSI.tif",
+          "variable": "TGSI",
+          "width": 2048,
+          "year": 2005
+        },
+        "path": "data/cog_v14/D0_M/r00/s21_2005_TGSI.tif",
+        "phase": "new",
+        "sha256": "570c573cdea7f9d81ba2f9bf7045501c4422696889bd883d12adcde90e6a6f46",
+        "sha256_expected": "570c573cdea7f9d81ba2f9bf7045501c4422696889bd883d12adcde90e6a6f46",
+        "sha256_ok": true,
+        "variable": "TGSI",
+        "year": 2005
+      }
+    ],
+    "source_set_sha256": "3649b44d5b8cce7c3540bad0b71d93f3ee54832bf0ac97bb528200eea304ba45"
+  },
+  "checks": {
+    "access_ablation_crosses_eight_assets": true,
+    "access_ablation_equal": true,
+    "access_ablation_io_counts": true,
+    "access_ablation_no_fact_hits": true,
+    "access_mixed_equal": true,
+    "access_mixed_read_counts": true,
+    "access_mixed_warm_facts_equal": true,
+    "append_counts_consistent": true,
+    "append_missing_monotone": true,
+    "append_prior_plan_preserved": true,
+    "append_prior_stats_preserved": true,
+    "factored_expansion_equal": true,
+    "plan_batch_points_equal": true,
+    "plan_coverage_complete": true,
+    "plan_hashes_stable": true,
+    "probe_bounded": true,
+    "serialization_sizes_stable": true,
+    "stats_cache_counts": true,
+    "stats_plan_fields_equal": true,
+    "stats_values_valid": true,
+    "stats_variants_equal": true
+  },
+  "cube_module_sha256": "3ca04b04cc547c56f68b12215820c468ebfff8057be987a147a9caac20341349",
+  "dataset": "data/cog_v14/D0_M/r00",
+  "errors": [],
+  "manifest_sha256": "8ed7c56ff5e12ab8f6ebb8ad791ffb7ba90fa040d92f9cb3317bd511f744b70f",
+  "mode": "shared",
+  "notes": [
+    "Timers cover only plan lookup, JSON encoding/decoding/expansion and statistics access. No cube construction or append time is reported.",
+    "No network is exercised: factored serialisation timing is local sender encoding and receiver decoding/expansion only.",
+    "The raster-access ablation compares ordered and URI-sorted stats reads with no fact hits, then a labelled mixed points/ordered versus warm batch/asset pair; opens and reads come from cube.last_io.",
+    "The probe is capped at four cells; fresh, cold, warm and bypass statistics use that fixed probe at every stage.",
+    "Every append is untimed and is followed by prior plan-row, prior statistics-row, catalog-count and missing-combo preservation checks.",
+    "Evidence keeps query and fact identities and relocatable source labels; it contains no absolute source paths."
+  ],
+  "ok": true,
+  "query": {
+    "cells": [
+      "88318522a1fffff",
+      "88318522a3fffff",
+      "88318522a9fffff",
+      "88318522abfffff",
+      "88318522adfffff",
+      "88318522bdfffff",
+      "883185b703fffff",
+      "883185b709fffff",
+      "883185b70bfffff",
+      "883185b71dfffff",
+      "883185b755fffff",
+      "883185b757fffff",
+      "8831a304c9fffff",
+      "8831a304cbfffff",
+      "8831a304cdfffff",
+      "8831a306a3fffff",
+      "8831a306a7fffff",
+      "8831a306b5fffff",
+      "8831aa0aa9fffff",
+      "8831aa0aadfffff",
+      "8831aa0ae1fffff",
+      "8831aa0ae3fffff",
+      "8831aa0ae5fffff",
+      "8831aa0ae7fffff",
+      "8831aecc53fffff",
+      "8831aecc5bfffff",
+      "8831aecea9fffff",
+      "8831aeceadfffff",
+      "8831aecee5fffff",
+      "8831aecee7fffff",
+      "88754e6499fffff"
+    ],
+    "combos": 744,
+    "probe_capped_at": 4,
+    "probe_cells": [
+      "883185b70bfffff",
+      "8831a304c9fffff",
+      "8831aecee7fffff",
+      "88754e6499fffff"
+    ],
+    "probe_combos": 96,
+    "probe_query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+    "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+    "variables": [
+      "Albedo",
+      "Desertification",
+      "NDVI",
+      "TGSI"
+    ],
+    "years": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005
+    ]
+  },
+  "repeats": 5,
+  "script_sha256": "18526e09f54499c392a4234a5114a31d2226c9e8f78c3e311f2f9199a0ce80d4",
+  "stage_order": [
+    "base",
+    "after_same",
+    "after_new"
+  ],
+  "stages": {
+    "after_new": {
+      "cache_rows": 36,
+      "counts": {
+        "assets": 52,
+        "cells": 31,
+        "layouts": 5,
+        "windows": 30
+      },
+      "plan": {
+        "combos": 744,
+        "covered_combos": 312,
+        "missing_combos": 432,
+        "missing_rows": 432,
+        "outside_combos": 0,
+        "present_rows": 312,
+        "rowless_combos": 0,
+        "rows": 744,
+        "uncovered_combos": 432
+      },
+      "plan_sha256": "8b8c667406507f9cd1337076a0b77c89afcf00eaebc6664ef49f9eab4d588f01",
+      "stage": "after_new",
+      "stats_rows": 96,
+      "stats_sha256": "cb335b6b43865784cbd6f388ddae55d4423c084f16f94924640f88a88030fd05"
+    },
+    "after_same": {
+      "cache_rows": 32,
+      "counts": {
+        "assets": 44,
+        "cells": 31,
+        "layouts": 3,
+        "windows": 18
+      },
+      "plan": {
+        "combos": 744,
+        "covered_combos": 264,
+        "missing_combos": 480,
+        "missing_rows": 480,
+        "outside_combos": 0,
+        "present_rows": 264,
+        "rowless_combos": 0,
+        "rows": 744,
+        "uncovered_combos": 480
+      },
+      "plan_sha256": "7f34b5bbf19749b6d1df7873d3e3c17960588cb256174ab554431ab09e7c37ba",
+      "stage": "after_same",
+      "stats_rows": 96,
+      "stats_sha256": "0d4147f4059ee907df151942c0ba4eb4b4b6a37e6c61989e276338d32a7cc0b1"
+    },
+    "base": {
+      "cache_rows": 24,
+      "counts": {
+        "assets": 36,
+        "cells": 31,
+        "layouts": 3,
+        "windows": 18
+      },
+      "plan": {
+        "combos": 744,
+        "covered_combos": 216,
+        "missing_combos": 528,
+        "missing_rows": 528,
+        "outside_combos": 0,
+        "present_rows": 216,
+        "rowless_combos": 0,
+        "rows": 744,
+        "uncovered_combos": 528
+      },
+      "plan_sha256": "24b9b5302fc66db2df6e0764e2ef5dfc5706a9973ffba12a817e672d3d7b8306",
+      "stage": "base",
+      "stats_rows": 96,
+      "stats_sha256": "8317be27b614d46e4e2ddf821c2faf0c1c2ffcf6e9d0af3ce812ec02d2f4a51a"
+    }
+  },
+  "unit_table": [
+    {
+      "combos": 744,
+      "covered_combos": 216,
+      "hashes_consistent": true,
+      "lookup": "batch",
+      "missing_combos": 528,
+      "missing_rows": 528,
+      "ms_max": 9.929735912010074,
+      "ms_median": 4.365575034171343,
+      "ms_min": 4.326303955167532,
+      "plan_sha256": "24b9b5302fc66db2df6e0764e2ef5dfc5706a9973ffba12a817e672d3d7b8306",
+      "present_rows": 216,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "rowless_combos": 0,
+      "rows": 744,
+      "stage": "base",
+      "uncovered_combos": 528,
+      "unit": "plan.batch"
+    },
+    {
+      "combos": 744,
+      "covered_combos": 216,
+      "hashes_consistent": true,
+      "lookup": "points",
+      "missing_combos": 528,
+      "missing_rows": 528,
+      "ms_max": 15.450025908648968,
+      "ms_median": 15.381073928438127,
+      "ms_min": 15.228081028908491,
+      "plan_sha256": "24b9b5302fc66db2df6e0764e2ef5dfc5706a9973ffba12a817e672d3d7b8306",
+      "present_rows": 216,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "rowless_combos": 0,
+      "rows": 744,
+      "stage": "base",
+      "uncovered_combos": 528,
+      "unit": "plan.points"
+    },
+    {
+      "batch_ms_median": 4.365575034171343,
+      "delta_ms_median": 10.932496981695294,
+      "equal": true,
+      "orders": [
+        [
+          "batch",
+          "points"
+        ],
+        [
+          "points",
+          "batch"
+        ],
+        [
+          "batch",
+          "points"
+        ],
+        [
+          "points",
+          "batch"
+        ],
+        [
+          "batch",
+          "points"
+        ]
+      ],
+      "points_ms_median": 15.381073928438127,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "base",
+      "unit": "plan.paired"
+    },
+    {
+      "assets_accessed": 24,
+      "crosses_eight_assets": true,
+      "lookup": "batch",
+      "ms_max": 295.1157559873536,
+      "ms_median": 258.18347092717886,
+      "ms_min": 255.4967540781945,
+      "opens_median": 24.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "reads_median": 24.0,
+      "requests": 24,
+      "reuse": false,
+      "rows": 96,
+      "stage": "base",
+      "unit": "access.ordered"
+    },
+    {
+      "assets_accessed": 24,
+      "crosses_eight_assets": true,
+      "lookup": "batch",
+      "ms_max": 262.5666980165988,
+      "ms_median": 256.5354349790141,
+      "ms_min": 255.4267100058496,
+      "opens_median": 24.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "reads_median": 24.0,
+      "requests": 24,
+      "reuse": false,
+      "rows": 96,
+      "stage": "base",
+      "unit": "access.asset"
+    },
+    {
+      "asset_ms_median": 256.5354349790141,
+      "asset_opens_median": 24.0,
+      "asset_reads_median": 24.0,
+      "assets_accessed": 24,
+      "crosses_eight_assets": true,
+      "delta_ms_median": -0.6443411111831665,
+      "equal": true,
+      "fact_hits": false,
+      "ordered_ms_median": 258.18347092717886,
+      "ordered_opens_median": 24.0,
+      "ordered_reads_median": 24.0,
+      "orders": [
+        [
+          "ordered",
+          "asset"
+        ],
+        [
+          "asset",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "asset"
+        ],
+        [
+          "asset",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "asset"
+        ]
+      ],
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "requests": 24,
+      "stage": "base",
+      "unit": "access.paired"
+    },
+    {
+      "assets_accessed": 24,
+      "delta_ms_median": -262.07037293352187,
+      "equal": true,
+      "label": "points/ordered/reuse=false vs batch/asset/reuse=true",
+      "left_ms_median": 263.26251903083175,
+      "left_reads_median": 24.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "requests": 24,
+      "right_ms_median": 1.1921460973098874,
+      "right_reads_median": 0.0,
+      "stage": "base",
+      "unit": "access.mixed",
+      "warm_cache_rows": 24,
+      "warm_equal_to_fresh": true
+    },
+    {
+      "bytes": 105415,
+      "bytes_stable": true,
+      "decode_ms_median": 1.0544429533183575,
+      "encode_ms_median": 0.9514009580016136,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "base",
+      "unit": "serialization.plain"
+    },
+    {
+      "bytes": 6536,
+      "bytes_stable": true,
+      "decode_ms_median": 0.04225096199661493,
+      "encode_ms_median": 0.0682310201227665,
+      "expand_ms_median": 0.6048929644748569,
+      "factor_plan_ms_median": 0.3457979764789343,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "base",
+      "unit": "serialization.factored"
+    },
+    {
+      "decoded_equal": true,
+      "factored_bytes": 6536,
+      "factored_to_plain_ratio_median": 0.06200256130531708,
+      "plain_bytes": 105415,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "base",
+      "unit": "serialization.comparison"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 0,
+      "equal_to_warm": true,
+      "expected_cache_rows": 24,
+      "lookup": "batch",
+      "ms_max": 266.64250309113413,
+      "ms_median": 263.52661196142435,
+      "ms_min": 262.96036096755415,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "base",
+      "stats_sha256": "8317be27b614d46e4e2ddf821c2faf0c1c2ffcf6e9d0af3ce812ec02d2f4a51a",
+      "unit": "stats.fresh"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 24,
+      "equal_to_warm": true,
+      "expected_cache_rows": 24,
+      "lookup": "batch",
+      "ms_max": 293.45924500375986,
+      "ms_median": 285.895484033972,
+      "ms_min": 277.27829897776246,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "base",
+      "stats_sha256": "8317be27b614d46e4e2ddf821c2faf0c1c2ffcf6e9d0af3ce812ec02d2f4a51a",
+      "unit": "stats.cold"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 24,
+      "equal_to_warm": true,
+      "expected_cache_rows": 24,
+      "lookup": "batch",
+      "ms_max": 2.539824927225709,
+      "ms_median": 2.5271750055253506,
+      "ms_min": 2.4749540025368333,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "base",
+      "stats_sha256": "8317be27b614d46e4e2ddf821c2faf0c1c2ffcf6e9d0af3ce812ec02d2f4a51a",
+      "unit": "stats.warm"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 24,
+      "equal_to_warm": true,
+      "expected_cache_rows": 24,
+      "lookup": "batch",
+      "ms_max": 266.51018497068435,
+      "ms_median": 261.9709169957787,
+      "ms_min": 259.42527898587286,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "base",
+      "stats_sha256": "8317be27b614d46e4e2ddf821c2faf0c1c2ffcf6e9d0af3ce812ec02d2f4a51a",
+      "unit": "stats.bypass_cached"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 0,
+      "equal_to_warm": true,
+      "expected_cache_rows": 24,
+      "lookup": "batch",
+      "ms_max": 270.2107209479436,
+      "ms_median": 265.0561719201505,
+      "ms_min": 261.6479769349098,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "base",
+      "stats_sha256": "8317be27b614d46e4e2ddf821c2faf0c1c2ffcf6e9d0af3ce812ec02d2f4a51a",
+      "unit": "stats.bypass_clean"
+    },
+    {
+      "combos": 744,
+      "covered_combos": 264,
+      "hashes_consistent": true,
+      "lookup": "batch",
+      "missing_combos": 480,
+      "missing_rows": 480,
+      "ms_max": 8.70670797303319,
+      "ms_median": 4.874694044701755,
+      "ms_min": 4.832944017834961,
+      "plan_sha256": "7f34b5bbf19749b6d1df7873d3e3c17960588cb256174ab554431ab09e7c37ba",
+      "present_rows": 264,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "rowless_combos": 0,
+      "rows": 744,
+      "stage": "after_same",
+      "uncovered_combos": 480,
+      "unit": "plan.batch"
+    },
+    {
+      "combos": 744,
+      "covered_combos": 264,
+      "hashes_consistent": true,
+      "lookup": "points",
+      "missing_combos": 480,
+      "missing_rows": 480,
+      "ms_max": 16.78064197767526,
+      "ms_median": 15.675066970288754,
+      "ms_min": 15.602354891598225,
+      "plan_sha256": "7f34b5bbf19749b6d1df7873d3e3c17960588cb256174ab554431ab09e7c37ba",
+      "present_rows": 264,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "rowless_combos": 0,
+      "rows": 744,
+      "stage": "after_same",
+      "uncovered_combos": 480,
+      "unit": "plan.points"
+    },
+    {
+      "batch_ms_median": 4.874694044701755,
+      "delta_ms_median": 10.781880002468824,
+      "equal": true,
+      "orders": [
+        [
+          "batch",
+          "points"
+        ],
+        [
+          "points",
+          "batch"
+        ],
+        [
+          "batch",
+          "points"
+        ],
+        [
+          "points",
+          "batch"
+        ],
+        [
+          "batch",
+          "points"
+        ]
+      ],
+      "points_ms_median": 15.675066970288754,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_same",
+      "unit": "plan.paired"
+    },
+    {
+      "assets_accessed": 32,
+      "crosses_eight_assets": true,
+      "lookup": "batch",
+      "ms_max": 309.0811389265582,
+      "ms_median": 307.1132100885734,
+      "ms_min": 304.09529607277364,
+      "opens_median": 32.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "reads_median": 32.0,
+      "requests": 32,
+      "reuse": false,
+      "rows": 96,
+      "stage": "after_same",
+      "unit": "access.ordered"
+    },
+    {
+      "assets_accessed": 32,
+      "crosses_eight_assets": true,
+      "lookup": "batch",
+      "ms_max": 308.6037510074675,
+      "ms_median": 305.9629179770127,
+      "ms_min": 302.15863592457026,
+      "opens_median": 32.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "reads_median": 32.0,
+      "requests": 32,
+      "reuse": false,
+      "rows": 96,
+      "stage": "after_same",
+      "unit": "access.asset"
+    },
+    {
+      "asset_ms_median": 305.9629179770127,
+      "asset_opens_median": 32.0,
+      "asset_reads_median": 32.0,
+      "assets_accessed": 32,
+      "crosses_eight_assets": true,
+      "delta_ms_median": 1.490540918894112,
+      "equal": true,
+      "fact_hits": false,
+      "ordered_ms_median": 307.1132100885734,
+      "ordered_opens_median": 32.0,
+      "ordered_reads_median": 32.0,
+      "orders": [
+        [
+          "ordered",
+          "asset"
+        ],
+        [
+          "asset",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "asset"
+        ],
+        [
+          "asset",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "asset"
+        ]
+      ],
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "requests": 32,
+      "stage": "after_same",
+      "unit": "access.paired"
+    },
+    {
+      "assets_accessed": 32,
+      "delta_ms_median": -309.38012804836035,
+      "equal": true,
+      "label": "points/ordered/reuse=false vs batch/asset/reuse=true",
+      "left_ms_median": 310.83567906171083,
+      "left_reads_median": 32.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "requests": 32,
+      "right_ms_median": 1.4555510133504868,
+      "right_reads_median": 0.0,
+      "stage": "after_same",
+      "unit": "access.mixed",
+      "warm_cache_rows": 32,
+      "warm_equal_to_fresh": true
+    },
+    {
+      "bytes": 111607,
+      "bytes_stable": true,
+      "decode_ms_median": 1.0864330688491464,
+      "encode_ms_median": 1.0054520098492503,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_same",
+      "unit": "serialization.plain"
+    },
+    {
+      "bytes": 7670,
+      "bytes_stable": true,
+      "decode_ms_median": 0.04747102502733469,
+      "encode_ms_median": 0.07683096919208765,
+      "expand_ms_median": 0.6567039526998997,
+      "factor_plan_ms_median": 0.3601569915190339,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_same",
+      "unit": "serialization.factored"
+    },
+    {
+      "decoded_equal": true,
+      "factored_bytes": 7670,
+      "factored_to_plain_ratio_median": 0.0687232879658086,
+      "plain_bytes": 111607,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_same",
+      "unit": "serialization.comparison"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 0,
+      "equal_to_warm": true,
+      "expected_cache_rows": 32,
+      "lookup": "batch",
+      "ms_max": 312.1306309476495,
+      "ms_median": 310.19907107111067,
+      "ms_min": 307.9720559762791,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_same",
+      "stats_sha256": "0d4147f4059ee907df151942c0ba4eb4b4b6a37e6c61989e276338d32a7cc0b1",
+      "unit": "stats.fresh"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 32,
+      "equal_to_warm": true,
+      "expected_cache_rows": 32,
+      "lookup": "batch",
+      "ms_max": 343.2497839676216,
+      "ms_median": 327.7368099661544,
+      "ms_min": 325.04725689068437,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_same",
+      "stats_sha256": "0d4147f4059ee907df151942c0ba4eb4b4b6a37e6c61989e276338d32a7cc0b1",
+      "unit": "stats.cold"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 32,
+      "equal_to_warm": true,
+      "expected_cache_rows": 32,
+      "lookup": "batch",
+      "ms_max": 4.267132026143372,
+      "ms_median": 3.9297639159485698,
+      "ms_min": 2.8883619233965874,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_same",
+      "stats_sha256": "0d4147f4059ee907df151942c0ba4eb4b4b6a37e6c61989e276338d32a7cc0b1",
+      "unit": "stats.warm"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 32,
+      "equal_to_warm": true,
+      "expected_cache_rows": 32,
+      "lookup": "batch",
+      "ms_max": 311.48465198930353,
+      "ms_median": 310.05769898183644,
+      "ms_min": 306.58178194426,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_same",
+      "stats_sha256": "0d4147f4059ee907df151942c0ba4eb4b4b6a37e6c61989e276338d32a7cc0b1",
+      "unit": "stats.bypass_cached"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 0,
+      "equal_to_warm": true,
+      "expected_cache_rows": 32,
+      "lookup": "batch",
+      "ms_max": 317.047995980829,
+      "ms_median": 312.6856089802459,
+      "ms_min": 310.4132680455223,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_same",
+      "stats_sha256": "0d4147f4059ee907df151942c0ba4eb4b4b6a37e6c61989e276338d32a7cc0b1",
+      "unit": "stats.bypass_clean"
+    },
+    {
+      "added_assets": 8,
+      "cache_unchanged": true,
+      "counts_after": {
+        "assets": 44,
+        "cells": 31,
+        "layouts": 3,
+        "windows": 18
+      },
+      "counts_before": {
+        "assets": 36,
+        "cells": 31,
+        "layouts": 3,
+        "windows": 18
+      },
+      "counts_consistent": true,
+      "filled_missing_combos": 48,
+      "inserted": {
+        "assets": 8,
+        "layouts": 0,
+        "windows": 0
+      },
+      "no_new_missing": true,
+      "phase": "same",
+      "prior_missing_combos": 528,
+      "prior_present_rows": 216,
+      "prior_present_rows_preserved": true,
+      "prior_stats_preserved": true,
+      "prior_stats_rows": 24,
+      "remaining_missing_combos": 480,
+      "stage": "after_same",
+      "unit": "append.verify"
+    },
+    {
+      "combos": 744,
+      "covered_combos": 312,
+      "hashes_consistent": true,
+      "lookup": "batch",
+      "missing_combos": 432,
+      "missing_rows": 432,
+      "ms_max": 10.203198064118624,
+      "ms_median": 5.395954009145498,
+      "ms_min": 5.340792937204242,
+      "plan_sha256": "8b8c667406507f9cd1337076a0b77c89afcf00eaebc6664ef49f9eab4d588f01",
+      "present_rows": 312,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "rowless_combos": 0,
+      "rows": 744,
+      "stage": "after_new",
+      "uncovered_combos": 432,
+      "unit": "plan.batch"
+    },
+    {
+      "combos": 744,
+      "covered_combos": 312,
+      "hashes_consistent": true,
+      "lookup": "points",
+      "missing_combos": 432,
+      "missing_rows": 432,
+      "ms_max": 16.00828906521201,
+      "ms_median": 15.991370077244937,
+      "ms_min": 15.958381001837552,
+      "plan_sha256": "8b8c667406507f9cd1337076a0b77c89afcf00eaebc6664ef49f9eab4d588f01",
+      "present_rows": 312,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "rowless_combos": 0,
+      "rows": 744,
+      "stage": "after_new",
+      "uncovered_combos": 432,
+      "unit": "plan.points"
+    },
+    {
+      "batch_ms_median": 5.395954009145498,
+      "delta_ms_median": 10.59541606809944,
+      "equal": true,
+      "orders": [
+        [
+          "batch",
+          "points"
+        ],
+        [
+          "points",
+          "batch"
+        ],
+        [
+          "batch",
+          "points"
+        ],
+        [
+          "points",
+          "batch"
+        ],
+        [
+          "batch",
+          "points"
+        ]
+      ],
+      "points_ms_median": 15.991370077244937,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_new",
+      "unit": "plan.paired"
+    },
+    {
+      "assets_accessed": 36,
+      "crosses_eight_assets": true,
+      "lookup": "batch",
+      "ms_max": 335.5212099850178,
+      "ms_median": 328.07215803768486,
+      "ms_min": 326.12195098772645,
+      "opens_median": 36.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "reads_median": 36.0,
+      "requests": 36,
+      "reuse": false,
+      "rows": 96,
+      "stage": "after_new",
+      "unit": "access.ordered"
+    },
+    {
+      "assets_accessed": 36,
+      "crosses_eight_assets": true,
+      "lookup": "batch",
+      "ms_max": 332.79260399285704,
+      "ms_median": 330.356384976767,
+      "ms_min": 327.5131230475381,
+      "opens_median": 36.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "reads_median": 36.0,
+      "requests": 36,
+      "reuse": false,
+      "rows": 96,
+      "stage": "after_new",
+      "unit": "access.asset"
+    },
+    {
+      "asset_ms_median": 330.356384976767,
+      "asset_opens_median": 36.0,
+      "asset_reads_median": 36.0,
+      "assets_accessed": 36,
+      "crosses_eight_assets": true,
+      "delta_ms_median": 1.789146102964878,
+      "equal": true,
+      "fact_hits": false,
+      "ordered_ms_median": 328.07215803768486,
+      "ordered_opens_median": 36.0,
+      "ordered_reads_median": 36.0,
+      "orders": [
+        [
+          "ordered",
+          "asset"
+        ],
+        [
+          "asset",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "asset"
+        ],
+        [
+          "asset",
+          "ordered"
+        ],
+        [
+          "ordered",
+          "asset"
+        ]
+      ],
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "requests": 36,
+      "stage": "after_new",
+      "unit": "access.paired"
+    },
+    {
+      "assets_accessed": 36,
+      "delta_ms_median": -333.93384993541986,
+      "equal": true,
+      "label": "points/ordered/reuse=false vs batch/asset/reuse=true",
+      "left_ms_median": 335.56792500894517,
+      "left_reads_median": 36.0,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "requests": 36,
+      "right_ms_median": 1.5686930855736136,
+      "right_reads_median": 0.0,
+      "stage": "after_new",
+      "unit": "access.mixed",
+      "warm_cache_rows": 36,
+      "warm_equal_to_fresh": true
+    },
+    {
+      "bytes": 117787,
+      "bytes_stable": true,
+      "decode_ms_median": 1.1351850116625428,
+      "encode_ms_median": 1.0519729694351554,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_new",
+      "unit": "serialization.plain"
+    },
+    {
+      "bytes": 9299,
+      "bytes_stable": true,
+      "decode_ms_median": 0.05874107591807842,
+      "encode_ms_median": 0.09300210513174534,
+      "expand_ms_median": 0.7374059641733766,
+      "factor_plan_ms_median": 0.4725699545815587,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_new",
+      "unit": "serialization.factored"
+    },
+    {
+      "decoded_equal": true,
+      "factored_bytes": 9299,
+      "factored_to_plain_ratio_median": 0.0789475918395069,
+      "plain_bytes": 117787,
+      "query_sha256": "7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05",
+      "stage": "after_new",
+      "unit": "serialization.comparison"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 0,
+      "equal_to_warm": true,
+      "expected_cache_rows": 36,
+      "lookup": "batch",
+      "ms_max": 341.21276100631803,
+      "ms_median": 337.31077099218965,
+      "ms_min": 331.65359299164265,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_new",
+      "stats_sha256": "cb335b6b43865784cbd6f388ddae55d4423c084f16f94924640f88a88030fd05",
+      "unit": "stats.fresh"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 36,
+      "equal_to_warm": true,
+      "expected_cache_rows": 36,
+      "lookup": "batch",
+      "ms_max": 359.5757110742852,
+      "ms_median": 354.2531600687653,
+      "ms_min": 350.7009180029854,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_new",
+      "stats_sha256": "cb335b6b43865784cbd6f388ddae55d4423c084f16f94924640f88a88030fd05",
+      "unit": "stats.cold"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 36,
+      "equal_to_warm": true,
+      "expected_cache_rows": 36,
+      "lookup": "batch",
+      "ms_max": 4.305341048166156,
+      "ms_median": 3.2360879704356194,
+      "ms_min": 3.1922479392960668,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_new",
+      "stats_sha256": "cb335b6b43865784cbd6f388ddae55d4423c084f16f94924640f88a88030fd05",
+      "unit": "stats.warm"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 36,
+      "equal_to_warm": true,
+      "expected_cache_rows": 36,
+      "lookup": "batch",
+      "ms_max": 335.3545540012419,
+      "ms_median": 334.36118299141526,
+      "ms_min": 328.8262530695647,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_new",
+      "stats_sha256": "cb335b6b43865784cbd6f388ddae55d4423c084f16f94924640f88a88030fd05",
+      "unit": "stats.bypass_cached"
+    },
+    {
+      "access": "asset",
+      "cache_counts_ok": true,
+      "cache_rows": 0,
+      "equal_to_warm": true,
+      "expected_cache_rows": 36,
+      "lookup": "batch",
+      "ms_max": 340.6069859629497,
+      "ms_median": 339.37583304941654,
+      "ms_min": 335.4553220560774,
+      "plan_fields_equal": true,
+      "query_sha256": "02502b2c20fe52a6a34091591ac0d771db1df55019b043fe26f40e4f6276b868",
+      "rows": 96,
+      "stage": "after_new",
+      "stats_sha256": "cb335b6b43865784cbd6f388ddae55d4423c084f16f94924640f88a88030fd05",
+      "unit": "stats.bypass_clean"
+    },
+    {
+      "added_assets": 8,
+      "cache_unchanged": true,
+      "counts_after": {
+        "assets": 52,
+        "cells": 31,
+        "layouts": 5,
+        "windows": 30
+      },
+      "counts_before": {
+        "assets": 44,
+        "cells": 31,
+        "layouts": 3,
+        "windows": 18
+      },
+      "counts_consistent": true,
+      "filled_missing_combos": 48,
+      "inserted": {
+        "assets": 8,
+        "layouts": 2,
+        "windows": 12
+      },
+      "no_new_missing": true,
+      "phase": "new",
+      "prior_missing_combos": 480,
+      "prior_present_rows": 264,
+      "prior_present_rows_preserved": true,
+      "prior_stats_preserved": true,
+      "prior_stats_rows": 32,
+      "remaining_missing_combos": 432,
+      "stage": "after_new",
+      "unit": "append.verify"
+    }
+  ],
+  "versions": {
+    "gdal": "3.12.2",
+    "h3": "4.5.1",
+    "numpy": "2.5.5",
+    "pyproj": "3.8.0",
+    "python": "3.12.14",
+    "rasterio": "1.5.2",
+    "shapely": "2.2.0",
+    "sqlite": "3.53.1"
+  }
+}

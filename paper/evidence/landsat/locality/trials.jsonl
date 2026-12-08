@@ -1,0 +1,10 @@
+{"cells": 1, "round": 0, "order": ["ordered", "asset"], "methods": {"ordered": {"ms": 75.546154, "opens": 9, "reads": 9}, "asset": {"ms": 56.22501, "opens": 9, "reads": 9}}}
+{"cells": 1, "round": 1, "order": ["asset", "ordered"], "methods": {"asset": {"ms": 55.490642, "opens": 9, "reads": 9}, "ordered": {"ms": 55.470992, "opens": 9, "reads": 9}}}
+{"cells": 1, "round": 2, "order": ["ordered", "asset"], "methods": {"ordered": {"ms": 55.264007, "opens": 9, "reads": 9}, "asset": {"ms": 55.505633, "opens": 9, "reads": 9}}}
+{"cells": 1, "round": 3, "order": ["asset", "ordered"], "methods": {"asset": {"ms": 57.767786, "opens": 9, "reads": 9}, "ordered": {"ms": 55.476903, "opens": 9, "reads": 9}}}
+{"cells": 1, "round": 4, "order": ["ordered", "asset"], "methods": {"ordered": {"ms": 56.070466, "opens": 9, "reads": 9}, "asset": {"ms": 55.968374, "opens": 9, "reads": 9}}}
+{"cells": 3, "round": 0, "order": ["ordered", "asset"], "methods": {"ordered": {"ms": 166.96769, "opens": 27, "reads": 27}, "asset": {"ms": 73.300461, "opens": 9, "reads": 27}}}
+{"cells": 3, "round": 1, "order": ["asset", "ordered"], "methods": {"asset": {"ms": 73.400483, "opens": 9, "reads": 27}, "ordered": {"ms": 165.26229, "opens": 27, "reads": 27}}}
+{"cells": 3, "round": 2, "order": ["ordered", "asset"], "methods": {"ordered": {"ms": 167.466517, "opens": 27, "reads": 27}, "asset": {"ms": 75.289015, "opens": 9, "reads": 27}}}
+{"cells": 3, "round": 3, "order": ["asset", "ordered"], "methods": {"asset": {"ms": 74.073998, "opens": 9, "reads": 27}, "ordered": {"ms": 168.940062, "opens": 27, "reads": 27}}}
+{"cells": 3, "round": 4, "order": ["ordered", "asset"], "methods": {"ordered": {"ms": 171.89793, "opens": 27, "reads": 27}, "asset": {"ms": 75.277816, "opens": 9, "reads": 27}}}

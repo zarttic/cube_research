@@ -1,0 +1,200 @@
+{
+  "manifest_sha256": "8ed7c56ff5e12ab8f6ebb8ad791ffb7ba90fa040d92f9cb3317bd511f744b70f",
+  "source_sha256": {
+    "benchmark_cube_distributed.py": "8a1eb62f2960ff5586f04c550d061dba8794fb2308c98fb57a3d73d211c86eab",
+    "cube_worker.py": "213b560b47c8c1dcbaf375ab657d94d69cad131550512438ce5396924cb13939"
+  },
+  "transport": "persistent SSH with newline-delimited JSON; excludes SSH setup",
+  "coordinator_versions": {
+    "python": "3.12.14",
+    "rasterio": "1.5.2",
+    "gdal": "3.12.2",
+    "h3": "4.5.1",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "numpy": "2.5.5",
+    "sqlite": "3.53.1"
+  },
+  "worker_versions": {
+    "10.136.1.13": {
+      "worker": "cube_worker.py",
+      "version": 1,
+      "python": "3.8.10",
+      "rasterio": "1.3.11",
+      "gdal": "3.9.2",
+      "h3": "4.4.2",
+      "numpy": "1.24.4",
+      "shapely": "2.0.7",
+      "pyproj": "3.5.0",
+      "max_open": 8,
+      "assets": 6
+    },
+    "10.136.1.14": {
+      "worker": "cube_worker.py",
+      "version": 1,
+      "python": "3.8.10",
+      "rasterio": "1.3.11",
+      "gdal": "3.9.2",
+      "h3": "4.4.2",
+      "numpy": "1.24.4",
+      "shapely": "2.0.7",
+      "pyproj": "3.5.0",
+      "max_open": 8,
+      "assets": 6
+    }
+  },
+  "placement": "balanced",
+  "assets": [
+    {
+      "id": "s11_2000_Albedo",
+      "sha256": "79c6d553086a14e089d6598f1cbff40a35c33cdbe08c5b5d0a3c1e3d70ccedf5",
+      "host": "10.136.1.14"
+    },
+    {
+      "id": "s11_2000_Desertification",
+      "sha256": "6f1d4a2af467bb13d130d2587da8565bc8af778d5a07743c9a36dc1efecc24a1",
+      "host": "10.136.1.14"
+    },
+    {
+      "id": "s11_2000_NDVI",
+      "sha256": "aef963c7d2f5a55c8d0c4864dafd9eb04bf9a32541ae8bbc2835160db680589a",
+      "host": "10.136.1.13"
+    },
+    {
+      "id": "s11_2000_TGSI",
+      "sha256": "047111b5698b38f38aadb035a754248fc341fe06e43cd6b1903e842a1ac9db4c",
+      "host": "10.136.1.13"
+    },
+    {
+      "id": "s11_2001_Albedo",
+      "sha256": "774b5fff2e2190419fcdd6911f1be33c356f2cd2ecc0a044dead49f6bed8a380",
+      "host": "10.136.1.14"
+    },
+    {
+      "id": "s11_2001_Desertification",
+      "sha256": "a2435b89c1f636ffd8ae712c12cc899d202c532685d7b9e346cc15de6dbebdb4",
+      "host": "10.136.1.14"
+    },
+    {
+      "id": "s11_2001_NDVI",
+      "sha256": "8d333bba375b632ef226b48bca638fb34b6e0258d1f174eaa0ee3c4908a22416",
+      "host": "10.136.1.13"
+    },
+    {
+      "id": "s11_2001_TGSI",
+      "sha256": "30f5fdb976035997d485c7cd6caa1caecc4a91b80014ffced6f2881ffdf4d10b",
+      "host": "10.136.1.13"
+    },
+    {
+      "id": "s11_2002_Albedo",
+      "sha256": "10242bd3395990313e2115f86a32e206a5d75ac073e0276882fa55827909ea4c",
+      "host": "10.136.1.14"
+    },
+    {
+      "id": "s11_2002_Desertification",
+      "sha256": "6ea5301edb60e1d2dfc97fec49e8fcca124e4175591e7a4a15ade9fd5b86188f",
+      "host": "10.136.1.14"
+    },
+    {
+      "id": "s11_2002_NDVI",
+      "sha256": "9d0bdc135051a9be3e5685e29f7753eab66097409217385576f52b5bd745d075",
+      "host": "10.136.1.13"
+    },
+    {
+      "id": "s11_2002_TGSI",
+      "sha256": "68185d91e71a2761d513b19ad18f3c2da6fbe7bc912edd1f284c94bbacc558c2",
+      "host": "10.136.1.13"
+    }
+  ],
+  "workloads": {
+    "one": [
+      [
+        "883185b703fffff"
+      ],
+      [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      [
+        "Albedo",
+        "Desertification",
+        "NDVI",
+        "TGSI"
+      ]
+    ],
+    "six": [
+      [
+        "883185b703fffff",
+        "883185b709fffff",
+        "883185b70bfffff",
+        "883185b71dfffff",
+        "883185b755fffff",
+        "883185b757fffff",
+        "88318522a1fffff"
+      ],
+      [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      [
+        "Albedo",
+        "Desertification",
+        "NDVI",
+        "TGSI"
+      ]
+    ]
+  },
+  "repeats": 6,
+  "arms": {
+    "serial": [
+      "points",
+      "plain",
+      "ordered",
+      false,
+      false
+    ],
+    "parallel": [
+      "points",
+      "plain",
+      "ordered",
+      false,
+      true
+    ],
+    "batch": [
+      "batch",
+      "plain",
+      "ordered",
+      false,
+      true
+    ],
+    "grouped": [
+      "batch",
+      "plain",
+      "asset",
+      false,
+      true
+    ],
+    "factored": [
+      "batch",
+      "factored",
+      "asset",
+      false,
+      true
+    ],
+    "warm": [
+      "batch",
+      "factored",
+      "asset",
+      true,
+      true
+    ]
+  }
+}

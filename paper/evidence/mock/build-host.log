@@ -1,0 +1,39 @@
+dataset: data/cog_v14/D0_M/r00
+manifest_sha256: 8ed7c56ff5e12ab8f6ebb8ad791ffb7ba90fa040d92f9cb3317bd511f744b70f
+versions: {"gdal": "3.12.2", "h3": "4.5.1", "numpy": "2.5.5", "pyproj": "3.8.0", "python": "3.12.14", "rasterio": "1.5.2", "shapely": "2.2.0", "sqlite": "3.53.1"}
+assets: base=36 same=8 new=8
+cells=31 probe_cells=4 years=[2000, 2001, 2002, 2003, 2004, 2005] variables=['Albedo', 'Desertification', 'NDVI', 'TGSI']
+WARN: the manifest identifies mock or synthetic data (dataset='data/cog_v14/D0_M/r00', source_kind='mock'); these numbers are not real-data evidence and must not stand in for a full run
+phase base: s00_2000_Albedo, s00_2000_Desertification, s00_2000_NDVI, s00_2000_TGSI, s00_2001_Albedo, s00_2001_Desertification, s00_2001_NDVI, s00_2001_TGSI, s00_2002_Albedo, s00_2002_Desertification, s00_2002_NDVI, s00_2002_TGSI, s11_2000_Albedo, s11_2000_Desertification, s11_2000_NDVI, s11_2000_TGSI, s11_2001_Albedo, s11_2001_Desertification, s11_2001_NDVI, s11_2001_TGSI, s11_2002_Albedo, s11_2002_Desertification, s11_2002_NDVI, s11_2002_TGSI, s22_2000_Albedo, s22_2000_Desertification, s22_2000_NDVI, s22_2000_TGSI, s22_2001_Albedo, s22_2001_Desertification, s22_2001_NDVI, s22_2001_TGSI, s22_2002_Albedo, s22_2002_Desertification, s22_2002_NDVI, s22_2002_TGSI
+phase same: s11_2003_Albedo, s11_2003_Desertification, s11_2003_NDVI, s11_2003_TGSI, s11_2004_Albedo, s11_2004_Desertification, s11_2004_NDVI, s11_2004_TGSI
+phase new: s01_2005_Albedo, s01_2005_Desertification, s01_2005_NDVI, s01_2005_TGSI, s21_2005_Albedo, s21_2005_Desertification, s21_2005_NDVI, s21_2005_TGSI
+trial 1/5
+base modes: flat, shared
+cases: same, new
+arms: flat/append, flat/rebuild, shared/append, shared/rebuild
+case same: plan=744 missing=480 probe=96 oracle=checked
+case new: plan=744 missing=480 probe=96 oracle=checked
+trial 2/5
+base modes: shared, flat
+cases: new, same
+arms: flat/rebuild, shared/append, shared/rebuild, flat/append
+case new: plan=744 missing=480 probe=96 oracle=checked
+case same: plan=744 missing=480 probe=96 oracle=checked
+trial 3/5
+base modes: flat, shared
+cases: same, new
+arms: shared/append, shared/rebuild, flat/append, flat/rebuild
+case same: plan=744 missing=480 probe=96 oracle=checked
+case new: plan=744 missing=480 probe=96 oracle=checked
+trial 4/5
+base modes: shared, flat
+cases: new, same
+arms: shared/rebuild, flat/append, flat/rebuild, shared/append
+case new: plan=744 missing=480 probe=96 oracle=checked
+case same: plan=744 missing=480 probe=96 oracle=checked
+trial 5/5
+base modes: flat, shared
+cases: same, new
+arms: flat/append, flat/rebuild, shared/append, shared/rebuild
+case same: plan=744 missing=480 probe=96 oracle=checked
+case new: plan=744 missing=480 probe=96 oracle=checked

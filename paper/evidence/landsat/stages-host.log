@@ -1,0 +1,6 @@
+dataset: data/real_v14/D2
+manifest_sha256: b41b43f71bb548abf9f2222913f88e516c18c5c4b4bbed791bf75c804f20b9e8
+query_sha256: 5a859269ef8d71b6440301e4abc113e71508a4c3b21ced033a8412b343652844
+assets: base=27, same=6, new=6
+cells=37 probe_cells=4 years=[2018, 2019, 2020, 2021] variables=['Albedo', 'NDVI', 'TGSI']
+repeats=5 stages=['base', 'after_same', 'after_new']

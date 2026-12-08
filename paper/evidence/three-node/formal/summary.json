@@ -1,0 +1,314 @@
+{
+  "scope": {
+    "source_manifest": "/home/liyajun/projects/cube_research/dggs_adaptive_access/manifests/v15/formal_published_multivariable_20261205T064116Z.json",
+    "source_manifest_sha256": "26f8a55b6723d5e6485352321f6c60a120f511dcce60edaa82eec6ce492ddcd5",
+    "api": "http://127.0.0.1:8101",
+    "groups": [
+      "small-0",
+      "small-1",
+      "large-0",
+      "large-1"
+    ],
+    "small_groups": [
+      "small-0",
+      "small-1"
+    ],
+    "wide_groups": [
+      "large-0",
+      "large-1"
+    ],
+    "repeats": 3,
+    "arms": [
+      "stats",
+      "series"
+    ],
+    "coordinator_requests": 72,
+    "direct_worker_requests": 36,
+    "materialize": false,
+    "selection_sha256": "efb9d457de508254d84bb74c4536f2b1ca35fb5f48bf3976372c227f6c986ab1"
+  },
+  "coordinator": [
+    {
+      "size": "small",
+      "arm": "stats",
+      "requests": 12,
+      "groups": 2,
+      "facts_total": 576,
+      "bytes_total": 391164,
+      "correct": true,
+      "request_ms_p50": 34.32546462863684,
+      "batch_ms_p50": 70.44844422489405
+    },
+    {
+      "size": "small",
+      "arm": "series",
+      "requests": 12,
+      "groups": 2,
+      "facts_total": 576,
+      "bytes_total": 394656,
+      "correct": true,
+      "request_ms_p50": 32.437545247375965,
+      "batch_ms_p50": 70.07576152682304
+    },
+    {
+      "size": "large",
+      "arm": "stats",
+      "requests": 24,
+      "groups": 2,
+      "facts_total": 9216,
+      "bytes_total": 6271335,
+      "correct": true,
+      "request_ms_p50": 101.03838238865137,
+      "batch_ms_p50": 479.86654192209244
+    },
+    {
+      "size": "large",
+      "arm": "series",
+      "requests": 24,
+      "groups": 2,
+      "facts_total": 9216,
+      "bytes_total": 6301359,
+      "correct": true,
+      "request_ms_p50": 108.73956326395273,
+      "batch_ms_p50": 518.2215478271246
+    }
+  ],
+  "direct_worker": [
+    {
+      "size": "small",
+      "arm": "stats",
+      "worker_requests": 12,
+      "groups": 2,
+      "facts_total": 576,
+      "bytes_total": 405192,
+      "correct": true,
+      "request_ms_p50": 19.608980044722557,
+      "batch_ms_p50": 47.823539935052395
+    },
+    {
+      "size": "large",
+      "arm": "stats",
+      "worker_requests": 24,
+      "groups": 2,
+      "facts_total": 9216,
+      "bytes_total": 6492927,
+      "correct": true,
+      "request_ms_p50": 59.36651024967432,
+      "batch_ms_p50": 353.09227742254734
+    }
+  ],
+  "paired": {
+    "coordinator": {
+      "small": {
+        "samples": 6,
+        "stats_over_series_p50": 0.9790350704279975
+      },
+      "large": {
+        "samples": 6,
+        "stats_over_series_p50": 0.9615252146658435
+      }
+    },
+    "direct_worker_over_coordinator": {
+      "small": {
+        "samples": 6,
+        "direct_worker_over_coordinator_p50": 0.6537340789884286
+      },
+      "large": {
+        "samples": 6,
+        "direct_worker_over_coordinator_p50": 0.7250121835920743
+      }
+    }
+  },
+  "verification": {
+    "coordinator_requests_all_match": true,
+    "coordinator_batches_all_correct": true,
+    "direct_worker_batches_all_match": true,
+    "published_runs_returned": 0,
+    "missing_rows": 0,
+    "expected_facts_total": 19584,
+    "observed_facts_total": 19584
+  },
+  "workers": [
+    {
+      "url": "http://127.0.0.1:8101",
+      "http_ms": 23.469384759664536,
+      "bytes": 303,
+      "node": null,
+      "counts": {
+        "products": 5,
+        "slices": 125,
+        "layouts": 2,
+        "scopes": 1,
+        "windows": 512,
+        "facts": 64000,
+        "workerSlices": 125
+      },
+      "root": "/home/liyajun/projects/sand_platform/data/cube",
+      "storage": "postgresql"
+    },
+    {
+      "url": "http://127.0.0.1:18202",
+      "http_ms": 55.883828550577164,
+      "bytes": 368,
+      "node": "w14",
+      "counts": {
+        "products": 8,
+        "slices": 83,
+        "layouts": 8,
+        "scopes": 1,
+        "windows": 602,
+        "facts": 37505,
+        "workerSlices": 0
+      },
+      "root": "/home/liyajun/projects/sandcube_worker/data/cube",
+      "storage": "postgresql"
+    }
+  ],
+  "plans": [
+    {
+      "type": "plan",
+      "group": "small-0",
+      "size": "small",
+      "product": "kzq_albedo",
+      "records": 48,
+      "plan_ms": 39.12801295518875,
+      "plan_bytes": 14716,
+      "workers": {
+        "http://127.0.0.1:18202": 6
+      }
+    },
+    {
+      "type": "plan",
+      "group": "small-0",
+      "size": "small",
+      "product": "kzq_ndvi",
+      "records": 48,
+      "plan_ms": 50.704339519143105,
+      "plan_bytes": 14328,
+      "workers": {
+        "http://127.0.0.1:18202": 6
+      }
+    },
+    {
+      "type": "plan",
+      "group": "small-1",
+      "size": "small",
+      "product": "kzq_albedo",
+      "records": 48,
+      "plan_ms": 43.18545386195183,
+      "plan_bytes": 14698,
+      "workers": {
+        "http://127.0.0.1:18202": 6
+      }
+    },
+    {
+      "type": "plan",
+      "group": "small-1",
+      "size": "small",
+      "product": "kzq_ndvi",
+      "records": 48,
+      "plan_ms": 39.476316422224045,
+      "plan_bytes": 14310,
+      "workers": {
+        "http://127.0.0.1:18202": 6
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-0",
+      "size": "large",
+      "product": "kzq_albedo",
+      "records": 384,
+      "plan_ms": 110.59742607176304,
+      "plan_bytes": 115816,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-0",
+      "size": "large",
+      "product": "kzq_msavi",
+      "records": 384,
+      "plan_ms": 118.77607554197311,
+      "plan_bytes": 115430,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-0",
+      "size": "large",
+      "product": "kzq_ndvi",
+      "records": 384,
+      "plan_ms": 105.16963712871075,
+      "plan_bytes": 112740,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-0",
+      "size": "large",
+      "product": "kzq_tgsi",
+      "records": 384,
+      "plan_ms": 116.8917715549469,
+      "plan_bytes": 115044,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-1",
+      "size": "large",
+      "product": "kzq_albedo",
+      "records": 384,
+      "plan_ms": 114.2699159681797,
+      "plan_bytes": 115840,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-1",
+      "size": "large",
+      "product": "kzq_msavi",
+      "records": 384,
+      "plan_ms": 123.70390817523003,
+      "plan_bytes": 115454,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-1",
+      "size": "large",
+      "product": "kzq_ndvi",
+      "records": 384,
+      "plan_ms": 154.22500297427177,
+      "plan_bytes": 112764,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    },
+    {
+      "type": "plan",
+      "group": "large-1",
+      "size": "large",
+      "product": "kzq_tgsi",
+      "records": 384,
+      "plan_ms": 123.25325421988964,
+      "plan_bytes": 115068,
+      "workers": {
+        "http://127.0.0.1:18202": 12
+      }
+    }
+  ],
+  "source_sha256": "a5e6cf308ab84499f08a72a68079cd97e251d9e85383b9d97acb915dd8baf409"
+}

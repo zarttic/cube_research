@@ -1,0 +1,6 @@
+dataset: data/cog_v14/D0_M/r00
+manifest_sha256: 8ed7c56ff5e12ab8f6ebb8ad791ffb7ba90fa040d92f9cb3317bd511f744b70f
+query_sha256: 7298f2c3a6ab1025365463344c71e004ab4cf1257e63a333f93d456a75e0ce05
+assets: base=36, same=8, new=8
+cells=31 probe_cells=4 years=[2000, 2001, 2002, 2003, 2004, 2005] variables=['Albedo', 'Desertification', 'NDVI', 'TGSI']
+repeats=5 stages=['base', 'after_same', 'after_new']

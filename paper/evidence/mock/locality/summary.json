@@ -1,0 +1,72 @@
+{
+  "dataset": "data/cog_v14/D0_M/r00",
+  "manifest_sha256": "8ed7c56ff5e12ab8f6ebb8ad791ffb7ba90fa040d92f9cb3317bd511f744b70f",
+  "script_sha256": "1c23b3e7a1a590a09395dbbb8c0a599ddebdf73eec253773897324abfe921c7c",
+  "versions": {
+    "python": "3.12.14",
+    "rasterio": "1.5.2",
+    "gdal": "3.12.2",
+    "h3": "4.5.1",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "numpy": "2.5.5",
+    "sqlite": "3.53.1"
+  },
+  "selected_cells": [
+    "8831a304c9fffff",
+    "8831a304cbfffff",
+    "8831a304cdfffff"
+  ],
+  "matched_assets": [
+    "s00_2000_Albedo",
+    "s00_2000_Desertification",
+    "s00_2000_NDVI",
+    "s00_2000_TGSI",
+    "s00_2001_Albedo",
+    "s00_2001_Desertification",
+    "s00_2001_NDVI",
+    "s00_2001_TGSI",
+    "s00_2002_Albedo",
+    "s00_2002_Desertification",
+    "s00_2002_NDVI",
+    "s00_2002_TGSI"
+  ],
+  "repeats": 5,
+  "ok": true,
+  "rows": [
+    {
+      "cells": 1,
+      "assets": 12,
+      "ordered_over_asset": 0.995730397992131,
+      "medians": {
+        "ordered": {
+          "ms": 187.916505,
+          "opens": 12,
+          "reads": 12
+        },
+        "asset": {
+          "ms": 187.930934,
+          "opens": 12,
+          "reads": 12
+        }
+      }
+    },
+    {
+      "cells": 3,
+      "assets": 12,
+      "ordered_over_asset": 1.6514315004132694,
+      "medians": {
+        "ordered": {
+          "ms": 342.152822,
+          "opens": 36,
+          "reads": 36
+        },
+        "asset": {
+          "ms": 206.652364,
+          "opens": 12,
+          "reads": 36
+        }
+      }
+    }
+  ]
+}

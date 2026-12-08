@@ -1,0 +1,493 @@
+{
+  "dataset": "data/cog_v14/D0_M/r00",
+  "assets": [
+    {
+      "id": "s00_2000_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s00_2000_Albedo.tif",
+      "year": 2000,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "7b7335a19dfbccf45da48f36eb09cefe9bd3566f83e9eece05a8c68abd47e576"
+    },
+    {
+      "id": "s00_2000_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s00_2000_Desertification.tif",
+      "year": 2000,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "ba8a2f94b6b344323e88f28a4046bf9bdf22d5f262f8ce60eb01c453f9359d08"
+    },
+    {
+      "id": "s00_2000_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s00_2000_NDVI.tif",
+      "year": 2000,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "8ca5079b3adeddb1b4f8a0e093a3d13c93111afb2288aacd68e439348aaf2127"
+    },
+    {
+      "id": "s00_2000_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s00_2000_TGSI.tif",
+      "year": 2000,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "3125fb123781a8f1183c461b3243ef292b6a185418d8ade42aa5dd13e250ceca"
+    },
+    {
+      "id": "s00_2001_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s00_2001_Albedo.tif",
+      "year": 2001,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "66c3873d6ad1e5cd0953a40260fa9ca82c614e555061358d70241e9a53633b38"
+    },
+    {
+      "id": "s00_2001_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s00_2001_Desertification.tif",
+      "year": 2001,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "693dab48e562c398b8f475f559ead9f7656153b20f1f1cfa5f00cea06bb4da17"
+    },
+    {
+      "id": "s00_2001_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s00_2001_NDVI.tif",
+      "year": 2001,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "2687844e3f87837096a842cf2713423f2a579a3e6a224f23add1ffbf8f2b94b9"
+    },
+    {
+      "id": "s00_2001_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s00_2001_TGSI.tif",
+      "year": 2001,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "283e83c78c751ef238d9e5d43d7e06607ff04233a487450339c14cc78cefda0f"
+    },
+    {
+      "id": "s00_2002_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s00_2002_Albedo.tif",
+      "year": 2002,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "3209b7989387fbd9b7b99d5471317bcb56298a9fb72a2d11e7530a0d8671e3e0"
+    },
+    {
+      "id": "s00_2002_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s00_2002_Desertification.tif",
+      "year": 2002,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "fa40ed4dc73e774bd93e7d41fd6296cc5a246c33e7c6168eda827e21282d00ae"
+    },
+    {
+      "id": "s00_2002_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s00_2002_NDVI.tif",
+      "year": 2002,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "ef146213f1083d54960870d2f47f736a900a1ea23521d6eeb4399b11b88d1b07"
+    },
+    {
+      "id": "s00_2002_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s00_2002_TGSI.tif",
+      "year": 2002,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "17ec4c4ce9a22230016f88cd0725f9d51e1c9a15553e570a924f8e18cb1f74b3"
+    },
+    {
+      "id": "s11_2000_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s11_2000_Albedo.tif",
+      "year": 2000,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "79c6d553086a14e089d6598f1cbff40a35c33cdbe08c5b5d0a3c1e3d70ccedf5"
+    },
+    {
+      "id": "s11_2000_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s11_2000_Desertification.tif",
+      "year": 2000,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "6f1d4a2af467bb13d130d2587da8565bc8af778d5a07743c9a36dc1efecc24a1"
+    },
+    {
+      "id": "s11_2000_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s11_2000_NDVI.tif",
+      "year": 2000,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "aef963c7d2f5a55c8d0c4864dafd9eb04bf9a32541ae8bbc2835160db680589a"
+    },
+    {
+      "id": "s11_2000_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s11_2000_TGSI.tif",
+      "year": 2000,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "047111b5698b38f38aadb035a754248fc341fe06e43cd6b1903e842a1ac9db4c"
+    },
+    {
+      "id": "s11_2001_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s11_2001_Albedo.tif",
+      "year": 2001,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "774b5fff2e2190419fcdd6911f1be33c356f2cd2ecc0a044dead49f6bed8a380"
+    },
+    {
+      "id": "s11_2001_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s11_2001_Desertification.tif",
+      "year": 2001,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "a2435b89c1f636ffd8ae712c12cc899d202c532685d7b9e346cc15de6dbebdb4"
+    },
+    {
+      "id": "s11_2001_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s11_2001_NDVI.tif",
+      "year": 2001,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "8d333bba375b632ef226b48bca638fb34b6e0258d1f174eaa0ee3c4908a22416"
+    },
+    {
+      "id": "s11_2001_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s11_2001_TGSI.tif",
+      "year": 2001,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "30f5fdb976035997d485c7cd6caa1caecc4a91b80014ffced6f2881ffdf4d10b"
+    },
+    {
+      "id": "s11_2002_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s11_2002_Albedo.tif",
+      "year": 2002,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "10242bd3395990313e2115f86a32e206a5d75ac073e0276882fa55827909ea4c"
+    },
+    {
+      "id": "s11_2002_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s11_2002_Desertification.tif",
+      "year": 2002,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "6ea5301edb60e1d2dfc97fec49e8fcca124e4175591e7a4a15ade9fd5b86188f"
+    },
+    {
+      "id": "s11_2002_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s11_2002_NDVI.tif",
+      "year": 2002,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "9d0bdc135051a9be3e5685e29f7753eab66097409217385576f52b5bd745d075"
+    },
+    {
+      "id": "s11_2002_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s11_2002_TGSI.tif",
+      "year": 2002,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "68185d91e71a2761d513b19ad18f3c2da6fbe7bc912edd1f284c94bbacc558c2"
+    },
+    {
+      "id": "s22_2000_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s22_2000_Albedo.tif",
+      "year": 2000,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "2ecf32b681903de5c8043e4136fafe5f4a24185b9754197ef1e0555b5d959b27"
+    },
+    {
+      "id": "s22_2000_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s22_2000_Desertification.tif",
+      "year": 2000,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "159de975abf227f463e71d277df2e47107641564d0a9a4746971f0a15e07c557"
+    },
+    {
+      "id": "s22_2000_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s22_2000_NDVI.tif",
+      "year": 2000,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "2ae799c559869ee5aa8acd6841e16ea113e8003eed31b017395ad895cd0cf804"
+    },
+    {
+      "id": "s22_2000_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s22_2000_TGSI.tif",
+      "year": 2000,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "abc924e0a9839c01fe59654be4a61b43a1b82aa7f7ebd0a05529146629e604ba"
+    },
+    {
+      "id": "s22_2001_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s22_2001_Albedo.tif",
+      "year": 2001,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "d5ed5055425e77b7a0cfada2c782ab3af8d38ecc660e1e744caa2622f1711a07"
+    },
+    {
+      "id": "s22_2001_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s22_2001_Desertification.tif",
+      "year": 2001,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "4e9bddc9e1fc74c6cdbe6d2fd9de933b8423264fede4386ded32cdd5b96ec5ab"
+    },
+    {
+      "id": "s22_2001_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s22_2001_NDVI.tif",
+      "year": 2001,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "f62530d88fec1571eb091301ad4a907739907378c95e5f600292e2fd95b1fc0a"
+    },
+    {
+      "id": "s22_2001_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s22_2001_TGSI.tif",
+      "year": 2001,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "ab77b2f581989f6a2135075e6b64f6888fcde310211bdfaaa6ee5fcdd43d3749"
+    },
+    {
+      "id": "s22_2002_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s22_2002_Albedo.tif",
+      "year": 2002,
+      "variable": "Albedo",
+      "phase": "base",
+      "sha256": "3923bb438196ef79bb1d45d3eee7d0e119f742c9ce3751e10bdc03a86cfaa7de"
+    },
+    {
+      "id": "s22_2002_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s22_2002_Desertification.tif",
+      "year": 2002,
+      "variable": "Desertification",
+      "phase": "base",
+      "sha256": "f6678125f4634e885eba687802e9ebae8998dd129ca4e3a57cdc66cff1561f76"
+    },
+    {
+      "id": "s22_2002_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s22_2002_NDVI.tif",
+      "year": 2002,
+      "variable": "NDVI",
+      "phase": "base",
+      "sha256": "48dc8c3177ce7d44ce4363e306262383574aabaf4c5565b6cc4318ffa3c32176"
+    },
+    {
+      "id": "s22_2002_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s22_2002_TGSI.tif",
+      "year": 2002,
+      "variable": "TGSI",
+      "phase": "base",
+      "sha256": "3702e1b500d2c76ee882867bd53cfd366fbf153087ba57bea17a5f78a3b88f94"
+    },
+    {
+      "id": "s11_2003_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s11_2003_Albedo.tif",
+      "year": 2003,
+      "variable": "Albedo",
+      "phase": "same",
+      "sha256": "b05eb477d138c4da9f3987de47237184f5367f714d3b9ee6eba13411815b837d"
+    },
+    {
+      "id": "s11_2003_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s11_2003_Desertification.tif",
+      "year": 2003,
+      "variable": "Desertification",
+      "phase": "same",
+      "sha256": "63263ed74d862d2c2b255094bfb5490bdd79e6b0cec5d1106d05d3034420b642"
+    },
+    {
+      "id": "s11_2003_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s11_2003_NDVI.tif",
+      "year": 2003,
+      "variable": "NDVI",
+      "phase": "same",
+      "sha256": "7f57ed903e81149da608eff76f86be91cec9809c534eb50a7cd6b965dee52546"
+    },
+    {
+      "id": "s11_2003_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s11_2003_TGSI.tif",
+      "year": 2003,
+      "variable": "TGSI",
+      "phase": "same",
+      "sha256": "23daec9dfac1fb56b257705dd4f5049219499a09c54fead77485e274ce6d5346"
+    },
+    {
+      "id": "s11_2004_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s11_2004_Albedo.tif",
+      "year": 2004,
+      "variable": "Albedo",
+      "phase": "same",
+      "sha256": "ce1435abe2df233536af6e059cb85a9f5fc59f5b6bf4cb67638b324c8af46189"
+    },
+    {
+      "id": "s11_2004_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s11_2004_Desertification.tif",
+      "year": 2004,
+      "variable": "Desertification",
+      "phase": "same",
+      "sha256": "1ed3e6afe3ee6e880b9e526d0b60e14b775bf43a9f21797e07e750be50278327"
+    },
+    {
+      "id": "s11_2004_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s11_2004_NDVI.tif",
+      "year": 2004,
+      "variable": "NDVI",
+      "phase": "same",
+      "sha256": "da9193f216ce2a073366f626904b9eece9bfbe63a6272a3165a416e8f159af5a"
+    },
+    {
+      "id": "s11_2004_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s11_2004_TGSI.tif",
+      "year": 2004,
+      "variable": "TGSI",
+      "phase": "same",
+      "sha256": "8356ec044252f3a9616b90b9ead46e71b9e49cc15e075c8c62666e69e9df36be"
+    },
+    {
+      "id": "s01_2005_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s01_2005_Albedo.tif",
+      "year": 2005,
+      "variable": "Albedo",
+      "phase": "new",
+      "sha256": "5371f41b85c7c50e6ba6874111b03583c9db9fffad5c67acbb94b1fd6194dcc9"
+    },
+    {
+      "id": "s01_2005_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s01_2005_Desertification.tif",
+      "year": 2005,
+      "variable": "Desertification",
+      "phase": "new",
+      "sha256": "d3fe2ec6ab18b7a020a5d6ab711ea1601f45107b13daec2afc2d6e4491862b9d"
+    },
+    {
+      "id": "s01_2005_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s01_2005_NDVI.tif",
+      "year": 2005,
+      "variable": "NDVI",
+      "phase": "new",
+      "sha256": "f561b3fa82ea61bc654a3e62511304fd051d993c3ba2584ee45ca0dac31172b0"
+    },
+    {
+      "id": "s01_2005_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s01_2005_TGSI.tif",
+      "year": 2005,
+      "variable": "TGSI",
+      "phase": "new",
+      "sha256": "5cce20bfed405a6a6128428c18c60b6e7b2c7a1be93768dc5ff70da148c83795"
+    },
+    {
+      "id": "s21_2005_Albedo",
+      "path": "data/cog_v14/D0_M/r00/s21_2005_Albedo.tif",
+      "year": 2005,
+      "variable": "Albedo",
+      "phase": "new",
+      "sha256": "20a763f9b41b9cfa9c3bc0b607ae4db298830844ce515cb11c71fcd2ee1c2758"
+    },
+    {
+      "id": "s21_2005_Desertification",
+      "path": "data/cog_v14/D0_M/r00/s21_2005_Desertification.tif",
+      "year": 2005,
+      "variable": "Desertification",
+      "phase": "new",
+      "sha256": "c5dc5431a1fcba0b0eca8c5ec45392bae625c2dec327e97dd4257b02b975e6b2"
+    },
+    {
+      "id": "s21_2005_NDVI",
+      "path": "data/cog_v14/D0_M/r00/s21_2005_NDVI.tif",
+      "year": 2005,
+      "variable": "NDVI",
+      "phase": "new",
+      "sha256": "7b4683b9d410d144a1fd45bb1d0b173b34e49b007332a46d4692275d6ae3a430"
+    },
+    {
+      "id": "s21_2005_TGSI",
+      "path": "data/cog_v14/D0_M/r00/s21_2005_TGSI.tif",
+      "year": 2005,
+      "variable": "TGSI",
+      "phase": "new",
+      "sha256": "570c573cdea7f9d81ba2f9bf7045501c4422696889bd883d12adcde90e6a6f46"
+    }
+  ],
+  "cells": [
+    "88318522a1fffff",
+    "88318522a3fffff",
+    "88318522a9fffff",
+    "88318522abfffff",
+    "88318522adfffff",
+    "88318522bdfffff",
+    "883185b703fffff",
+    "883185b709fffff",
+    "883185b70bfffff",
+    "883185b71dfffff",
+    "883185b755fffff",
+    "883185b757fffff",
+    "8831a304c9fffff",
+    "8831a304cbfffff",
+    "8831a304cdfffff",
+    "8831a306a3fffff",
+    "8831a306a7fffff",
+    "8831a306b5fffff",
+    "8831aa0aa9fffff",
+    "8831aa0aadfffff",
+    "8831aa0ae1fffff",
+    "8831aa0ae3fffff",
+    "8831aa0ae5fffff",
+    "8831aa0ae7fffff",
+    "8831aecc53fffff",
+    "8831aecc5bfffff",
+    "8831aecea9fffff",
+    "8831aeceadfffff",
+    "8831aecee5fffff",
+    "8831aecee7fffff",
+    "88754e6499fffff"
+  ],
+  "probe_cells": [
+    "8831a304c9fffff",
+    "883185b70bfffff",
+    "8831aecee7fffff",
+    "88754e6499fffff"
+  ],
+  "years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005
+  ],
+  "variables": [
+    "Albedo",
+    "Desertification",
+    "NDVI",
+    "TGSI"
+  ],
+  "source": {
+    "package_root": "$HOME/projects/cube_research/dggs_adaptive_access",
+    "host": "10.136.1.13",
+    "kind": "mock",
+    "dataset_dir": "data/cog_v14/D0_M",
+    "catalog": "data/cog_v14/D0_M/r00/*_{year}_{variable}.tif",
+    "path_base": "remote package root",
+    "geometry": "raster profile; exact layout = CRS + affine + shape",
+    "generator": "dggs_adaptive_access/scripts/freeze_cube.py"
+  },
+  "rules": {
+    "base": "36 assets: scenes s00, s11, s22 x four variables x years 2000-2002; each scene has one exact layout repeated across time and variable",
+    "same": "8 assets: scene s11 x four variables x years 2003-2004 on the existing s11 layout",
+    "new": "8 assets: scenes s01, s21 x four variables x year 2005; both layouts are absent from base",
+    "cells": "6 H3 r8 cells per selected scene near the valid centroid; >= 0.6 valid fraction for every selected asset of the scene; one outside cell registered for missing",
+    "probe_cells": "first accepted cell of s00 (base), s11 (same), s01 (new), plus the outside cell",
+    "years": "2000-2005 union; every stage queries the same full domain"
+  },
+  "sha256": "eae4729651efc38d285684a2cdbd8e3d702ed8e9be6bb63f43721ef977bf648b"
+}

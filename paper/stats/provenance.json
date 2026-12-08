@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-12-08T09:24:12+00:00",
+  "script_sha256": "b501d9ec8ffe06f5d8efa9b77678323fd6ee398665ed165a1d7b30172c9b7801",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "platform": "Linux-6.8.0-40-generic-x86_64-with-glibc2.35",
+  "seed": 20261208,
+  "bootstrap_resamples": 20000,
+  "inputs": [
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/location_shared_20261205T081031Z/D2.raw.jsonl",
+      "sha256": "05dbe500ebf08d63bc1b14b77df3f809bbb41c6fa1c02776de89e692846f3be6"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/formal_location_20261205T080640Z/raw.jsonl",
+      "sha256": "b13617f49579721359212fdc2280e8c43dfd92b7e89cc9e75dcceab4e4ebbe18"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/incremental_cube_build_20261207T073421Z/measurements/build.jsonl",
+      "sha256": "16db35813b9b6776e1546f6726d29f3315f9712e0fe3e4c82e6e059e7c9fbaa7"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/mock_incremental_cube_build_20261207T074845Z/measurements/D0_L.build.jsonl",
+      "sha256": "4de9577d4b2cbb95afbb9f242d79f4151973899565dc9af66304f69c7d259bf1"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/formal_incremental_build_20261207T101041Z/measurements/raw.jsonl",
+      "sha256": "958701c217a16b147cd5b5b227d127fd250799907791862a5cc63ef3271f8030"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/formal_window_batch_20261207T104022Z/measurements/raw.jsonl",
+      "sha256": "e4edd12e1815b620ac662ab77b71d7f6aaab8e50a486ec46408ecda3a6b56238"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/exactextract_matched_e32_20261207T125029Z/measurements/w13.jsonl",
+      "sha256": "fd6b6d692914fd374ad34743b43454684eb5c3c9ef92ff623808825d26701e60"
+    },
+    {
+      "path": "dggs_adaptive_access/results/v15/raw/exactextract_matched_e32_20261207T125029Z/measurements/w14.jsonl",
+      "sha256": "a22b641cc3d3b911c098eb3b22207d985c08d9587e10b6565e4aa14bac82a339"
+    }
+  ],
+  "outputs": {
+    "paired_ci.csv": "955c93744893e9736ef1505b56bd71e86767b5ab73e637cc42677184efb36361",
+    "PAIRED_CI.md": "e65af9a2889f7484eabf9add69c20021c1a2debb304753dd35670cb8f69c9d00"
+  }
+}

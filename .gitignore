@@ -21,3 +21,8 @@ __pycache__/
 /dggs_adaptive_access/results/
 /dggs_adaptive_access/reports/pilot*.md
 /dggs_adaptive_access/reports/pilot_correctness.json
+
+# Interrupted or superseded measurements stay local; final evidence is tracked.
+/paper/evidence/interrupted-340s/
+/paper/evidence/local/
+/paper/evidence/paired/

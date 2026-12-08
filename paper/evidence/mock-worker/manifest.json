@@ -1,0 +1,107 @@
+{
+  "status": "complete",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "python": "3.12.14",
+  "cpu": "AMD EPYC 7281 16-Core Processor",
+  "affinity": [
+    4
+  ],
+  "packages": {
+    "numpy": "2.5.5",
+    "rasterio": "1.5.2",
+    "h3": "4.5.1",
+    "pyproj": "3.8.0",
+    "shapely": "2.2.0"
+  },
+  "gdal": "3.12.2",
+  "sentinel_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/T/ER/2024/6/S2A_52TER_20240615_0_L2A/B04.tif",
+  "methods": [
+    "B3",
+    "B4",
+    "B11",
+    "B6",
+    "EXACT"
+  ],
+  "repeats": 5,
+  "order_seed": 47039,
+  "protocol": "mock-worker",
+  "cache_mib_controlled": [
+    32,
+    1
+  ],
+  "cache_mib_h3": [
+    32
+  ],
+  "gdal_threads": 1,
+  "cache_protocol": "file read before asset batch; new GDAL handle each trial; no OS eviction",
+  "runtime_source_sha256": {
+    "scripts/paper/executors.py": "3249d5f6c6943850e733ea952ce6a0111d30bf2433b9492a2bbf800370bf5991",
+    "scripts/paper/experiment.py": "5e02c5b8340b78323ec6933f0df6ff5c88dc435bf4ce6b9873d4cc8f2a0a6119",
+    "scripts/paper/workloads.py": "c1ff86661260bbf3927fb9299b766fd6d75af1b050824ac5d3d365f5dc814a5f",
+    "src/dggs_aa/__init__.py": "3f7cae2f73fb846822522609ab9c4abcbc3d08771a43c96d10806cc147a0bdcf",
+    "src/dggs_aa/benchmark.py": "2fdd0816b5713c4ba526322cc5e129bd0f30faff16eced90a6d39c179cdd1824",
+    "src/dggs_aa/blocks.py": "d2da6b918171ff0bb845edcd5cec37a588c57ecd4a115abec04a16fe61ca1afd",
+    "src/dggs_aa/cli.py": "ddb1b9bd7850cb5d2011476ff53cdd73a7d8de03ca011b4c709e9e8f05d9d4b4",
+    "src/dggs_aa/core.py": "8876f67cc537f93d95046f04744fb3a8b217a93693ea6afe4a69bb8595358854",
+    "src/dggs_aa/grid.py": "173f24a409550f6c88a1a79eee4615ef1d64878160d8c2fc8e27ef8beb975b30",
+    "src/dggs_aa/inventory.py": "d3b00735c2e9431284e0c5475f6e9b6695c1d7b9e62fea56363683b30dfc40a2",
+    "src/dggs_aa/methods.py": "779df666ac7e64e8bafbf560fcca897088370d256074b20038ff1a297ced0274",
+    "src/dggs_aa/mock.py": "9b07b75e04cca683aff24ea840b6c406f60a83e82db4c1395c29e49aecca3907",
+    "src/dggs_aa/physical.py": "1d6bcfda0e60084d639a1273c9f6fa2a1a70f04943c3521bf0f1edfadd8c61dc",
+    "src/dggs_aa/planner.py": "5fc9ff7eb30e814e53b8712b30829e3d7e2b6fef7f13a340cdf375044e1ce58a",
+    "src/dggs_aa/queries.py": "19f30b68114bd83bbc0a7adc32f1b2780306e7c4938c00a5bbf2dd4849ef65a0",
+    "src/dggs_aa/reader.py": "1efaa1b42e8d7d1a471588426eda3a6fac0252ec6584f38e87e4f8d4f06db378"
+  },
+  "assets": [
+    {
+      "asset_id": "mock_1",
+      "variable": "mock_1",
+      "year": 0,
+      "uri": "s10_2005_Albedo.tif",
+      "crs": "EPSG:32650",
+      "transform": "30,0,330785.4611,0,-30,4514454.99159",
+      "width": 2048,
+      "height": 2048,
+      "count": 1,
+      "dtype": "int32",
+      "nodata": null,
+      "block_width": 512,
+      "block_height": 512,
+      "compression": "deflate",
+      "driver": "GTiff",
+      "file_size": 5799563,
+      "bounds": "330785.461100,4453014.991585,392225.461100,4514454.991585",
+      "scene": "",
+      "texture": "",
+      "itemsize": 4,
+      "sha256": "33fc28c9fdeafc0eb89705f92f4539dfd3685ca44fb747608ea06d897ecbd313"
+    },
+    {
+      "asset_id": "mock_2",
+      "variable": "mock_2",
+      "year": 0,
+      "uri": "s10_2005_NDVI.tif",
+      "crs": "EPSG:32650",
+      "transform": "30,0,330785.4611,0,-30,4514454.99159",
+      "width": 2048,
+      "height": 2048,
+      "count": 1,
+      "dtype": "int32",
+      "nodata": null,
+      "block_width": 512,
+      "block_height": 512,
+      "compression": "deflate",
+      "driver": "GTiff",
+      "file_size": 5799624,
+      "bounds": "330785.461100,4453014.991585,392225.461100,4514454.991585",
+      "scene": "",
+      "texture": "",
+      "itemsize": 4,
+      "sha256": "676c31b40f9100645a58fa67bd62f2e01727abbe56da46b44d6eb17b24873340"
+    }
+  ],
+  "trials": 600,
+  "cases": 24,
+  "failures": 0,
+  "elapsed_s": 20.331
+}

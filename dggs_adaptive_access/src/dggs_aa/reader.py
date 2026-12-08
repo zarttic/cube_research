@@ -55,7 +55,7 @@ class Reader:
         self.stats = ReadStats()
         self._ds: dict[str, rasterio.DatasetReader] = {}
         self.env = rasterio.Env(
-            GDAL_CACHEMAX=int(cache_mib),
+            GDAL_CACHEMAX=int(cache_mib) * 1024 * 1024,  # Rasterio's integer option uses bytes.
             GDAL_NUM_THREADS=int(threads),
             GDAL_HTTP_MULTIRANGE="YES",
             GDAL_HTTP_MERGE_CONSECUTIVE_RANGES="YES",
